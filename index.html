@@ -232,8 +232,14 @@ $(rec).classList.add('rec'); $(rec).querySelectorAll('.rec-tag').forEach(t => t.
 if(isLinux) $('.dl').prepend($('#cardLinux'));
 let saved = null; try{ saved = localStorage.getItem('mp_site_lang'); }catch(_){}
 setLang(saved || (/^pt/i.test(navigator.language || '') ? 'pt' : (navigator.language ? 'en' : 'pt')));
+// Visitor counter (GoatCounter: no cookies, no personal data). Each download click is counted as an event.
+document.querySelectorAll('#btnWin, #btnLinux').forEach(b => b.addEventListener('click', () => {
+  if(b.getAttribute('aria-disabled') || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({path: b.id === 'btnWin' ? 'download-windows' : 'download-linux', title: 'Download ' + (b.id === 'btnWin' ? 'Windows' : 'Linux') + (R ? ' ' + R.version : ''), event: true});
+}));
 fetch('latest.json', {cache:'no-store'}).then(r => r.json()).then(j => { R = j; render(); })
   .catch(() => { $('#ver').textContent = T('Não foi possível carregar a versão.', 'Could not load the version.'); });
 </script>
+<script data-goatcounter="https://lype3262.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
