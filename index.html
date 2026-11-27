@@ -58,6 +58,8 @@ section h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .steps ol{margin:0;padding-left:20px}
 .steps li{margin:4px 0}
+body{overflow-x:clip}
+#sha code{word-break:break-all;overflow-wrap:anywhere}
 code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
 .news li{margin:4px 0}
 .hist{color:var(--muted);font-size:14px}
@@ -77,6 +79,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 [hidden]{display:none!important}
 [data-lang-en]{display:none} html[lang="en"] [data-lang-pt]{display:none} html[lang="en"] [data-lang-en]{display:revert}
 @media (max-width:560px){header.top .motto{display:none} .hero{padding-top:36px}}
+@media (max-width:420px){header.top .wrap{gap:8px} header.top img{height:22px} header.top .name{font-size:16px;min-width:0;line-height:1.2} .lang button{padding:3px 7px}}
 </style>
 </head>
 <body>
