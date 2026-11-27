@@ -62,6 +62,17 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
 .news li{margin:4px 0}
 .hist{color:var(--muted);font-size:14px}
 .hist summary{cursor:pointer;color:var(--text);font-weight:700}
+.shot{margin:0}
+.shot button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel2);cursor:zoom-in;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.shot button:hover{border-color:var(--gold)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.shot.big{margin-bottom:22px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
+#lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+#lightbox::backdrop{background:rgba(0,0,0,.85)}
+#lightbox img{display:block;max-width:96vw;max-height:88vh;border-radius:10px}
+#lightbox p{color:#eee;text-align:center;margin:8px 0 0;font-size:14px}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px;text-align:center}
 [hidden]{display:none!important}
 [data-lang-en]{display:none} html[lang="en"] [data-lang-pt]{display:none} html[lang="en"] [data-lang-en]{display:revert}
@@ -100,6 +111,22 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 </div></div>
 
 <div class="wrap">
+  <section id="shots">
+    <h3 data-lang-pt>Veja o programa</h3><h3 data-lang-en>See it in action</h3>
+    <figure class="shot big"><button type="button" data-full="assets/shots/app-principal.jpg"><img src="assets/shots/app-principal.jpg" width="1424" height="861" alt="Tela principal do Maranata Presenter com o culto, os slides da música e a prévia ao vivo"></button>
+      <figcaption><span data-lang-pt>A tela do operador: o culto à esquerda, os slides da música no centro e o que está no projetor à direita.</span><span data-lang-en>The operator screen: the service on the left, the song’s slides in the middle, and what’s on the projector on the right.</span></figcaption></figure>
+    <div class="gallery">
+      <figure class="shot"><button type="button" data-full="assets/shots/projetor.jpg"><img src="assets/shots/projetor.jpg" width="1920" height="1080" loading="lazy" alt="Slide no projetor com a faixa vermelha LOUVOR e o título da música"></button>
+        <figcaption><span data-lang-pt>No projetor: o título da música na faixa LOUVOR do primeiro slide.</span><span data-lang-en>On the projector: the song title in the LOUVOR bar on the first slide.</span></figcaption></figure>
+      <figure class="shot"><button type="button" data-full="assets/shots/claude.jpg"><img src="assets/shots/claude.jpg" width="1424" height="861" loading="lazy" alt="Painel do Claude editando o tema e as músicas"></button>
+        <figcaption><span data-lang-pt>✨ Claude: peça em palavras e veja a mudança na hora — com Desfazer.</span><span data-lang-en>✨ Claude: ask in words and see the change right away — with Undo.</span></figcaption></figure>
+      <figure class="shot"><button type="button" data-full="assets/shots/tema.jpg"><img src="assets/shots/tema.jpg" width="1424" height="861" loading="lazy" alt="Janela de tema com fontes, fundos e prévias dos slides"></button>
+        <figcaption><span data-lang-pt>Temas: fonte, cores e fundos, com prévia de música e versículo.</span><span data-lang-en>Themes: font, colours and backgrounds, with song and verse previews.</span></figcaption></figure>
+      <figure class="shot"><button type="button" data-full="assets/shots/stream-deck.jpg"><img src="assets/shots/stream-deck.jpg" width="1424" height="861" loading="lazy" alt="Janela Stream Deck e Companion com endereços para cada botão"></button>
+        <figcaption><span data-lang-pt>Stream Deck / Companion: um endereço pronto para cada botão.</span><span data-lang-en>Stream Deck / Companion: a ready-made address for every button.</span></figcaption></figure>
+    </div>
+  </section>
+
   <section id="news">
     <h3><span data-lang-pt>Novidades da versão</span><span data-lang-en>What’s new</span> <span id="newsVer"></span></h3>
     <ul class="news" id="newsList"></ul>
@@ -151,8 +178,20 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
   <div id="sha" style="margin-top:6px"></div>
 </div></footer>
 
+<dialog id="lightbox"><img alt=""><p></p></dialog>
 <script>
 'use strict';
+// Click a picture to see it full size; click again (or Esc) to close
+(() => {
+  const lb = document.getElementById('lightbox');
+  document.querySelectorAll('[data-full]').forEach(b => b.addEventListener('click', () => {
+    lb.querySelector('img').src = b.dataset.full; lb.querySelector('img').alt = b.querySelector('img').alt;
+    const cap = [...b.closest('figure').querySelectorAll('figcaption span')].find(s => s.offsetParent);
+    lb.querySelector('p').textContent = cap ? cap.textContent : '';
+    lb.showModal();
+  }));
+  lb.addEventListener('click', () => lb.close());
+})();
 const $ = s => document.querySelector(s);
 const fmtMB = b => (b / 1048576).toFixed(0) + ' MB';
 function setLang(l){
