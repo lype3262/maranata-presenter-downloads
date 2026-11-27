@@ -1,0 +1,37 @@
+{
+  "version": "1.4.0",
+  "date": "2026-11-27",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-Setup-1.4.0.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-1.4.0.AppImage",
+  "notes": {
+    "pt": [
+      "Mude o tamanho dos painéis: arraste a borda de uma coluna ou a linha entre dois painéis (duplo clique volta ao normal).",
+      "Pasta de vídeos: escolha uma pasta do computador e os vídeos, músicas e imagens dela aparecem em Fundos e Mídia.",
+      "Stream Deck e Bitfocus Companion: endereços prontos para cada botão (próximo, item do culto, versículo, tela preta, alerta, contagem…).",
+      "Claude no programa: peça em palavras para mudar um tema ou editar várias músicas de uma vez, com botão Desfazer.",
+      "Versão para Linux (AppImage)."
+    ],
+    "en": [
+      "Resize panels: drag the edge of a column or the line between two panels (double-click resets).",
+      "Videos folder: pick a folder on the computer and its videos, music and pictures appear under Backgrounds & Media.",
+      "Stream Deck and Bitfocus Companion: ready-made URLs for every button (next, service item, Bible verse, black screen, alert, countdown…).",
+      "Claude in the app: ask in words to change a theme or edit many songs at once, with an Undo button.",
+      "Linux version (AppImage)."
+    ]
+  },
+  "files": {
+    "windows": {
+      "name": "Maranata-Presenter-Setup-1.4.0.exe",
+      "size": 84271212,
+      "sha256": "97deab4e840b33e797e9cd8943aafa9baac20aecb93f04534964b0caf330b300",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-Setup-1.4.0.exe"
+    },
+    "linux": {
+      "name": "Maranata-Presenter-1.4.0.AppImage",
+      "size": 114847720,
+      "sha256": "6b75976c905b34ffa64329fee7e51aad305564b9c0ee49487d7204e7a1a38601",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-1.4.0.AppImage"
+    }
+  },
+  "history": []
+}

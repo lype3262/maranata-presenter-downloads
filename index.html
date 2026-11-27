@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maranata Presenter — Download</title>
+<meta name="description" content="Programa de projeção da Igreja Cristã Maranata — letras, Bíblia, apresentações e mídia em várias telas. Download para Windows e Linux.">
+<meta name="theme-color" content="#9d1724">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:'Nunito Sans';font-weight:400;font-display:swap;src:url(assets/fonts/NunitoSans-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Nunito Sans';font-weight:700;font-display:swap;src:url(assets/fonts/NunitoSans-700-latin.woff2) format('woff2')}
+@font-face{font-family:'Nunito Sans';font-weight:800;font-display:swap;src:url(assets/fonts/NunitoSans-800-latin.woff2) format('woff2')}
+@font-face{font-family:'Bebas Neue';font-weight:400;font-display:swap;src:url(assets/fonts/BebasNeue-400-latin.woff2) format('woff2')}
+:root{
+  --bg:#0c1420;--panel:#132033;--panel2:#0f1a2b;--line:#263a57;--text:#ecf1f8;--muted:#9fb2cc;--gold:#e9c46a;--red:#c1272d;--red2:#9d1724;--red3:#6a111b;--link:#e9c46a;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f5f6f9;--panel:#ffffff;--panel2:#f0f2f6;--line:#dce2ec;--text:#14202f;--muted:#566479;--gold:#b8860b;--link:#9d1724}}
+:root[data-theme="light"]{--bg:#f5f6f9;--panel:#ffffff;--panel2:#f0f2f6;--line:#dce2ec;--text:#14202f;--muted:#566479;--gold:#b8860b;--link:#9d1724}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 'Nunito Sans','Segoe UI',system-ui,sans-serif}
+a{color:var(--link)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.top{background:linear-gradient(90deg,var(--red3),var(--red2) 50%,var(--red));color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+header.top img{height:30px}
+header.top .name{font-weight:800;font-size:19px;letter-spacing:.01em}
+header.top .name b{font-weight:400}
+header.top .motto{font-style:italic;opacity:.85;font-size:14px}
+header.top .sp{flex:1}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:13px;font-weight:700;color:#fff;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:3px 10px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--red2)}
+.hero{background:radial-gradient(1200px 400px at 50% -80px,rgba(193,39,45,.35),transparent),var(--bg);padding:56px 0 34px;text-align:center}
+.hero h1{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(44px,8vw,80px);line-height:1;margin:0;letter-spacing:.02em}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:var(--muted);font-size:clamp(16px,2.4vw,19px);max-width:640px;margin:14px auto 0}
+.ver{display:inline-flex;gap:8px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:4px 12px;background:var(--panel)}
+.ver b{color:var(--text)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:30px auto 0;max-width:820px;text-align:left}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card.rec{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.card h2{margin:0 0 2px;font-size:20px;display:flex;align-items:center;gap:10px}
+.card h2 svg{width:24px;height:24px;flex:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 16px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;
+  background:var(--gold);color:#1b1306;border:0}
+.btn:hover{filter:brightness(1.08)}
+.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
+.meta{font-size:12px;color:var(--muted);margin-top:10px;word-break:break-all}
+.tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-left:auto}
+section{padding:34px 0}
+section h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;letter-spacing:.03em;margin:0 0 14px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.feat div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.feat b{display:block;margin-bottom:2px}
+.feat span{color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.steps ol{margin:0;padding-left:20px}
+.steps li{margin:4px 0}
+code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
+.news li{margin:4px 0}
+.hist{color:var(--muted);font-size:14px}
+.hist summary{cursor:pointer;color:var(--text);font-weight:700}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+[hidden]{display:none!important}
+[data-lang-en]{display:none} html[lang="en"] [data-lang-pt]{display:none} html[lang="en"] [data-lang-en]{display:revert}
+@media (max-width:560px){header.top .motto{display:none} .hero{padding-top:36px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="assets/logo-icm-white.svg" alt="ICM">
+  <span class="name">Maranata <b>Presenter</b></span>
+  <span class="motto">O Senhor Jesus vem</span>
+  <span class="sp"></span>
+  <div class="lang"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Maranata <span>Presenter</span></h1>
+  <p class="lead" data-lang-pt>Letras, Bíblia, apresentações e mídia no projetor, na transmissão e no palco — feito para os cultos da Igreja Cristã Maranata.</p>
+  <p class="lead" data-lang-en>Lyrics, Bible, presentations and media on the projector, livestream and stage — made for Igreja Cristã Maranata services.</p>
+  <div class="ver" id="ver"><span data-lang-pt>Carregando versão…</span><span data-lang-en>Loading version…</span></div>
+
+  <div class="dl">
+    <div class="card" id="cardWin">
+      <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>Windows <span class="tag rec-tag" hidden data-lang-pt>Recomendado</span><span class="tag rec-tag" hidden data-lang-en>Recommended</span></h2>
+      <p class="sub" data-lang-pt>Windows 10 ou 11, 64 bits · instalador</p><p class="sub" data-lang-en>Windows 10 or 11, 64-bit · installer</p>
+      <a class="btn" id="btnWin" href="#" aria-disabled="true">⬇ <span data-lang-pt>Baixar para Windows</span><span data-lang-en>Download for Windows</span></a>
+      <div class="meta" id="metaWin"></div>
+    </div>
+    <div class="card" id="cardLinux">
+      <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c-2.2 0-3.6 1.9-3.6 4.6 0 1.5.3 2.4-.6 3.9-1 1.6-2.9 3.7-2.9 6.6 0 .6.1 1.1.3 1.6-.8.4-1.7.9-1.7 1.7 0 1.2 2.4 1.6 4.4 1.6 1.2 0 2.3-.3 2.9-.8.4.1.8.1 1.2.1s.8 0 1.2-.1c.6.5 1.7.8 2.9.8 2 0 4.4-.4 4.4-1.6 0-.8-.9-1.3-1.7-1.7.2-.5.3-1 .3-1.6 0-2.9-1.9-5-2.9-6.6-.9-1.5-.6-2.4-.6-3.9C15.6 3.9 14.2 2 12 2zm-1.5 4c.5 0 .8.6.8 1.2s-.3 1.1-.8 1.1-.8-.5-.8-1.1.3-1.2.8-1.2zm3 0c.5 0 .8.6.8 1.2s-.3 1.1-.8 1.1-.8-.5-.8-1.1.3-1.2.8-1.2zM12 9.4c.9 0 2 .5 2 1s-1.1 1.1-2 1.1-2-.6-2-1.1 1.1-1 2-1z"/></svg>Linux <span class="tag rec-tag" hidden data-lang-pt>Recomendado</span><span class="tag rec-tag" hidden data-lang-en>Recommended</span></h2>
+      <p class="sub" data-lang-pt>Ubuntu, Mint, Fedora etc., 64 bits · AppImage (não precisa instalar)</p><p class="sub" data-lang-en>Ubuntu, Mint, Fedora etc., 64-bit · AppImage (nothing to install)</p>
+      <a class="btn" id="btnLinux" href="#" aria-disabled="true">⬇ <span data-lang-pt>Baixar para Linux</span><span data-lang-en>Download for Linux</span></a>
+      <div class="meta" id="metaLinux"></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="wrap">
+  <section id="news">
+    <h3><span data-lang-pt>Novidades da versão</span><span data-lang-en>What’s new</span> <span id="newsVer"></span></h3>
+    <ul class="news" id="newsList"></ul>
+    <details class="hist" id="hist" hidden><summary data-lang-pt>Versões anteriores</summary><summary data-lang-en>Earlier versions</summary><div id="histList"></div></details>
+  </section>
+
+  <section>
+    <h3 data-lang-pt>Como instalar</h3><h3 data-lang-en>How to install</h3>
+    <div class="steps">
+      <div class="card"><h2 style="font-size:17px">Windows</h2>
+        <ol data-lang-pt><li>Dê dois cliques no arquivo baixado.</li><li>Se aparecer “O Windows protegeu o computador”, clique em <b>Mais informações</b> → <b>Executar assim mesmo</b>. (Aparece porque o programa ainda não tem assinatura digital paga.)</li><li>Siga o instalador. Um atalho aparece na Área de Trabalho.</li><li>Já tem uma versão instalada? É só instalar por cima — suas músicas e cultos continuam lá.</li></ol>
+        <ol data-lang-en><li>Double-click the downloaded file.</li><li>If “Windows protected your PC” appears, click <b>More info</b> → <b>Run anyway</b>. (It shows because the app isn’t digitally signed yet.)</li><li>Follow the installer. A shortcut appears on the desktop.</li><li>Already installed? Just install over it — your songs and services stay.</li></ol>
+      </div>
+      <div class="card"><h2 style="font-size:17px">Linux</h2>
+        <ol data-lang-pt><li>Clique com o botão direito no arquivo → Propriedades → Permissões → marque <b>Permitir executar como programa</b> (ou <code>chmod +x Maranata-Presenter-*.AppImage</code>).</li><li>Dê dois cliques para abrir.</li><li>Se não abrir: <code>sudo apt install libfuse2</code> (Ubuntu 24.04 ou mais novo: <code>libfuse2t64</code>).</li></ol>
+        <ol data-lang-en><li>Right-click the file → Properties → Permissions → tick <b>Allow executing file as program</b> (or <code>chmod +x Maranata-Presenter-*.AppImage</code>).</li><li>Double-click it to open.</li><li>If it doesn’t open: <code>sudo apt install libfuse2</code> (Ubuntu 24.04 or newer: <code>libfuse2t64</code>).</li></ol>
+      </div>
+      <div class="card"><h2 style="font-size:17px" data-lang-pt>Atualizações automáticas</h2><h2 style="font-size:17px" data-lang-en>Automatic updates</h2>
+        <p data-lang-pt style="margin:0">No programa: ⚙ Configurações → Atualizações → cole o endereço deste site no campo e clique em <b>Verificar agora</b>. O programa avisa quando houver uma versão nova.</p>
+        <p data-lang-en style="margin:0">In the app: ⚙ Settings → Updates → paste this site’s address and click <b>Check now</b>. The app tells you when a new version is out.</p>
+        <p class="meta" id="siteUrl"></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 data-lang-pt>O que ele faz</h3><h3 data-lang-en>What it does</h3>
+    <div class="feat" data-lang-pt>
+      <div><b>🎵 Letras</b><span>Importa do Holyrics, busca no Letras.mus.br, título no primeiro slide com o fundo LOUVOR.</span></div>
+      <div><b>📖 Bíblia</b><span>Busca como no Holyrics, duas versões no mesmo slide (PT + EN), referência na barra vermelha.</span></div>
+      <div><b>🖥 Várias telas</b><span>Projetor, transmissão e palco, cada um com o que precisa.</span></div>
+      <div><b>📱 Controle</b><span>Pelo celular, ou por Stream Deck / Bitfocus Companion.</span></div>
+      <div><b>🎬 Mídia</b><span>Fundos, vídeos e músicas — inclusive direto de uma pasta do computador.</span></div>
+      <div><b>✨ Claude</b><span>Peça em palavras: “aumente a letra”, “tire os [Coro] de todas as músicas”.</span></div>
+    </div>
+    <div class="feat" data-lang-en>
+      <div><b>🎵 Lyrics</b><span>Imports from Holyrics, searches Letras.mus.br, title on the first slide with the LOUVOR background.</span></div>
+      <div><b>📖 Bible</b><span>Holyrics-style search, two versions on one slide (PT + EN), reference in the red bar.</span></div>
+      <div><b>🖥 Several screens</b><span>Projector, livestream and stage, each with what it needs.</span></div>
+      <div><b>📱 Remote</b><span>From a phone, or from a Stream Deck / Bitfocus Companion.</span></div>
+      <div><b>🎬 Media</b><span>Backgrounds, videos and music — even straight from a folder on the computer.</span></div>
+      <div><b>✨ Claude</b><span>Ask in words: “make the lyrics bigger”, “remove [Chorus] from every song”.</span></div>
+    </div>
+  </section>
+</div>
+
+<footer><div class="wrap">
+  <span data-lang-pt>Igreja Cristã Maranata · Londres · Para uso nas igrejas.</span><span data-lang-en>Igreja Cristã Maranata · London · For use in our churches.</span>
+  <div id="sha" style="margin-top:6px"></div>
+</div></footer>
+
+<script>
+'use strict';
+const $ = s => document.querySelector(s);
+const fmtMB = b => (b / 1048576).toFixed(0) + ' MB';
+function setLang(l){
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === l)));
+  try{ localStorage.setItem('mp_site_lang', l); }catch(_){}
+  render();
+}
+document.querySelectorAll('[data-set-lang]').forEach(b => b.onclick = () => setLang(b.dataset.setLang));
+let R = null;
+const T = (pt, en) => document.documentElement.lang === 'en' ? en : pt;
+function render(){
+  $('#siteUrl').textContent = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
+  if(!R) return;
+  const date = R.date ? new Date(R.date + 'T12:00:00').toLocaleDateString(T('pt-BR', 'en-GB'), {day:'numeric', month:'long', year:'numeric'}) : '';
+  $('#ver').innerHTML = `${T('Versão', 'Version')} <b>${R.version}</b>${date ? ' · ' + date : ''}`;
+  $('#newsVer').textContent = R.version;
+  const notes = (R.notes && (R.notes[document.documentElement.lang] || R.notes.pt)) || [];
+  $('#newsList').innerHTML = notes.map(n => `<li>${n.replace(/[<>&]/g, c => ({'<':'&lt;', '>':'&gt;', '&':'&amp;'}[c]))}</li>`).join('');
+  const hist = R.history || [];
+  $('#hist').hidden = !hist.length;
+  $('#histList').innerHTML = hist.map(h => `<p><b>${h.version}</b> — ${(h.notes && (h.notes[document.documentElement.lang] || h.notes.pt) || []).join(' · ')}</p>`).join('');
+  for(const [k, btn, meta] of [['windows', '#btnWin', '#metaWin'], ['linux', '#btnLinux', '#metaLinux']]){
+    const f = R.files && R.files[k];
+    if(!f){ $(meta).textContent = T('Ainda não disponível.', 'Not available yet.'); continue; }
+    $(btn).href = f.url; $(btn).removeAttribute('aria-disabled'); $(btn).setAttribute('download', '');
+    $(meta).textContent = `${f.name} · ${fmtMB(f.size)}`;
+  }
+  $('#sha').innerHTML = Object.values(R.files || {}).map(f => `SHA-256 ${f.name}: <code style="font-size:11px">${f.sha256}</code>`).join('<br>');
+}
+// Highlight the download for this computer
+const isLinux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
+const rec = isLinux ? '#cardLinux' : '#cardWin';
+$(rec).classList.add('rec'); $(rec).querySelectorAll('.rec-tag').forEach(t => t.hidden = false);
+if(isLinux) $('.dl').prepend($('#cardLinux'));
+let saved = null; try{ saved = localStorage.getItem('mp_site_lang'); }catch(_){}
+setLang(saved || (/^pt/i.test(navigator.language || '') ? 'pt' : (navigator.language ? 'en' : 'pt')));
+fetch('latest.json', {cache:'no-store'}).then(r => r.json()).then(j => { R = j; render(); })
+  .catch(() => { $('#ver').textContent = T('Não foi possível carregar a versão.', 'Could not load the version.'); });
+</script>
+</body>
+</html>
