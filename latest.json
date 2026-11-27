@@ -1,37 +1,66 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "date": "2026-11-27",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-Setup-1.4.0.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-1.4.0.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.1/Maranata-Presenter-Setup-1.4.1.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.1/Maranata-Presenter-1.4.1.AppImage",
   "notes": {
     "pt": [
-      "Mude o tamanho dos painéis: arraste a borda de uma coluna ou a linha entre dois painéis (duplo clique volta ao normal).",
-      "Pasta de vídeos: escolha uma pasta do computador e os vídeos, músicas e imagens dela aparecem em Fundos e Mídia.",
-      "Stream Deck e Bitfocus Companion: endereços prontos para cada botão (próximo, item do culto, versículo, tela preta, alerta, contagem…).",
-      "Claude no programa: peça em palavras para mudar um tema ou editar várias músicas de uma vez, com botão Desfazer.",
-      "Versão para Linux (AppImage)."
+      "Sincronização pelo Google Drive: entre com o Google uma vez em um computador; os outros entram com um código, sem precisar de conta.",
+      "Sincronização mais segura: cada música lembra as próprias mudanças, dois computadores não se sobrescrevem, e mudanças de outro computador esperam enquanto a projeção estiver ligada (☁ na barra de cima mostra o estado).",
+      "Painel de timers (pregação, testemunho, oferta…): amarelo perto do fim, vermelho no tempo extra, no monitor de palco ou grande na tela.",
+      "Modelos de culto: salve um culto como modelo e crie os próximos com um clique em ＋ Novo.",
+      "Backup automático todos os dias (os últimos 30 dias são guardados), com restauração em Configurações.",
+      "Leitura bíblica ao vivo (Ctrl+L): digite a referência e ela vai direto para a tela; lista de versículos da pregação.",
+      "Claude grátis pelo app Claude para computador (sem chave de API), além da opção com chave.",
+      "Botão 💬 Opinião para enviar ideias e problemas ao desenvolvedor.",
+      "Correção: barras de rolagem laterais nos painéis redimensionados."
     ],
     "en": [
-      "Resize panels: drag the edge of a column or the line between two panels (double-click resets).",
-      "Videos folder: pick a folder on the computer and its videos, music and pictures appear under Backgrounds & Media.",
-      "Stream Deck and Bitfocus Companion: ready-made URLs for every button (next, service item, Bible verse, black screen, alert, countdown…).",
-      "Claude in the app: ask in words to change a theme or edit many songs at once, with an Undo button.",
-      "Linux version (AppImage)."
+      "Google Drive sync: sign in with Google once on one computer; the others join with a code, no account needed.",
+      "Safer sync: every song remembers its own changes, two computers never overwrite each other, and changes from another computer wait while projecting (☁ in the top bar shows the status).",
+      "Timers panel (sermon, testimony, offering…): yellow near the end, red in overtime, on the stage display or big on screen.",
+      "Service templates: save a service as a template and start the next ones with one click from ＋ New.",
+      "Automatic daily backup (the last 30 days are kept), with restore in Settings.",
+      "Live Bible reading (Ctrl+L): type a reference and it goes straight to the screen; a list of the sermon’s verses.",
+      "Free Claude through the Claude desktop app (no API key), as well as the API-key option.",
+      "💬 Feedback button to send ideas and problems to the developer.",
+      "Fix: sideways scrollbars in resized panels."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.4.0.exe",
-      "size": 84271212,
-      "sha256": "97deab4e840b33e797e9cd8943aafa9baac20aecb93f04534964b0caf330b300",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-Setup-1.4.0.exe"
+      "name": "Maranata-Presenter-Setup-1.4.1.exe",
+      "size": 84310314,
+      "sha256": "58bcc511a9de3a6ca03a5c7e64f3d71033f38f722d4e78066f4415d464876f84",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.1/Maranata-Presenter-Setup-1.4.1.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.4.0.AppImage",
-      "size": 114847720,
-      "sha256": "6b75976c905b34ffa64329fee7e51aad305564b9c0ee49487d7204e7a1a38601",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-1.4.0.AppImage"
+      "name": "Maranata-Presenter-1.4.1.AppImage",
+      "size": 114900968,
+      "sha256": "90aedf85c551914a743fb2f737770832ccb543f91efae367cd0ec1553d306d5a",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.1/Maranata-Presenter-1.4.1.AppImage"
     }
   },
-  "history": []
+  "history": [
+    {
+      "version": "1.4.0",
+      "date": "2026-11-27",
+      "notes": {
+        "pt": [
+          "Mude o tamanho dos painéis: arraste a borda de uma coluna ou a linha entre dois painéis (duplo clique volta ao normal).",
+          "Pasta de vídeos: escolha uma pasta do computador e os vídeos, músicas e imagens dela aparecem em Fundos e Mídia.",
+          "Stream Deck e Bitfocus Companion: endereços prontos para cada botão (próximo, item do culto, versículo, tela preta, alerta, contagem…).",
+          "Claude no programa: peça em palavras para mudar um tema ou editar várias músicas de uma vez, com botão Desfazer.",
+          "Versão para Linux (AppImage)."
+        ],
+        "en": [
+          "Resize panels: drag the edge of a column or the line between two panels (double-click resets).",
+          "Videos folder: pick a folder on the computer and its videos, music and pictures appear under Backgrounds & Media.",
+          "Stream Deck and Bitfocus Companion: ready-made URLs for every button (next, service item, Bible verse, black screen, alert, countdown…).",
+          "Claude in the app: ask in words to change a theme or edit many songs at once, with an Undo button.",
+          "Linux version (AppImage)."
+        ]
+      }
+    }
+  ]
 }
