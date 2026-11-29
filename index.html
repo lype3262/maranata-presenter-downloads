@@ -46,6 +46,8 @@ header.top .sp{flex:1}
 .card .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 16px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;
   background:var(--gold);color:#1b1306;border:0}
+.btn.alt{background:none;border:1px solid var(--line);color:var(--text)}
+.btn[hidden]{display:none}
 .btn:hover{filter:brightness(1.08)}
 .btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
 .meta{font-size:12px;color:var(--muted);margin-top:10px;word-break:break-all}
@@ -97,6 +99,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
   <p class="lead" data-lang-pt>Letras, Bíblia, apresentações e mídia no projetor, na transmissão e no palco — feito para os cultos da Igreja Cristã Maranata.</p>
   <p class="lead" data-lang-en>Lyrics, Bible, presentations and media on the projector, livestream and stage — made for Igreja Cristã Maranata services.</p>
   <div class="ver" id="ver"><span data-lang-pt>Carregando versão…</span><span data-lang-en>Loading version…</span></div>
+  <p id="betaHint" hidden style="margin:10px 0 0;font-size:14px"><a href="#beta"><span data-lang-pt>Quer testar a próxima versão? Baixe a beta</span><span data-lang-en>Want to test the next version? Get the beta</span></a></p>
 
   <div class="dl">
     <div class="card" id="cardWin">
@@ -135,6 +138,25 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
     <h3><span data-lang-pt>Novidades da versão</span><span data-lang-en>What’s new</span> <span id="newsVer"></span></h3>
     <ul class="news" id="newsList"></ul>
     <details class="hist" id="hist" hidden><summary data-lang-pt>Versões anteriores</summary><summary data-lang-en>Earlier versions</summary><div id="histList"></div></details>
+  </section>
+
+  <section id="beta" hidden>
+    <h3><span data-lang-pt>Versão beta</span><span data-lang-en>Beta version</span> <span id="betaVer"></span></h3>
+    <div class="card">
+      <p style="margin-top:0" data-lang-pt>Ajude a testar a próxima versão antes de ela ser lançada e conte o que achou. Ela é um programa separado, <b>Maranata Presenter Beta</b>: instala ao lado do normal, com os próprios dados. <b>Não use a beta nos cultos</b> — pode ter erros.</p>
+      <p style="margin-top:0" data-lang-en>Help test the next version before it’s released, and say what you think. It’s a separate program, <b>Maranata Presenter Beta</b>: it installs next to the normal one, with its own data. <b>Don’t use the beta in services</b> — it may have bugs.</p>
+      <b data-lang-pt>O que há para testar</b><b data-lang-en>What to test</b>
+      <ul class="news" id="betaList" style="margin-top:4px"></ul>
+      <div class="dl" style="margin:16px 0 0;max-width:none">
+        <div><a class="btn alt" id="btnBetaWin" hidden>⬇ <span data-lang-pt>Beta para Windows</span><span data-lang-en>Beta for Windows</span></a><div class="meta" id="metaBetaWin"></div></div>
+        <div><a class="btn alt" id="btnBetaLinux" hidden>⬇ <span data-lang-pt>Beta para Linux</span><span data-lang-en>Beta for Linux</span></a><div class="meta" id="metaBetaLinux"></div></div>
+      </div>
+      <p style="margin:18px 0 8px" data-lang-pt>Testou? Use o botão <b>Opinião</b> dentro da beta, ou envie por aqui:</p>
+      <p style="margin:18px 0 8px" data-lang-en>Tried it? Use the <b>Feedback</b> button inside the beta, or send it here:</p>
+      <a class="btn" id="btnBetaFb" target="_blank" rel="noopener" style="max-width:420px"><span data-lang-pt>Enviar opinião sobre a beta</span><span data-lang-en>Send beta feedback</span></a>
+      <p class="sub" style="margin:12px 0 0" data-lang-pt>A sincronização fica desligada na beta, para os testes nunca mudarem as músicas da igreja. Para testar com as suas músicas: faça um Backup no programa normal e restaure na beta.</p>
+      <p class="sub" style="margin:12px 0 0" data-lang-en>Sync is off in the beta, so tests can never change your church’s songs. To try it with your own songs: make a Backup in the normal program and Restore it in the beta.</p>
+    </div>
   </section>
 
   <section>
@@ -198,6 +220,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
   lb.addEventListener('click', () => lb.close());
 })();
 const $ = s => document.querySelector(s);
+const isLinux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
 const fmtMB = b => (b / 1048576).toFixed(0) + ' MB';
 function setLang(l){
   document.documentElement.lang = l;
@@ -206,9 +229,26 @@ function setLang(l){
   render();
 }
 document.querySelectorAll('[data-set-lang]').forEach(b => b.onclick = () => setLang(b.dataset.setLang));
-let R = null;
+let R = null, B = null;
 const T = (pt, en) => document.documentElement.lang === 'en' ? en : pt;
+const esc = n => String(n).replace(/[<>&]/g, c => ({'<':'&lt;', '>':'&gt;', '&':'&amp;'}[c]));
+// Beta section: shown only while there is a beta newer than the released version
+function renderBeta(){
+  const num = v => String(v).split('-')[0].split('.').map(Number), newer = (a, b) => { for(let i = 0; i < 3; i++) if(a[i] !== b[i]) return a[i] > b[i]; return false; };
+  const on = !!(B && B.version && B.files && !(R && !newer(num(B.version), num(R.version))));
+  $('#beta').hidden = !on; $('#betaHint').hidden = !on; if(!on) return;
+  $('#betaVer').textContent = B.version;
+  $('#betaList').innerHTML = ((B.notes && (B.notes[document.documentElement.lang] || B.notes.pt)) || []).map(n => `<li>${esc(n)}</li>`).join('');
+  for(const [k, id] of [['windows', 'BetaWin'], ['linux', 'BetaLinux']]){
+    const f = B.files[k], a = $('#btn' + id); a.hidden = !f; if(!f) continue;
+    a.href = f.url; a.setAttribute('download', ''); $('#meta' + id).textContent = `${f.name} · ${fmtMB(f.size)} · SHA-256 ${f.sha256}`;
+  }
+  const fb = B.feedback;
+  $('#btnBetaFb').hidden = !fb;
+  if(fb) $('#btnBetaFb').href = fb.url + '?usp=pp_url&' + fb.type + '=' + encodeURIComponent(`[BETA ${B.version}] ` + T('Opinião pelo site', 'Feedback from the website')) + '&' + fb.info + '=' + encodeURIComponent(`Beta ${B.version} · ${isLinux ? 'Linux' : /Windows/.test(navigator.userAgent) ? 'Windows' : 'other'} (website)`);
+}
 function render(){
+  renderBeta();
   $('#siteUrl').textContent = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
   if(!R) return;
   const date = R.date ? new Date(R.date + 'T12:00:00').toLocaleDateString(T('pt-BR', 'en-GB'), {day:'numeric', month:'long', year:'numeric'}) : '';
@@ -228,7 +268,6 @@ function render(){
   $('#sha').innerHTML = Object.values(R.files || {}).map(f => `SHA-256 ${f.name}: <code style="font-size:11px">${f.sha256}</code>`).join('<br>');
 }
 // Highlight the download for this computer
-const isLinux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
 const rec = isLinux ? '#cardLinux' : '#cardWin';
 $(rec).classList.add('rec'); $(rec).querySelectorAll('.rec-tag').forEach(t => t.hidden = false);
 if(isLinux) $('.dl').prepend($('#cardLinux'));
@@ -239,6 +278,11 @@ document.querySelectorAll('#btnWin, #btnLinux').forEach(b => b.addEventListener(
   if(b.getAttribute('aria-disabled') || !window.goatcounter || !window.goatcounter.count) return;
   window.goatcounter.count({path: b.id === 'btnWin' ? 'download-windows' : 'download-linux', title: 'Download ' + (b.id === 'btnWin' ? 'Windows' : 'Linux') + (R ? ' ' + R.version : ''), event: true});
 }));
+const count = (path, title) => { if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({path, title, event:true}); };
+$('#btnBetaWin').onclick = () => count('download-beta-windows', 'Download beta Windows ' + B.version);
+$('#btnBetaLinux').onclick = () => count('download-beta-linux', 'Download beta Linux ' + B.version);
+$('#btnBetaFb').onclick = () => count('beta-feedback', 'Beta feedback ' + B.version);
+fetch('beta.json', {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(j => { B = j; render(); if(location.hash === '#beta') $('#beta').scrollIntoView(); }).catch(() => {});
 fetch('latest.json', {cache:'no-store'}).then(r => r.json()).then(j => { R = j; render(); })
   .catch(() => { $('#ver').textContent = T('Não foi possível carregar a versão.', 'Could not load the version.'); });
 </script>
