@@ -1,10 +1,12 @@
 {
-  "version": "1.5.0-beta.1",
+  "version": "1.5.0-beta.2",
   "date": "2026-11-29",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.1/Maranata-Presenter-Beta-Setup-1.5.0-beta.1.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.1/Maranata-Presenter-Beta-1.5.0-beta.1.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.2/Maranata-Presenter-Beta-Setup-1.5.0-beta.2.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.2/Maranata-Presenter-Beta-1.5.0-beta.2.AppImage",
   "notes": {
     "pt": [
+      "Novo na beta 2: mudar o tamanho dos painéis foi refeito — nada fica cortado nem esticado, e a prévia acompanha o painel. (As alturas salvas voltam ao normal uma vez.)",
+      "Novo na beta 2: o programa avisa se a fonte no OBS está com o tamanho errado (imagem com borda ou borrada), e “Arrastar para o OBS” cria a fonte já no tamanho certo.",
       "Letras em português e inglês juntas: dois painéis lado a lado (como em Trombetas e Festas) ou uma acima da outra.",
       "Bíblia com busca rápida: comece a digitar o livro, o capítulo e o versículo, como no Holyrics.",
       "OBS: mande o slide ao vivo para a transmissão (tela cheia, fundo transparente ou faixa inferior).",
@@ -12,6 +14,8 @@
       "Janelas e menus redesenhados: arraste pela barra de título, use as setas do teclado nos menus."
     ],
     "en": [
+      "New in beta 2: panel resizing was redone — nothing gets cut or stretched, and the preview resizes with its panel. (Saved heights reset once.)",
+      "New in beta 2: the program warns when the OBS source has the wrong size (border or blurred picture), and “Drag to OBS” creates the source at the right size.",
       "Portuguese and English lyrics together: two panels side by side (as in Trombetas e Festas) or one above the other.",
       "Quick Bible search: just start typing the book, chapter and verse, as in Holyrics.",
       "OBS: send the live slide to the broadcast (full screen, transparent background or lower third).",
@@ -21,16 +25,16 @@
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Beta-Setup-1.5.0-beta.1.exe",
-      "size": 84329778,
-      "sha256": "8ce03a7c16342714977f275a2e3882c584d0d752ddedd8dc8a15d897d3dd0843",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.1/Maranata-Presenter-Beta-Setup-1.5.0-beta.1.exe"
+      "name": "Maranata-Presenter-Beta-Setup-1.5.0-beta.2.exe",
+      "size": 84331746,
+      "sha256": "b6987256b4ee2a6d1ff47e9534cdd7e173a60bf88abb23ea89bf1d2a4ef29e90",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.2/Maranata-Presenter-Beta-Setup-1.5.0-beta.2.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-Beta-1.5.0-beta.1.AppImage",
-      "size": 114917352,
-      "sha256": "367b6db457c34c1688c6f512c869ffad99003b90351d2218ab9e6d17992268ee",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.1/Maranata-Presenter-Beta-1.5.0-beta.1.AppImage"
+      "name": "Maranata-Presenter-Beta-1.5.0-beta.2.AppImage",
+      "size": 114921448,
+      "sha256": "970b6108dee1f3891cf9dc286b41d5f030ce5372f99b5bbb84555389dcd6d639",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.2/Maranata-Presenter-Beta-1.5.0-beta.2.AppImage"
     }
   },
   "feedback": {
