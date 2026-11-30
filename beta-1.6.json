@@ -1,10 +1,15 @@
 {
-  "version": "1.6.0-beta.1",
+  "version": "1.6.0-beta.2",
   "date": "2026-11-30",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-1.6.0-beta.1.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.2/Maranata-Presenter-Beta-Setup-1.6.0-beta.2.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.2/Maranata-Presenter-Beta-1.6.0-beta.2.AppImage",
   "notes": {
     "pt": [
+      "Corrigido na beta 2: um vídeo parado podia continuar com som, invisível, no projetor.",
+      "Novo na beta 2: a janela principal foi redesenhada, com barra de menus, ordem da música acima dos slides e ferramentas em abas embaixo. Vermelho é só o que está na tela; dourado é o próximo. A Bíblia continua igual.",
+      "Novo na beta 2: Voltar. Limpou sem querer? F1 traz tudo de volta; F2 o texto, F3 o vídeo (de onde parou), F4 o fundo, F6 o aviso, F9 o relógio.",
+      "Novo na beta 2: teclas A S D F para as estrofes, C coro, B ponte. Tela preta agora é F7 e logo F8. Setas para cima e para baixo olham o culto sem mudar a tela. Editar é Ctrl+E.",
+      "Novo na beta 2: slides nunca ficam amassados, troca de slide sem piscar, barra de estado, e a janela abre onde estava.",
       "Projetor independente: a tela do projetor agora funciona separada dos controles. Se os controles travarem, a imagem, o vídeo e a contagem continuam.",
       "Recuperação automática: se os controles falharem, voltam sozinhos em instantes, no mesmo slide, sem mexer no projetor.",
       "Salvamento imediato: cada mudança é gravada no disco na hora, de um jeito feito para resistir a quedas de energia.",
@@ -15,6 +20,11 @@
       "Tudo da beta 1.5 também está aqui: letras em dois idiomas, OBS, busca rápida da Bíblia e as três aparências."
     ],
     "en": [
+      "Fixed in beta 2: a stopped video could go on sounding, invisibly, on the projector.",
+      "New in beta 2: the main window was redesigned, with a menu bar, the order of the song above the slides, and tools in tabs at the bottom. Red is only what is live; gold is what comes next. The Bible stays the same.",
+      "New in beta 2: Bring back. Cleared something by mistake? F1 brings everything back; F2 the text, F3 the video (from where it was), F4 the background, F6 the alert, F9 the clock.",
+      "New in beta 2: keys A S D F for the verses, C chorus, B bridge. Black is now F7 and logo F8. Up and down look through the service without changing the screen. Edit is Ctrl+E.",
+      "New in beta 2: slides never get squashed, slides change without dimming, a status bar, and the window opens where it was.",
       "Independent projector: the projector screen now runs separately from the controls. If the controls freeze, the picture, the video and the countdown go on.",
       "Automatic recovery: if the controls fail, they come back by themselves in moments, on the same slide, without touching the projector.",
       "Immediate saving: every change is written to the disk at once, in a way made to survive power cuts.",
@@ -27,16 +37,16 @@
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe",
-      "size": 84350512,
-      "sha256": "d2f04b5b69a8bdbaec6fa253efdbd83db3b63de906feb1cce79e4b604efdb1ef",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe"
+      "name": "Maranata-Presenter-Beta-Setup-1.6.0-beta.2.exe",
+      "size": 84362508,
+      "sha256": "ab2d5d4873ecc9999f3920a0b9106853d99f2ee6667b4c511aff277fa983b875",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.2/Maranata-Presenter-Beta-Setup-1.6.0-beta.2.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-Beta-1.6.0-beta.1.AppImage",
-      "size": 114946024,
-      "sha256": "3ad3ed7abea0379a07da6e7d07f299d34adc3145614bc3f9fb62420430a4a614",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-1.6.0-beta.1.AppImage"
+      "name": "Maranata-Presenter-Beta-1.6.0-beta.2.AppImage",
+      "size": 114962408,
+      "sha256": "ac28d7f993c4dcf9a2416fd0581ae0bb84c2d0437192b36a15598d632a74ef5b",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.2/Maranata-Presenter-Beta-1.6.0-beta.2.AppImage"
     }
   },
   "feedback": {
