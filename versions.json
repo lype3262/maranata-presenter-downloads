@@ -1,0 +1,97 @@
+[
+ {
+  "version": "1.6.0-beta.1",
+  "beta": true,
+  "date": "2026-11-30",
+  "files": {
+   "linux": {
+    "name": "Maranata-Presenter-Beta-1.6.0-beta.1.AppImage",
+    "size": 114946024,
+    "sha256": "3ad3ed7abea0379a07da6e7d07f299d34adc3145614bc3f9fb62420430a4a614",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-1.6.0-beta.1.AppImage"
+   },
+   "windows": {
+    "name": "Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe",
+    "size": 84350512,
+    "sha256": "d2f04b5b69a8bdbaec6fa253efdbd83db3b63de906feb1cce79e4b604efdb1ef",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe"
+   }
+  }
+ },
+ {
+  "version": "1.5.0-beta.2",
+  "beta": true,
+  "date": "2026-11-29",
+  "files": {
+   "linux": {
+    "name": "Maranata-Presenter-Beta-1.5.0-beta.2.AppImage",
+    "size": 114921448,
+    "sha256": "970b6108dee1f3891cf9dc286b41d5f030ce5372f99b5bbb84555389dcd6d639",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.2/Maranata-Presenter-Beta-1.5.0-beta.2.AppImage"
+   },
+   "windows": {
+    "name": "Maranata-Presenter-Beta-Setup-1.5.0-beta.2.exe",
+    "size": 84331746,
+    "sha256": "b6987256b4ee2a6d1ff47e9534cdd7e173a60bf88abb23ea89bf1d2a4ef29e90",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.2/Maranata-Presenter-Beta-Setup-1.5.0-beta.2.exe"
+   }
+  }
+ },
+ {
+  "version": "1.5.0-beta.1",
+  "beta": true,
+  "date": "2026-11-29",
+  "files": {
+   "linux": {
+    "name": "Maranata-Presenter-Beta-1.5.0-beta.1.AppImage",
+    "size": 114917352,
+    "sha256": "367b6db457c34c1688c6f512c869ffad99003b90351d2218ab9e6d17992268ee",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.1/Maranata-Presenter-Beta-1.5.0-beta.1.AppImage"
+   },
+   "windows": {
+    "name": "Maranata-Presenter-Beta-Setup-1.5.0-beta.1.exe",
+    "size": 84329778,
+    "sha256": "8ce03a7c16342714977f275a2e3882c584d0d752ddedd8dc8a15d897d3dd0843",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.5.0-beta.1/Maranata-Presenter-Beta-Setup-1.5.0-beta.1.exe"
+   }
+  }
+ },
+ {
+  "version": "1.4.1",
+  "beta": false,
+  "date": "2026-11-27",
+  "files": {
+   "linux": {
+    "name": "Maranata-Presenter-1.4.1.AppImage",
+    "size": 114900968,
+    "sha256": "90aedf85c551914a743fb2f737770832ccb543f91efae367cd0ec1553d306d5a",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.1/Maranata-Presenter-1.4.1.AppImage"
+   },
+   "windows": {
+    "name": "Maranata-Presenter-Setup-1.4.1.exe",
+    "size": 84310314,
+    "sha256": "58bcc511a9de3a6ca03a5c7e64f3d71033f38f722d4e78066f4415d464876f84",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.1/Maranata-Presenter-Setup-1.4.1.exe"
+   }
+  }
+ },
+ {
+  "version": "1.4.0",
+  "beta": false,
+  "date": "2026-11-27",
+  "files": {
+   "linux": {
+    "name": "Maranata-Presenter-1.4.0.AppImage",
+    "size": 114847720,
+    "sha256": "6b75976c905b34ffa64329fee7e51aad305564b9c0ee49487d7204e7a1a38601",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-1.4.0.AppImage"
+   },
+   "windows": {
+    "name": "Maranata-Presenter-Setup-1.4.0.exe",
+    "size": 84271212,
+    "sha256": "97deab4e840b33e797e9cd8943aafa9baac20aecb93f04534964b0caf330b300",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.4.0/Maranata-Presenter-Setup-1.4.0.exe"
+   }
+  }
+ }
+]

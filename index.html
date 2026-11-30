@@ -80,6 +80,13 @@ code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;pad
 #lightbox p{color:#eee;text-align:center;margin:8px 0 0;font-size:14px}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px;text-align:center}
 [hidden]{display:none!important}
+.vwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.vers{width:100%;border-collapse:collapse;background:var(--panel);font-size:15px}
+.vers th,.vers td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.vers tbody tr:last-child td{border-bottom:0}.vers th{color:var(--muted);font-size:14px}
+.vers .kind{margin-left:8px;color:var(--muted)}.vers .sz{color:var(--muted);font-size:13px}
+.bcard+.bcard{margin-top:16px}.bcard h4{margin:0 0 2px;font-size:20px}
+#beta>.sub,#versions>.sub{color:var(--muted);font-size:14px}
 [data-lang-en]{display:none} html[lang="en"] [data-lang-pt]{display:none} html[lang="en"] [data-lang-en]{display:revert}
 @media (max-width:560px){header.top .motto{display:none} .hero{padding-top:36px}}
 @media (max-width:420px){header.top .wrap{gap:8px} header.top img{height:22px} header.top .name{font-size:16px;min-width:0;line-height:1.2} .lang button{padding:3px 7px}}
@@ -99,7 +106,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
   <p class="lead" data-lang-pt>Letras, Bíblia, apresentações e mídia no projetor, na transmissão e no palco — feito para os cultos da Igreja Cristã Maranata.</p>
   <p class="lead" data-lang-en>Lyrics, Bible, presentations and media on the projector, livestream and stage — made for Igreja Cristã Maranata services.</p>
   <div class="ver" id="ver"><span data-lang-pt>Carregando versão…</span><span data-lang-en>Loading version…</span></div>
-  <p id="betaHint" hidden style="margin:10px 0 0;font-size:14px"><a href="#beta"><span data-lang-pt>Quer testar a próxima versão? Baixe a beta</span><span data-lang-en>Want to test the next version? Get the beta</span></a></p>
+  <p id="betaHint" hidden style="margin:10px 0 0;font-size:14px"><a href="#beta"><span data-lang-pt>Quer testar a próxima versão? Veja as betas</span><span data-lang-en>Want to test the next version? See the betas</span></a></p>
+  <p style="margin:4px 0 0;font-size:14px"><a href="#versions"><span data-lang-pt>Todas as versões para baixar</span><span data-lang-en>All versions to download</span></a></p>
 
   <div class="dl">
     <div class="card" id="cardWin">
@@ -141,22 +149,19 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
   </section>
 
   <section id="beta" hidden>
-    <h3><span data-lang-pt>Versão beta</span><span data-lang-en>Beta version</span> <span id="betaVer"></span></h3>
-    <div class="card">
-      <p style="margin-top:0" data-lang-pt>Ajude a testar a próxima versão antes de ela ser lançada e conte o que achou. Ela é um programa separado, <b>Maranata Presenter Beta</b>: instala ao lado do normal, com os próprios dados. <b>Não use a beta nos cultos</b> — pode ter erros.</p>
-      <p style="margin-top:0" data-lang-en>Help test the next version before it’s released, and say what you think. It’s a separate program, <b>Maranata Presenter Beta</b>: it installs next to the normal one, with its own data. <b>Don’t use the beta in services</b> — it may have bugs.</p>
-      <b data-lang-pt>O que há para testar</b><b data-lang-en>What to test</b>
-      <ul class="news" id="betaList" style="margin-top:4px"></ul>
-      <div class="dl" style="margin:16px 0 0;max-width:none">
-        <div><a class="btn alt" id="btnBetaWin" hidden>⬇ <span data-lang-pt>Beta para Windows</span><span data-lang-en>Beta for Windows</span></a><div class="meta" id="metaBetaWin"></div></div>
-        <div><a class="btn alt" id="btnBetaLinux" hidden>⬇ <span data-lang-pt>Beta para Linux</span><span data-lang-en>Beta for Linux</span></a><div class="meta" id="metaBetaLinux"></div></div>
-      </div>
-      <p style="margin:18px 0 8px" data-lang-pt>Testou? Use o botão <b>Opinião</b> dentro da beta, ou envie por aqui:</p>
-      <p style="margin:18px 0 8px" data-lang-en>Tried it? Use the <b>Feedback</b> button inside the beta, or send it here:</p>
-      <a class="btn" id="btnBetaFb" target="_blank" rel="noopener" style="max-width:420px"><span data-lang-pt>Enviar opinião sobre a beta</span><span data-lang-en>Send beta feedback</span></a>
-      <p class="sub" style="margin:12px 0 0" data-lang-pt>A sincronização fica desligada na beta, para os testes nunca mudarem as músicas da igreja. Para testar com as suas músicas: faça um Backup no programa normal e restaure na beta.</p>
-      <p class="sub" style="margin:12px 0 0" data-lang-en>Sync is off in the beta, so tests can never change your church’s songs. To try it with your own songs: make a Backup in the normal program and Restore it in the beta.</p>
-    </div>
+    <h3 data-lang-pt>Versões beta</h3><h3 data-lang-en>Beta versions</h3>
+    <p style="margin-top:0" data-lang-pt>Ajude a testar as próximas versões antes de serem lançadas e conte o que achou. Cada beta é um programa separado: instala ao lado do normal e das outras betas, com os próprios dados. <b>Não use uma beta nos cultos</b>, ela pode ter erros.</p>
+    <p style="margin-top:0" data-lang-en>Help test the next versions before they’re released, and say what you think. Each beta is a separate program: it installs next to the normal one and the other betas, with its own data. <b>Don’t use a beta in services</b>, it may have bugs.</p>
+    <div id="betaCards"></div>
+    <p class="sub" style="margin:16px 0 0" data-lang-pt>A sincronização fica desligada nas betas, para os testes nunca mudarem as músicas da igreja. Para testar com as suas músicas: faça um Backup no programa normal e restaure na beta. Use uma beta de cada vez: abertas juntas, só uma fica com o controle pelo celular e o OBS.</p>
+    <p class="sub" style="margin:16px 0 0" data-lang-en>Sync is off in the betas, so tests can never change your church’s songs. To try one with your own songs: make a Backup in the normal program and Restore it in the beta. Use one beta at a time: if both are open, only one gets the phone remote and OBS.</p>
+  </section>
+
+  <section id="versions" hidden>
+    <h3 data-lang-pt>Todas as versões</h3><h3 data-lang-en>All versions</h3>
+    <div class="vwrap"><table class="vers"><thead><tr><th data-lang-pt>Versão</th><th data-lang-en>Version</th><th data-lang-pt>Data</th><th data-lang-en>Date</th><th>Windows</th><th>Linux</th></tr></thead><tbody id="verRows"></tbody></table></div>
+    <p class="sub" style="margin:12px 0 0" data-lang-pt>As versões antigas ficam disponíveis para quem precisar voltar. Antes de instalar uma versão mais antiga, faça um Backup.</p>
+    <p class="sub" style="margin:12px 0 0" data-lang-en>Older versions stay available in case you need to go back. Make a Backup before installing an older version.</p>
   </section>
 
   <section>
@@ -229,26 +234,36 @@ function setLang(l){
   render();
 }
 document.querySelectorAll('[data-set-lang]').forEach(b => b.onclick = () => setLang(b.dataset.setLang));
-let R = null, B = null;
+let R = null;
 const T = (pt, en) => document.documentElement.lang === 'en' ? en : pt;
 const esc = n => String(n).replace(/[<>&]/g, c => ({'<':'&lt;', '>':'&gt;', '&':'&amp;'}[c]));
-// Beta section: shown only while there is a beta newer than the released version
+// Beta section: every beta that is newer than the released version. Each one is a separate program.
+const BETAS = [{file:'beta-1.6.json', name:'Maranata Presenter Beta 1.6', pt:'Beta de confiabilidade: feita para não falhar durante o culto.', en:'Reliability beta: made not to fail during a service.'},
+               {file:'beta.json', name:'Maranata Presenter Beta', pt:'Beta 1.5: novo visual, dois idiomas e OBS.', en:'Beta 1.5: new look, two languages and OBS.'}];
+let V = null;
+const num = v => String(v).split('-')[0].split('.').map(Number), newer = (a, b) => { for(let i = 0; i < 3; i++) if(a[i] !== b[i]) return a[i] > b[i]; return false; };
+const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString(T('pt-BR', 'en-GB'), {day:'numeric', month:'long', year:'numeric'});
+const okUrl = u => /^https:\/\/github\.com\/lype3262\/maranata-presenter-downloads\//.test(u) ? esc(u).replace(/"/g, '') : '#';
 function renderBeta(){
-  const num = v => String(v).split('-')[0].split('.').map(Number), newer = (a, b) => { for(let i = 0; i < 3; i++) if(a[i] !== b[i]) return a[i] > b[i]; return false; };
-  const on = !!(B && B.version && B.files && !(R && !newer(num(B.version), num(R.version))));
-  $('#beta').hidden = !on; $('#betaHint').hidden = !on; if(!on) return;
-  $('#betaVer').textContent = B.version;
-  $('#betaList').innerHTML = ((B.notes && (B.notes[document.documentElement.lang] || B.notes.pt)) || []).map(n => `<li>${esc(n)}</li>`).join('');
-  for(const [k, id] of [['windows', 'BetaWin'], ['linux', 'BetaLinux']]){
-    const f = B.files[k], a = $('#btn' + id); a.hidden = !f; if(!f) continue;
-    a.href = f.url; a.setAttribute('download', ''); $('#meta' + id).textContent = `${f.name} · ${fmtMB(f.size)} · SHA-256 ${f.sha256}`;
-  }
-  const fb = B.feedback;
-  $('#btnBetaFb').hidden = !fb;
-  if(fb) $('#btnBetaFb').href = fb.url + '?usp=pp_url&' + fb.type + '=' + encodeURIComponent(`[BETA ${B.version}] ` + T('Opinião pelo site', 'Feedback from the website')) + '&' + fb.info + '=' + encodeURIComponent(`Beta ${B.version} · ${isLinux ? 'Linux' : /Windows/.test(navigator.userAgent) ? 'Windows' : 'other'} (website)`);
+  const list = BETAS.filter(x => { const B = x.data; return B && B.version && B.files && !(R && !newer(num(B.version), num(R.version))); });
+  $('#beta').hidden = $('#betaHint').hidden = !list.length;
+  $('#betaCards').innerHTML = list.map(x => {
+    const B = x.data, fb = B.feedback, notes = (B.notes && (B.notes[document.documentElement.lang] || B.notes.pt)) || [];
+    const dl = (k, label) => { const f = B.files[k]; return f ? `<div><a class="btn alt" data-count="download-beta-${k}" data-v="${esc(B.version)}" href="${okUrl(f.url)}" download>⬇ ${label}</a><div class="meta">${esc(f.name)}, ${fmtMB(f.size)}<br>SHA-256 ${esc(f.sha256)}</div></div>` : ''; };
+    const link = fb ? fb.url + '?usp=pp_url&' + fb.type + '=' + encodeURIComponent(`[BETA ${B.version}] ` + T('Opinião pelo site', 'Feedback from the website')) + '&' + fb.info + '=' + encodeURIComponent(`Beta ${B.version} · ${isLinux ? 'Linux' : /Windows/.test(navigator.userAgent) ? 'Windows' : 'other'} (website)`) : '';
+    return `<div class="card bcard"><h4>${esc(x.name)} <span style="color:var(--muted);font-weight:400">${esc(B.version)}</span></h4><p class="sub">${T(x.pt, x.en)}${B.date ? ' ' + fmtDate(B.date) + '.' : ''}</p>
+      <b>${T('O que há para testar', 'What to test')}</b><ul class="news" style="margin-top:4px">${notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
+      <div class="dl" style="margin:16px 0 0;max-width:none">${dl('windows', T('Beta para Windows', 'Beta for Windows'))}${dl('linux', T('Beta para Linux', 'Beta for Linux'))}</div>
+      ${fb ? `<p style="margin:18px 0 8px">${T('Testou? Use o botão <b>Opinião</b> dentro da beta, ou envie por aqui:', 'Tried it? Use the <b>Feedback</b> button inside the beta, or send it here:')}</p><a class="btn" data-count="beta-feedback" data-v="${esc(B.version)}" href="${esc(link).replace(/"/g, '&quot;')}" target="_blank" rel="noopener" style="max-width:420px">${T('Enviar opinião sobre esta beta', 'Send feedback about this beta')}</a>` : ''}</div>`;
+  }).join('');
+}
+function renderVersions(){
+  $('#versions').hidden = !(V && V.length); if(!V) return;
+  const cell = (o, k) => { const f = o.files[k]; return f ? `<a data-count="download-list-${k}" data-v="${esc(o.version)}" href="${okUrl(f.url)}" title="SHA-256 ${esc(f.sha256)}" download>${T('Baixar', 'Download')}</a> <span class="sz">${fmtMB(f.size)}</span>` : T('Não há', 'None'); };
+  $('#verRows').innerHTML = V.map(o => `<tr><td><b>${esc(o.version)}</b><span class="kind">${o.beta ? 'Beta' : R && R.version === o.version ? T('Estável, atual', 'Stable, current') : T('Estável', 'Stable')}</span></td><td>${fmtDate(o.date)}</td><td>${cell(o, 'windows')}</td><td>${cell(o, 'linux')}</td></tr>`).join('');
 }
 function render(){
-  renderBeta();
+  renderBeta(); renderVersions();
   $('#siteUrl').textContent = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
   if(!R) return;
   const date = R.date ? new Date(R.date + 'T12:00:00').toLocaleDateString(T('pt-BR', 'en-GB'), {day:'numeric', month:'long', year:'numeric'}) : '';
@@ -279,10 +294,10 @@ document.querySelectorAll('#btnWin, #btnLinux').forEach(b => b.addEventListener(
   window.goatcounter.count({path: b.id === 'btnWin' ? 'download-windows' : 'download-linux', title: 'Download ' + (b.id === 'btnWin' ? 'Windows' : 'Linux') + (R ? ' ' + R.version : ''), event: true});
 }));
 const count = (path, title) => { if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({path, title, event:true}); };
-$('#btnBetaWin').onclick = () => count('download-beta-windows', 'Download beta Windows ' + B.version);
-$('#btnBetaLinux').onclick = () => count('download-beta-linux', 'Download beta Linux ' + B.version);
-$('#btnBetaFb').onclick = () => count('beta-feedback', 'Beta feedback ' + B.version);
-fetch('beta.json', {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(j => { B = j; render(); if(location.hash === '#beta') $('#beta').scrollIntoView(); }).catch(() => {});
+document.addEventListener('click', e => { const a = e.target.closest('[data-count]'); if(a) count(a.dataset.count, a.dataset.count.replace(/-/g, ' ') + ' ' + a.dataset.v); });
+const jump = () => { if(location.hash === '#beta' || location.hash === '#versions') $(location.hash).scrollIntoView(); };
+BETAS.forEach(x => fetch(x.file, {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(j => { x.data = j; render(); jump(); }).catch(() => {}));
+fetch('versions.json', {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(j => { V = j; render(); jump(); }).catch(() => {});
 fetch('latest.json', {cache:'no-store'}).then(r => r.json()).then(j => { R = j; render(); })
   .catch(() => { $('#ver').textContent = T('Não foi possível carregar a versão.', 'Could not load the version.'); });
 </script>

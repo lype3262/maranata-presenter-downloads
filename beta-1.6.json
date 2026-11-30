@@ -1,0 +1,47 @@
+{
+  "version": "1.6.0-beta.1",
+  "date": "2026-11-30",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-1.6.0-beta.1.AppImage",
+  "notes": {
+    "pt": [
+      "Projetor independente: a tela do projetor agora funciona separada dos controles. Se os controles travarem, a imagem, o vídeo e a contagem continuam.",
+      "Recuperação automática: se os controles falharem, voltam sozinhos em instantes, no mesmo slide, sem mexer no projetor.",
+      "Salvamento imediato: cada mudança é gravada no disco na hora, de um jeito feito para resistir a quedas de energia.",
+      "A tela não apaga sozinha durante a projeção, e o projetor volta sozinho se o cabo for desconectado e conectado de novo. (Teste com o seu projetor e conte como foi.)",
+      "Registro: se algo der errado, um arquivo diz o que aconteceu, e você pode enviá-lo junto com a opinião.",
+      "Nova aba Vídeos: uma pasta permanente com subpastas para separar os louvores. Duplo clique mostra o vídeo com som e, no fim, a tela limpa sozinha.",
+      "Duplo clique em um slide inicia a projeção, e os quadrados da Bíblia ocupam todo o espaço.",
+      "Tudo da beta 1.5 também está aqui: letras em dois idiomas, OBS, busca rápida da Bíblia e as três aparências."
+    ],
+    "en": [
+      "Independent projector: the projector screen now runs separately from the controls. If the controls freeze, the picture, the video and the countdown go on.",
+      "Automatic recovery: if the controls fail, they come back by themselves in moments, on the same slide, without touching the projector.",
+      "Immediate saving: every change is written to the disk at once, in a way made to survive power cuts.",
+      "The display stays awake while projecting, and the projector comes back by itself if its cable is unplugged and plugged in again. (Try it with your projector and say how it went.)",
+      "Log file: if something goes wrong, a file says what happened, and you can send it with your feedback.",
+      "New Videos tab: a permanent folder with subfolders for sorting the songs. Double-click shows the video with sound, and the screen clears at the end.",
+      "Double-click a slide to start projection, and the Bible squares fill the whole space.",
+      "Everything in beta 1.5 is here too: lyrics in two languages, OBS, quick Bible search and the three appearances."
+    ]
+  },
+  "files": {
+    "windows": {
+      "name": "Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe",
+      "size": 84350512,
+      "sha256": "d2f04b5b69a8bdbaec6fa253efdbd83db3b63de906feb1cce79e4b604efdb1ef",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-Setup-1.6.0-beta.1.exe"
+    },
+    "linux": {
+      "name": "Maranata-Presenter-Beta-1.6.0-beta.1.AppImage",
+      "size": 114946024,
+      "sha256": "3ad3ed7abea0379a07da6e7d07f299d34adc3145614bc3f9fb62420430a4a614",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.0-beta.1/Maranata-Presenter-Beta-1.6.0-beta.1.AppImage"
+    }
+  },
+  "feedback": {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3kv81CgrN5yM89TPXwv3L_T6As8p2zqaHsZF-R4ybg6L7rA/viewform",
+    "type": "entry.1186841732",
+    "info": "entry.410259054"
+  }
+}
