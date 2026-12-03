@@ -1,49 +1,71 @@
 {
-  "version": "1.6.3",
-  "date": "2026-12-01",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.3/Maranata-Presenter-Setup-1.6.3.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.3/Maranata-Presenter-1.6.3.AppImage",
+  "version": "1.7.0",
+  "date": "2026-12-03",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-Setup-1.7.0.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-1.7.0.AppImage",
   "notes": {
     "pt": [
-      "Nova janela principal: barra de menus, ordem da música acima dos slides e ferramentas em abas embaixo. Vermelho é só o que está na tela; dourado é o próximo. A Bíblia continua com o mesmo visual e a mesma busca.",
-      "Projetor independente: se os controles travarem, a imagem, o vídeo e a contagem continuam. Os controles voltam sozinhos, no mesmo slide.",
-      "Vídeos sem travadas em tela cheia no Windows.",
-      "Letras em dois idiomas (português e inglês) no mesmo slide ou alternadas.",
-      "OBS: letras e Bíblia direto na transmissão, em tela cheia, terço inferior ou fundo transparente.",
-      "Aba Vídeos: uma pasta permanente com subpastas para separar os louvores.",
-      "Voltar: limpou sem querer? F1 traz tudo de volta; F2 o texto, F3 o vídeo, F4 o fundo, F6 o aviso, F9 o relógio.",
-      "Teclas novas: A S D F estrofes, C coro, B ponte, F7 tela preta, F8 logo, Ctrl+E editar. ATENÇÃO: setas para cima e para baixo agora olham o culto sem mudar a tela; para trocar de slide use as setas para os lados, Page Up/Page Down ou espaço.",
-      "Salvamento imediato e seguro, registro de problemas, a tela não apaga durante a projeção, e o projetor volta sozinho se o cabo for reconectado.",
-      "Três aparências: Maranata, escura e clara. Quadrados da Bíblia maiores e duplo clique para projetar."
+      "Zoom: ao parar a projeção (Esc) a janela fica aberta, preta, no mesmo lugar e tamanho. O compartilhamento no Zoom continua e a próxima projeção aparece ali mesmo. Em tela cheia ou no projetor ela fecha como antes.",
+      "Culto como no Holyrics: vídeos, áudios e imagens entram na lista do culto (botão ＋ nas abas), junto com contagem regressiva e aviso (☰ do culto). Próximo / Anterior seguem tudo em ordem.",
+      "Atualização mais segura: mostra o progresso, confere o arquivo baixado e espera o programa fechar por completo antes de instalar. Se der errado, a versão atual abre de novo e avisa.",
+      "Pastas como no Holyrics: Áudio, Vídeos, Imagens e Arquivos, em C:\\Maranata Presenter, cada uma com sua aba e subpastas.",
+      "Copiar uma pasta do Holyrics: traz os arquivos com as subpastas, sem mexer nos originais.",
+      "Corrigido: se os controles reiniciassem, o OBS podia perder a imagem por um instante."
     ],
     "en": [
-      "New main window: a menu bar, the order of the song above the slides, and tools in tabs at the bottom. Red is only what is live; gold is what comes next. The Bible keeps the same look and search.",
-      "Independent projector: if the controls freeze, the picture, the video and the countdown go on. The controls come back by themselves, on the same slide.",
-      "Videos without full-screen stutter on Windows.",
-      "Lyrics in two languages (Portuguese and English) on the same slide or alternating.",
-      "OBS: lyrics and Bible straight into the stream, full screen, lower third or transparent.",
-      "Videos tab: a permanent folder with subfolders for sorting the songs.",
-      "Bring back: cleared something by mistake? F1 brings everything back; F2 the text, F3 the video, F4 the background, F6 the alert, F9 the clock.",
-      "New keys: A S D F verses, C chorus, B bridge, F7 black, F8 logo, Ctrl+E edit. NOTE: up and down now look through the service without changing the screen; to change slides use left/right, Page Up/Page Down or space.",
-      "Immediate, safe saving, a problem log, the display stays awake while projecting, and the projector comes back by itself when its cable is reconnected.",
-      "Three appearances: Maranata, dark and light. Bigger Bible squares, and double-click to project."
+      "Zoom: when you stop projecting (Esc), the window stays open, black, in the same place and size. Zoom sharing goes on and the next projection appears right there. Fullscreen or on a projector it closes as before.",
+      "Service like Holyrics: videos, audio and pictures go in the service list (＋ button in their tabs), along with a countdown and an alert (service ☰). Next / Back go through everything in order.",
+      "Safer updates: shows progress, checks the downloaded file and waits for the program to close completely before installing. If it fails, the current version opens again and says so.",
+      "Folders like Holyrics: Audio, Videos, Images and Files, in C:\\Maranata Presenter, each with its own tab and subfolders.",
+      "Copy a folder from Holyrics: brings the files with their subfolders, without touching the originals.",
+      "Fixed: if the controls restarted, OBS could lose the picture for a moment."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.6.3.exe",
-      "size": 84362824,
-      "sha256": "677683aa0614b683d9edf5ce6e85711409fa670cc36dcba0720434cd97c960ab",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.3/Maranata-Presenter-Setup-1.6.3.exe"
+      "name": "Maranata-Presenter-Setup-1.7.0.exe",
+      "size": 84372815,
+      "sha256": "44928992552d94c2b29a89b4304a48da60ba054947b46aebefb0c99b2094f8ed",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-Setup-1.7.0.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.6.3.AppImage",
-      "size": 114962408,
-      "sha256": "c6843041b65da90353ba04e2945544016c8aaa43a6fde6141e0fa0e86f459822",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.6.3/Maranata-Presenter-1.6.3.AppImage"
+      "name": "Maranata-Presenter-1.7.0.AppImage",
+      "size": 114974696,
+      "sha256": "ab8fa71aeaa402a12b81012f5777328851a2c525c4dea65cf5908af27d3e0050",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-1.7.0.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.6.3",
+      "date": "2026-12-01",
+      "notes": {
+        "pt": [
+          "Nova janela principal: barra de menus, ordem da música acima dos slides e ferramentas em abas embaixo. Vermelho é só o que está na tela; dourado é o próximo. A Bíblia continua com o mesmo visual e a mesma busca.",
+          "Projetor independente: se os controles travarem, a imagem, o vídeo e a contagem continuam. Os controles voltam sozinhos, no mesmo slide.",
+          "Vídeos sem travadas em tela cheia no Windows.",
+          "Letras em dois idiomas (português e inglês) no mesmo slide ou alternadas.",
+          "OBS: letras e Bíblia direto na transmissão, em tela cheia, terço inferior ou fundo transparente.",
+          "Aba Vídeos: uma pasta permanente com subpastas para separar os louvores.",
+          "Voltar: limpou sem querer? F1 traz tudo de volta; F2 o texto, F3 o vídeo, F4 o fundo, F6 o aviso, F9 o relógio.",
+          "Teclas novas: A S D F estrofes, C coro, B ponte, F7 tela preta, F8 logo, Ctrl+E editar. ATENÇÃO: setas para cima e para baixo agora olham o culto sem mudar a tela; para trocar de slide use as setas para os lados, Page Up/Page Down ou espaço.",
+          "Salvamento imediato e seguro, registro de problemas, a tela não apaga durante a projeção, e o projetor volta sozinho se o cabo for reconectado.",
+          "Três aparências: Maranata, escura e clara. Quadrados da Bíblia maiores e duplo clique para projetar."
+        ],
+        "en": [
+          "New main window: a menu bar, the order of the song above the slides, and tools in tabs at the bottom. Red is only what is live; gold is what comes next. The Bible keeps the same look and search.",
+          "Independent projector: if the controls freeze, the picture, the video and the countdown go on. The controls come back by themselves, on the same slide.",
+          "Videos without full-screen stutter on Windows.",
+          "Lyrics in two languages (Portuguese and English) on the same slide or alternating.",
+          "OBS: lyrics and Bible straight into the stream, full screen, lower third or transparent.",
+          "Videos tab: a permanent folder with subfolders for sorting the songs.",
+          "Bring back: cleared something by mistake? F1 brings everything back; F2 the text, F3 the video, F4 the background, F6 the alert, F9 the clock.",
+          "New keys: A S D F verses, C chorus, B bridge, F7 black, F8 logo, Ctrl+E edit. NOTE: up and down now look through the service without changing the screen; to change slides use left/right, Page Up/Page Down or space.",
+          "Immediate, safe saving, a problem log, the display stays awake while projecting, and the projector comes back by itself when its cable is reconnected.",
+          "Three appearances: Maranata, dark and light. Bigger Bible squares, and double-click to project."
+        ]
+      }
+    },
     {
       "version": "1.4.1",
       "date": "2026-11-27",
