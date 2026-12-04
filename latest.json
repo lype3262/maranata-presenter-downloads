@@ -1,41 +1,59 @@
 {
-  "version": "1.7.0",
-  "date": "2026-12-03",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-Setup-1.7.0.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-1.7.0.AppImage",
+  "version": "1.7.1",
+  "date": "2026-12-04",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-Setup-1.7.1.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-1.7.1.AppImage",
   "notes": {
     "pt": [
-      "Zoom: ao parar a projeção (Esc) a janela fica aberta, preta, no mesmo lugar e tamanho. O compartilhamento no Zoom continua e a próxima projeção aparece ali mesmo. Em tela cheia ou no projetor ela fecha como antes.",
-      "Culto como no Holyrics: vídeos, áudios e imagens entram na lista do culto (botão ＋ nas abas), junto com contagem regressiva e aviso (☰ do culto). Próximo / Anterior seguem tudo em ordem.",
-      "Atualização mais segura: mostra o progresso, confere o arquivo baixado e espera o programa fechar por completo antes de instalar. Se der errado, a versão atual abre de novo e avisa.",
-      "Pastas como no Holyrics: Áudio, Vídeos, Imagens e Arquivos, em C:\\Maranata Presenter, cada uma com sua aba e subpastas.",
-      "Copiar uma pasta do Holyrics: traz os arquivos com as subpastas, sem mexer nos originais.",
-      "Corrigido: se os controles reiniciassem, o OBS podia perder a imagem por um instante."
+      "Zoom: “Parar projeção” agora fecha a janela de saída. Ao projetar de novo, ela abre no mesmo lugar e tamanho em que estava.",
+      "Versículos adicionados ao culto aparecem nas mesmas versões marcadas para a tela (por exemplo português e inglês juntos), como na Bíblia ao vivo.",
+      "Código bem mais curto para ligar outro computador à sincronização pelo Google Drive. Os códigos antigos continuam funcionando.",
+      "Importar uma Bíblia ficou mais fácil: Almeida Revista e Corrigida (ARC) e NKJV aparecem pelo nome para importar o arquivo que a igreja tem. Aceita também OSIS XML e CSV, e dá para arrastar o arquivo para a lista."
     ],
     "en": [
-      "Zoom: when you stop projecting (Esc), the window stays open, black, in the same place and size. Zoom sharing goes on and the next projection appears right there. Fullscreen or on a projector it closes as before.",
-      "Service like Holyrics: videos, audio and pictures go in the service list (＋ button in their tabs), along with a countdown and an alert (service ☰). Next / Back go through everything in order.",
-      "Safer updates: shows progress, checks the downloaded file and waits for the program to close completely before installing. If it fails, the current version opens again and says so.",
-      "Folders like Holyrics: Audio, Videos, Images and Files, in C:\\Maranata Presenter, each with its own tab and subfolders.",
-      "Copy a folder from Holyrics: brings the files with their subfolders, without touching the originals.",
-      "Fixed: if the controls restarted, OBS could lose the picture for a moment."
+      "Zoom: “Stop projecting” now closes the output window. When you project again, it opens in the same place and size it was.",
+      "Bible verses added to the service show in the same versions ticked for the screen (for example Portuguese and English together), like the live Bible.",
+      "A much shorter code for joining another computer to Google Drive sync. Older codes still work.",
+      "Importing a Bible is easier: Almeida Revista e Corrigida (ARC) and NKJV are listed by name so you can import the file your church has. OSIS XML and CSV files work too, and you can drag the file onto the list."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.0.exe",
-      "size": 84372815,
-      "sha256": "44928992552d94c2b29a89b4304a48da60ba054947b46aebefb0c99b2094f8ed",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-Setup-1.7.0.exe"
+      "name": "Maranata-Presenter-Setup-1.7.1.exe",
+      "size": 84374966,
+      "sha256": "2c9894910cf8db0c97913305b65c51e0a79dc4283d35f98f57aa27ed23b0dfe2",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-Setup-1.7.1.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.0.AppImage",
+      "name": "Maranata-Presenter-1.7.1.AppImage",
       "size": 114974696,
-      "sha256": "ab8fa71aeaa402a12b81012f5777328851a2c525c4dea65cf5908af27d3e0050",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.0/Maranata-Presenter-1.7.0.AppImage"
+      "sha256": "cdd66096e090529da3449ca5b594fd4022c4fbf36130df457df9f74294255bde",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-1.7.1.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-03",
+      "notes": {
+        "pt": [
+          "Zoom: ao parar a projeção (Esc) a janela fica aberta, preta, no mesmo lugar e tamanho. O compartilhamento no Zoom continua e a próxima projeção aparece ali mesmo. Em tela cheia ou no projetor ela fecha como antes.",
+          "Culto como no Holyrics: vídeos, áudios e imagens entram na lista do culto (botão ＋ nas abas), junto com contagem regressiva e aviso (☰ do culto). Próximo / Anterior seguem tudo em ordem.",
+          "Atualização mais segura: mostra o progresso, confere o arquivo baixado e espera o programa fechar por completo antes de instalar. Se der errado, a versão atual abre de novo e avisa.",
+          "Pastas como no Holyrics: Áudio, Vídeos, Imagens e Arquivos, em C:\\Maranata Presenter, cada uma com sua aba e subpastas.",
+          "Copiar uma pasta do Holyrics: traz os arquivos com as subpastas, sem mexer nos originais.",
+          "Corrigido: se os controles reiniciassem, o OBS podia perder a imagem por um instante."
+        ],
+        "en": [
+          "Zoom: when you stop projecting (Esc), the window stays open, black, in the same place and size. Zoom sharing goes on and the next projection appears right there. Fullscreen or on a projector it closes as before.",
+          "Service like Holyrics: videos, audio and pictures go in the service list (＋ button in their tabs), along with a countdown and an alert (service ☰). Next / Back go through everything in order.",
+          "Safer updates: shows progress, checks the downloaded file and waits for the program to close completely before installing. If it fails, the current version opens again and says so.",
+          "Folders like Holyrics: Audio, Videos, Images and Files, in C:\\Maranata Presenter, each with its own tab and subfolders.",
+          "Copy a folder from Holyrics: brings the files with their subfolders, without touching the originals.",
+          "Fixed: if the controls restarted, OBS could lose the picture for a moment."
+        ]
+      }
+    },
     {
       "version": "1.6.3",
       "date": "2026-12-01",
