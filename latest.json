@@ -1,39 +1,57 @@
 {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "date": "2026-12-06",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-Setup-1.7.3.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-1.7.3.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-Setup-1.7.4.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-1.7.4.AppImage",
   "notes": {
     "pt": [
-      "Busca de louvores refeita: as palavras podem estar em qualquer ordem, acentos, vírgulas e quebras de linha não atrapalham, a tradução em inglês também é buscada, o título aparece primeiro e um pequeno erro de digitação ainda encontra. #12 acha só o número 12.",
-      "Tema com abas Louvores · Bíblia · Geral: alinhamento à esquerda, centro, direita ou justificado, espaçamento entre linhas, margens laterais, contorno nas letras, tamanho e cor da tradução. Os versículos da Bíblia podem ter o seu próprio estilo.",
-      "Louvores bilíngues: coloque o título em inglês no editor (em Tradução) e, quando as duas línguas estão na tela, o título aparece assim: O Sangue de Jesus [The Blood of Jesus], para os irmãos saberem em que língua vai ser cantado.",
-      "Dicas ao passar o mouse nos botões: o nome, o atalho do teclado e para que serve.",
-      "Nova página ⚙ Configurações → Slides e texto: idioma das letras, alinhamento, título em inglês e as opções da Bíblia (dividir versículos longos, só a referência, leitura alternada). Continuam também onde já estavam."
+      "Configurações → Sincronização: a parte do Google Drive ficava em “…” quando as Configurações eram abertas pela engrenagem ⚙ ou por Ctrl+vírgula. Agora aparece sempre (e o estado das pastas de mídia e do backup também se atualiza). Se o Google não responder em 20 segundos, aparece um aviso em vez de “…”.",
+      "OBS: quando a porta 7381 está ocupada, a janela do OBS agora diz qual programa está usando. Se for uma cópia antiga do Maranata Presenter que não fechou direito, ela é fechada sozinha e a ligação com o OBS liga. Quando a porta fica livre, a ligação começa sozinha.",
+      "OBS: ao fechar o Maranata Presenter, o OBS limpa a imagem na hora (antes ficava o último slide). Se o programa travar ou o computador desligar, o OBS limpa depois de 6 segundos e volta sozinho quando o programa abrir de novo.",
+      "O programa sempre termina de fechar: se algo segurar o fechamento, ele sai sozinho depois de 10 segundos, para não ficar uma cópia escondida segurando o OBS e o controle pelo celular."
     ],
     "en": [
-      "Song search rebuilt: words in any order, accents, commas and line breaks don't get in the way, the English translation is searched too, title matches come first and a small typo still finds the song. #12 finds number 12 only.",
-      "Theme with Songs · Bible · General tabs: left, centre, right or justified text, line spacing, side margins, outline on the letters, size and colour of the translation. Bible verses can have their own style.",
-      "Bilingual songs: type the English title in the editor (under Translation) and, when both languages are on screen, the title shows as O Sangue de Jesus [The Blood of Jesus], so everyone knows which language it will be sung in.",
-      "Hover tips on the buttons: the name, the keyboard shortcut and what it is for.",
-      "New ⚙ Settings → Slides and text page: lyrics language, alignment, the English title and the Bible options (split long verses, reference only, alternate reading). They also stay where they were."
+      "Settings → Sync: the Google Drive part stayed on “…” when Settings was opened with the ⚙ gear or Ctrl+comma. It now always shows (and the media folders and backup status refresh too). If Google doesn't answer within 20 seconds, a message shows instead of “…”.",
+      "OBS: when port 7381 is taken, the OBS window now says which program is using it. If it is an old copy of Maranata Presenter that didn't close properly, it is closed by itself and the OBS link comes on. When the port becomes free, the link starts by itself.",
+      "OBS: closing Maranata Presenter clears the picture in OBS at once (the last slide used to stay). If the program crashes or the computer goes off, OBS clears it after 6 seconds and comes back by itself when the program opens again.",
+      "The program always finishes closing: if something holds it up, it leaves by itself after 10 seconds, so no hidden copy stays behind holding OBS and the phone remote."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.3.exe",
-      "size": 84396380,
-      "sha256": "ac5d2793c613ab992edf15a4ee77774f667ae79ff6c7655f0cb1b9426e7f4665",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-Setup-1.7.3.exe"
+      "name": "Maranata-Presenter-Setup-1.7.4.exe",
+      "size": 84397921,
+      "sha256": "7af30484a83213a41d2cbe2394dfc9d7d8e1731e6ea854a3ec7ba6916bf2a07e",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-Setup-1.7.4.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.3.AppImage",
-      "size": 114999272,
-      "sha256": "4efe62c133879cf2dea28c583ec39097959199a0d5e497771ca6764d1fb8ea71",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-1.7.3.AppImage"
+      "name": "Maranata-Presenter-1.7.4.AppImage",
+      "size": 115003368,
+      "sha256": "7dc3b3a2619ae362b0f34bd400ca70a7243f1a3c406923ef27bf4d9b2443f22b",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-1.7.4.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.3",
+      "date": "2026-12-06",
+      "notes": {
+        "pt": [
+          "Busca de louvores refeita: as palavras podem estar em qualquer ordem, acentos, vírgulas e quebras de linha não atrapalham, a tradução em inglês também é buscada, o título aparece primeiro e um pequeno erro de digitação ainda encontra. #12 acha só o número 12.",
+          "Tema com abas Louvores · Bíblia · Geral: alinhamento à esquerda, centro, direita ou justificado, espaçamento entre linhas, margens laterais, contorno nas letras, tamanho e cor da tradução. Os versículos da Bíblia podem ter o seu próprio estilo.",
+          "Louvores bilíngues: coloque o título em inglês no editor (em Tradução) e, quando as duas línguas estão na tela, o título aparece assim: O Sangue de Jesus [The Blood of Jesus], para os irmãos saberem em que língua vai ser cantado.",
+          "Dicas ao passar o mouse nos botões: o nome, o atalho do teclado e para que serve.",
+          "Nova página ⚙ Configurações → Slides e texto: idioma das letras, alinhamento, título em inglês e as opções da Bíblia (dividir versículos longos, só a referência, leitura alternada). Continuam também onde já estavam."
+        ],
+        "en": [
+          "Song search rebuilt: words in any order, accents, commas and line breaks don't get in the way, the English translation is searched too, title matches come first and a small typo still finds the song. #12 finds number 12 only.",
+          "Theme with Songs · Bible · General tabs: left, centre, right or justified text, line spacing, side margins, outline on the letters, size and colour of the translation. Bible verses can have their own style.",
+          "Bilingual songs: type the English title in the editor (under Translation) and, when both languages are on screen, the title shows as O Sangue de Jesus [The Blood of Jesus], so everyone knows which language it will be sung in.",
+          "Hover tips on the buttons: the name, the keyboard shortcut and what it is for.",
+          "New ⚙ Settings → Slides and text page: lyrics language, alignment, the English title and the Bible options (split long verses, reference only, alternate reading). They also stay where they were."
+        ]
+      }
+    },
     {
       "version": "1.7.2",
       "date": "2026-12-06",
