@@ -1,37 +1,55 @@
 {
-  "version": "1.7.1",
-  "date": "2026-12-04",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-Setup-1.7.1.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-1.7.1.AppImage",
+  "version": "1.7.2",
+  "date": "2026-12-06",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-Setup-1.7.2.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-1.7.2.AppImage",
   "notes": {
     "pt": [
-      "Zoom: “Parar projeção” agora fecha a janela de saída. Ao projetar de novo, ela abre no mesmo lugar e tamanho em que estava.",
-      "Versículos adicionados ao culto aparecem nas mesmas versões marcadas para a tela (por exemplo português e inglês juntos), como na Bíblia ao vivo.",
-      "Código bem mais curto para ligar outro computador à sincronização pelo Google Drive. Os códigos antigos continuam funcionando.",
-      "Importar uma Bíblia ficou mais fácil: Almeida Revista e Corrigida (ARC) e NKJV aparecem pelo nome para importar o arquivo que a igreja tem. Aceita também OSIS XML e CSV, e dá para arrastar o arquivo para a lista."
+      "Configurações reorganizadas: uma janela com páginas (Geral, Telas, Controle remoto, Sincronização, Backup, Atualizações e ajuda). Abre também pela engrenagem ⚙ ao lado de “Iniciar projeção” ou com Ctrl+vírgula.",
+      "As abas da biblioteca agora são Músicas · Bíblia · Mídia; Apresentações, Vídeos, Imagens, Áudio e Arquivos ficam numa segunda linha embaixo de Mídia.",
+      "As pastas de mídia (Áudio, Vídeos, Imagens e Arquivos, com as subpastas) agora também sincronizam entre os computadores, pelo Google Drive da igreja ou pela pasta compartilhada. Cada pasta pode ser desligada em ⚙ Configurações → Sincronização.",
+      "Os arquivos são copiados em segundo plano, um de cada vez, e esperam enquanto projeta. Arquivos apagados em um computador vão para a Lixeira nos outros."
     ],
     "en": [
-      "Zoom: “Stop projecting” now closes the output window. When you project again, it opens in the same place and size it was.",
-      "Bible verses added to the service show in the same versions ticked for the screen (for example Portuguese and English together), like the live Bible.",
-      "A much shorter code for joining another computer to Google Drive sync. Older codes still work.",
-      "Importing a Bible is easier: Almeida Revista e Corrigida (ARC) and NKJV are listed by name so you can import the file your church has. OSIS XML and CSV files work too, and you can drag the file onto the list."
+      "Settings reorganised: one window with pages (General, Screens, Remote control, Sync, Backup, Updates and help). It also opens from the ⚙ gear next to “Start projection”, or with Ctrl+comma.",
+      "The library tabs are now Songs · Bible · Media; Presentations, Videos, Images, Audio and Files are in a second row under Media.",
+      "The media folders (Audio, Videos, Images and Files, with their subfolders) now sync between computers too, through the church's Google Drive or the shared folder. Each folder can be switched off in ⚙ Settings → Sync.",
+      "Files are copied in the background, one at a time, and wait while projecting. Files deleted on one computer go to the Recycle Bin on the others."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.1.exe",
-      "size": 84374966,
-      "sha256": "2c9894910cf8db0c97913305b65c51e0a79dc4283d35f98f57aa27ed23b0dfe2",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-Setup-1.7.1.exe"
+      "name": "Maranata-Presenter-Setup-1.7.2.exe",
+      "size": 84387704,
+      "sha256": "c7c2aeb3040f312f8068f7f8082390466dba1c451772d7f95eb853fdb12718c1",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-Setup-1.7.2.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.1.AppImage",
-      "size": 114974696,
-      "sha256": "cdd66096e090529da3449ca5b594fd4022c4fbf36130df457df9f74294255bde",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.1/Maranata-Presenter-1.7.1.AppImage"
+      "name": "Maranata-Presenter-1.7.2.AppImage",
+      "size": 114995176,
+      "sha256": "85411c0f1e6699c1e9bcfbaa26e2c00cce88b6305f6a4f345151452be1f15112",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-1.7.2.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.1",
+      "date": "2026-12-04",
+      "notes": {
+        "pt": [
+          "Zoom: “Parar projeção” agora fecha a janela de saída. Ao projetar de novo, ela abre no mesmo lugar e tamanho em que estava.",
+          "Versículos adicionados ao culto aparecem nas mesmas versões marcadas para a tela (por exemplo português e inglês juntos), como na Bíblia ao vivo.",
+          "Código bem mais curto para ligar outro computador à sincronização pelo Google Drive. Os códigos antigos continuam funcionando.",
+          "Importar uma Bíblia ficou mais fácil: Almeida Revista e Corrigida (ARC) e NKJV aparecem pelo nome para importar o arquivo que a igreja tem. Aceita também OSIS XML e CSV, e dá para arrastar o arquivo para a lista."
+        ],
+        "en": [
+          "Zoom: “Stop projecting” now closes the output window. When you project again, it opens in the same place and size it was.",
+          "Bible verses added to the service show in the same versions ticked for the screen (for example Portuguese and English together), like the live Bible.",
+          "A much shorter code for joining another computer to Google Drive sync. Older codes still work.",
+          "Importing a Bible is easier: Almeida Revista e Corrigida (ARC) and NKJV are listed by name so you can import the file your church has. OSIS XML and CSV files work too, and you can drag the file onto the list."
+        ]
+      }
+    },
     {
       "version": "1.7.0",
       "date": "2026-12-03",
