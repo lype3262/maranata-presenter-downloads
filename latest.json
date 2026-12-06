@@ -1,37 +1,57 @@
 {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "date": "2026-12-06",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-Setup-1.7.2.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-1.7.2.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-Setup-1.7.3.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-1.7.3.AppImage",
   "notes": {
     "pt": [
-      "Configurações reorganizadas: uma janela com páginas (Geral, Telas, Controle remoto, Sincronização, Backup, Atualizações e ajuda). Abre também pela engrenagem ⚙ ao lado de “Iniciar projeção” ou com Ctrl+vírgula.",
-      "As abas da biblioteca agora são Músicas · Bíblia · Mídia; Apresentações, Vídeos, Imagens, Áudio e Arquivos ficam numa segunda linha embaixo de Mídia.",
-      "As pastas de mídia (Áudio, Vídeos, Imagens e Arquivos, com as subpastas) agora também sincronizam entre os computadores, pelo Google Drive da igreja ou pela pasta compartilhada. Cada pasta pode ser desligada em ⚙ Configurações → Sincronização.",
-      "Os arquivos são copiados em segundo plano, um de cada vez, e esperam enquanto projeta. Arquivos apagados em um computador vão para a Lixeira nos outros."
+      "Busca de louvores refeita: as palavras podem estar em qualquer ordem, acentos, vírgulas e quebras de linha não atrapalham, a tradução em inglês também é buscada, o título aparece primeiro e um pequeno erro de digitação ainda encontra. #12 acha só o número 12.",
+      "Tema com abas Louvores · Bíblia · Geral: alinhamento à esquerda, centro, direita ou justificado, espaçamento entre linhas, margens laterais, contorno nas letras, tamanho e cor da tradução. Os versículos da Bíblia podem ter o seu próprio estilo.",
+      "Louvores bilíngues: coloque o título em inglês no editor (em Tradução) e, quando as duas línguas estão na tela, o título aparece assim: O Sangue de Jesus [The Blood of Jesus], para os irmãos saberem em que língua vai ser cantado.",
+      "Dicas ao passar o mouse nos botões: o nome, o atalho do teclado e para que serve.",
+      "Nova página ⚙ Configurações → Slides e texto: idioma das letras, alinhamento, título em inglês e as opções da Bíblia (dividir versículos longos, só a referência, leitura alternada). Continuam também onde já estavam."
     ],
     "en": [
-      "Settings reorganised: one window with pages (General, Screens, Remote control, Sync, Backup, Updates and help). It also opens from the ⚙ gear next to “Start projection”, or with Ctrl+comma.",
-      "The library tabs are now Songs · Bible · Media; Presentations, Videos, Images, Audio and Files are in a second row under Media.",
-      "The media folders (Audio, Videos, Images and Files, with their subfolders) now sync between computers too, through the church's Google Drive or the shared folder. Each folder can be switched off in ⚙ Settings → Sync.",
-      "Files are copied in the background, one at a time, and wait while projecting. Files deleted on one computer go to the Recycle Bin on the others."
+      "Song search rebuilt: words in any order, accents, commas and line breaks don't get in the way, the English translation is searched too, title matches come first and a small typo still finds the song. #12 finds number 12 only.",
+      "Theme with Songs · Bible · General tabs: left, centre, right or justified text, line spacing, side margins, outline on the letters, size and colour of the translation. Bible verses can have their own style.",
+      "Bilingual songs: type the English title in the editor (under Translation) and, when both languages are on screen, the title shows as O Sangue de Jesus [The Blood of Jesus], so everyone knows which language it will be sung in.",
+      "Hover tips on the buttons: the name, the keyboard shortcut and what it is for.",
+      "New ⚙ Settings → Slides and text page: lyrics language, alignment, the English title and the Bible options (split long verses, reference only, alternate reading). They also stay where they were."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.2.exe",
-      "size": 84387704,
-      "sha256": "c7c2aeb3040f312f8068f7f8082390466dba1c451772d7f95eb853fdb12718c1",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-Setup-1.7.2.exe"
+      "name": "Maranata-Presenter-Setup-1.7.3.exe",
+      "size": 84396380,
+      "sha256": "ac5d2793c613ab992edf15a4ee77774f667ae79ff6c7655f0cb1b9426e7f4665",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-Setup-1.7.3.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.2.AppImage",
-      "size": 114995176,
-      "sha256": "85411c0f1e6699c1e9bcfbaa26e2c00cce88b6305f6a4f345151452be1f15112",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.2/Maranata-Presenter-1.7.2.AppImage"
+      "name": "Maranata-Presenter-1.7.3.AppImage",
+      "size": 114999272,
+      "sha256": "4efe62c133879cf2dea28c583ec39097959199a0d5e497771ca6764d1fb8ea71",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.3/Maranata-Presenter-1.7.3.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.2",
+      "date": "2026-12-06",
+      "notes": {
+        "pt": [
+          "Configurações reorganizadas: uma janela com páginas (Geral, Telas, Controle remoto, Sincronização, Backup, Atualizações e ajuda). Abre também pela engrenagem ⚙ ao lado de “Iniciar projeção” ou com Ctrl+vírgula.",
+          "As abas da biblioteca agora são Músicas · Bíblia · Mídia; Apresentações, Vídeos, Imagens, Áudio e Arquivos ficam numa segunda linha embaixo de Mídia.",
+          "As pastas de mídia (Áudio, Vídeos, Imagens e Arquivos, com as subpastas) agora também sincronizam entre os computadores, pelo Google Drive da igreja ou pela pasta compartilhada. Cada pasta pode ser desligada em ⚙ Configurações → Sincronização.",
+          "Os arquivos são copiados em segundo plano, um de cada vez, e esperam enquanto projeta. Arquivos apagados em um computador vão para a Lixeira nos outros."
+        ],
+        "en": [
+          "Settings reorganised: one window with pages (General, Screens, Remote control, Sync, Backup, Updates and help). It also opens from the ⚙ gear next to “Start projection”, or with Ctrl+comma.",
+          "The library tabs are now Songs · Bible · Media; Presentations, Videos, Images, Audio and Files are in a second row under Media.",
+          "The media folders (Audio, Videos, Images and Files, with their subfolders) now sync between computers too, through the church's Google Drive or the shared folder. Each folder can be switched off in ⚙ Settings → Sync.",
+          "Files are copied in the background, one at a time, and wait while projecting. Files deleted on one computer go to the Recycle Bin on the others."
+        ]
+      }
+    },
     {
       "version": "1.7.1",
       "date": "2026-12-04",
