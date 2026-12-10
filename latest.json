@@ -1,37 +1,55 @@
 {
-  "version": "1.7.4",
-  "date": "2026-12-06",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-Setup-1.7.4.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-1.7.4.AppImage",
+  "version": "1.7.5",
+  "date": "2026-12-10",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.5/Maranata-Presenter-Setup-1.7.5.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.5/Maranata-Presenter-1.7.5.AppImage",
   "notes": {
     "pt": [
-      "Configurações → Sincronização: a parte do Google Drive ficava em “…” quando as Configurações eram abertas pela engrenagem ⚙ ou por Ctrl+vírgula. Agora aparece sempre (e o estado das pastas de mídia e do backup também se atualiza). Se o Google não responder em 20 segundos, aparece um aviso em vez de “…”.",
-      "OBS: quando a porta 7381 está ocupada, a janela do OBS agora diz qual programa está usando. Se for uma cópia antiga do Maranata Presenter que não fechou direito, ela é fechada sozinha e a ligação com o OBS liga. Quando a porta fica livre, a ligação começa sozinha.",
-      "OBS: ao fechar o Maranata Presenter, o OBS limpa a imagem na hora (antes ficava o último slide). Se o programa travar ou o computador desligar, o OBS limpa depois de 6 segundos e volta sozinho quando o programa abrir de novo.",
-      "O programa sempre termina de fechar: se algo segurar o fechamento, ele sai sozinho depois de 10 segundos, para não ficar uma cópia escondida segurando o OBS e o controle pelo celular."
+      "Novo: Maranata Louvor. O grupo de louvor monta a ordem do culto pelo celular: buscar louvores, adicionar, mudar a ordem, tirar, anotar o tom e ver a letra. Abra Telas → Grupo de louvor… no computador, leia o QR code com o celular (mesmo Wi-Fi) e digite o código. Dá para adicionar à tela inicial do celular.",
+      "Os celulares do louvor só mudam a lista, nunca a tela: não passam slides e não tiram o louvor que está na tela. No computador dá para desfazer as mudanças, remover celulares, trocar o código e travar a lista.",
+      "Novo botão PT · EN · PT+EN na barra do louvor (ao lado de Tamanho), para louvores com tradução: só português, só inglês ou os dois. É a mesma opção de Idioma das letras das Configurações e do menu Telas.",
+      "O controle pelo celular do operador continua como antes, com um botão para gerar um novo PIN."
     ],
     "en": [
-      "Settings → Sync: the Google Drive part stayed on “…” when Settings was opened with the ⚙ gear or Ctrl+comma. It now always shows (and the media folders and backup status refresh too). If Google doesn't answer within 20 seconds, a message shows instead of “…”.",
-      "OBS: when port 7381 is taken, the OBS window now says which program is using it. If it is an old copy of Maranata Presenter that didn't close properly, it is closed by itself and the OBS link comes on. When the port becomes free, the link starts by itself.",
-      "OBS: closing Maranata Presenter clears the picture in OBS at once (the last slide used to stay). If the program crashes or the computer goes off, OBS clears it after 6 seconds and comes back by itself when the program opens again.",
-      "The program always finishes closing: if something holds it up, it leaves by itself after 10 seconds, so no hidden copy stays behind holding OBS and the phone remote."
+      "New: Maranata Louvor. The worship team builds the service order from their phones: search songs, add, reorder, remove, note the key and read the lyrics. Open Screens → Worship team (Louvor)… on the computer, scan the QR code with the phone (same Wi-Fi) and type the code. It can be added to the phone's home screen.",
+      "Worship team phones only change the list, never the screen: they can't change slides or remove the song on screen. On the computer you can undo their changes, remove phones, change the code and lock the list.",
+      "New PT · EN · PT+EN button in the song bar (next to Slide size), for songs with a translation: Portuguese only, English only or both. It is the same Lyrics language option as in Settings and the Screens menu.",
+      "The operator's phone remote stays as it was, with a button to make a new PIN."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.4.exe",
-      "size": 84397921,
-      "sha256": "7af30484a83213a41d2cbe2394dfc9d7d8e1731e6ea854a3ec7ba6916bf2a07e",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-Setup-1.7.4.exe"
+      "name": "Maranata-Presenter-Setup-1.7.5.exe",
+      "size": 84499212,
+      "sha256": "97bd7cbb86be2ccc4a6955936c5f30421b01b222d9e89631f2bea370a2366b5d",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.5/Maranata-Presenter-Setup-1.7.5.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.4.AppImage",
-      "size": 115003368,
-      "sha256": "7dc3b3a2619ae362b0f34bd400ca70a7243f1a3c406923ef27bf4d9b2443f22b",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.4/Maranata-Presenter-1.7.4.AppImage"
+      "name": "Maranata-Presenter-1.7.5.AppImage",
+      "size": 115109864,
+      "sha256": "0111f24a2399d4e4935f6327115af0d89684ee2b77a8ab783e1ce11eb2b74730",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.5/Maranata-Presenter-1.7.5.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.4",
+      "date": "2026-12-06",
+      "notes": {
+        "pt": [
+          "Configurações → Sincronização: a parte do Google Drive ficava em “…” quando as Configurações eram abertas pela engrenagem ⚙ ou por Ctrl+vírgula. Agora aparece sempre (e o estado das pastas de mídia e do backup também se atualiza). Se o Google não responder em 20 segundos, aparece um aviso em vez de “…”.",
+          "OBS: quando a porta 7381 está ocupada, a janela do OBS agora diz qual programa está usando. Se for uma cópia antiga do Maranata Presenter que não fechou direito, ela é fechada sozinha e a ligação com o OBS liga. Quando a porta fica livre, a ligação começa sozinha.",
+          "OBS: ao fechar o Maranata Presenter, o OBS limpa a imagem na hora (antes ficava o último slide). Se o programa travar ou o computador desligar, o OBS limpa depois de 6 segundos e volta sozinho quando o programa abrir de novo.",
+          "O programa sempre termina de fechar: se algo segurar o fechamento, ele sai sozinho depois de 10 segundos, para não ficar uma cópia escondida segurando o OBS e o controle pelo celular."
+        ],
+        "en": [
+          "Settings → Sync: the Google Drive part stayed on “…” when Settings was opened with the ⚙ gear or Ctrl+comma. It now always shows (and the media folders and backup status refresh too). If Google doesn't answer within 20 seconds, a message shows instead of “…”.",
+          "OBS: when port 7381 is taken, the OBS window now says which program is using it. If it is an old copy of Maranata Presenter that didn't close properly, it is closed by itself and the OBS link comes on. When the port becomes free, the link starts by itself.",
+          "OBS: closing Maranata Presenter clears the picture in OBS at once (the last slide used to stay). If the program crashes or the computer goes off, OBS clears it after 6 seconds and comes back by itself when the program opens again.",
+          "The program always finishes closing: if something holds it up, it leaves by itself after 10 seconds, so no hidden copy stays behind holding OBS and the phone remote."
+        ]
+      }
+    },
     {
       "version": "1.7.3",
       "date": "2026-12-06",
