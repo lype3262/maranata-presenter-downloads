@@ -1,37 +1,55 @@
 {
-  "version": "1.7.6",
+  "version": "1.7.7",
   "date": "2026-12-11",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.6/Maranata-Presenter-Setup-1.7.6.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.6/Maranata-Presenter-1.7.6.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.7/Maranata-Presenter-Setup-1.7.7.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.7/Maranata-Presenter-1.7.7.AppImage",
   "notes": {
     "pt": [
-      "Novo: contagem regressiva até um horário, como no Holyrics. Ex.: “Madrugada” conta até as 6:00 (se o horário já passou, conta até amanhã). Cada contagem tem a sua imagem de fundo, texto em cima e embaixo, tamanho, cor, fonte e posição dos números (clique na prévia para posicionar).",
-      "Um clique para mostrar: botões em Ferramentas rápidas (linha “Até horário”, ⚙ para criar e alterar), no menu Telas → Contagem até um horário, no culto (☰ → Adicionar uma contagem) e no Stream Deck.",
-      "Opções: zero à esquerda (05:00), só os segundos no último minuto, e no zero: fica na tela, sai da tela ou vai para o próximo item do culto.",
-      "Aparece no projetor, no OBS (Zoom e transmissão) e no retorno de palco. A contagem simples em minutos mostra as horas quando passa de 60 minutos."
+      "Grupo de louvor pela internet: convites. Em Telas → Grupo de louvor → Pela internet → Convites, crie um link (ou QR) para Louvor ou Operador, com validade em dias e, se quiser, um número máximo de usos. Quem entra com o Google por esse link já entra no grupo, sem você precisar aprovar. Sem convite, a pessoa continua esperando a sua aprovação.",
+      "Os convites aparecem numa lista com quantas vezes foram usados, com Copiar link, QR e Cancelar. Um convite vencido, cancelado ou já usado mostra uma mensagem clara no celular, e a pessoa ainda pode entrar e esperar a aprovação.",
+      "No celular (Maranata Louvor), o menu ☰ tem Sair, Política de privacidade e Excluir minha conta. Excluir apaga na hora a conta, a participação no grupo e o acesso de todos os celulares da pessoa, e ela some da lista de membros no computador. As músicas que ela pôs na lista continuam.",
+      "Novas páginas públicas: Política de privacidade e Como excluir a conta (português e inglês), como pedem a Apple e o Google. O campo do nome da igreja agora se chama “Apelido da igreja (aparece nos celulares)”."
     ],
     "en": [
-      "New: countdown to a time, like in Holyrics. E.g. “Madrugada” counts down to 6:00 (if that time has gone by, to tomorrow). Each countdown has its own background picture, text above and below, size, colour, font and place of the numbers (click on the preview to place them).",
-      "One click to show it: buttons in Quick tools (the “To a time” row, ⚙ to make and change them), the Screens → Countdown to a time menu, the service list (☰ → Add a countdown) and Stream Deck.",
-      "Options: leading zero (05:00), seconds only in the last minute, and at zero: stay on screen, go away, or go to the next item in the service.",
-      "It shows on the projector, in OBS (Zoom and livestream) and on the stage display. The plain countdown in minutes shows hours when it is over 60 minutes."
+      "Worship team over the internet: invites. In Screens → Worship team → Over the internet → Invite links, make a link (or QR code) for Worship team or Operator, valid for a number of days and, if you like, a maximum number of uses. Whoever signs in with Google through that link joins at once, with no approval needed. Without an invite, people still wait for your approval.",
+      "Invites are listed with how many times they were used, with Copy link, QR and Revoke. An expired, revoked or used-up invite shows a clear message on the phone, and the person can still sign in and wait for approval.",
+      "On the phone (Maranata Louvor), the ☰ menu has Sign out, Privacy policy and Delete my account. Deleting removes the person's account, their place in the group and the sign-in on all their phones at once, and they disappear from the members list on the computer. Songs they put in the list stay.",
+      "New public pages: Privacy policy and How to delete your account (Portuguese and English), as Apple and Google ask. The church name field is now called “Church nickname (shown on phones)”."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.6.exe",
-      "size": 84505073,
-      "sha256": "4f414f8fc3b88fc95c108f8adf8aa509e034e6948e15c107ffe02e8b5188035c",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.6/Maranata-Presenter-Setup-1.7.6.exe"
+      "name": "Maranata-Presenter-Setup-1.7.7.exe",
+      "size": 84507783,
+      "sha256": "704987170236830860b626365856c89b2d4ea706371a058ff3ef46ace9501e5f",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.7/Maranata-Presenter-Setup-1.7.7.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.6.AppImage",
+      "name": "Maranata-Presenter-1.7.7.AppImage",
       "size": 115122152,
-      "sha256": "eef766fe64fdecd3b417efc3b634e9aba73a936042225a9a00596857195a4dea",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.6/Maranata-Presenter-1.7.6.AppImage"
+      "sha256": "a9acd30878ffb68a969d373716e531604a00c15fe31c9ae3e455c4b694d9ac77",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.7/Maranata-Presenter-1.7.7.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.6",
+      "date": "2026-12-11",
+      "notes": {
+        "pt": [
+          "Novo: contagem regressiva até um horário, como no Holyrics. Ex.: “Madrugada” conta até as 6:00 (se o horário já passou, conta até amanhã). Cada contagem tem a sua imagem de fundo, texto em cima e embaixo, tamanho, cor, fonte e posição dos números (clique na prévia para posicionar).",
+          "Um clique para mostrar: botões em Ferramentas rápidas (linha “Até horário”, ⚙ para criar e alterar), no menu Telas → Contagem até um horário, no culto (☰ → Adicionar uma contagem) e no Stream Deck.",
+          "Opções: zero à esquerda (05:00), só os segundos no último minuto, e no zero: fica na tela, sai da tela ou vai para o próximo item do culto.",
+          "Aparece no projetor, no OBS (Zoom e transmissão) e no retorno de palco. A contagem simples em minutos mostra as horas quando passa de 60 minutos."
+        ],
+        "en": [
+          "New: countdown to a time, like in Holyrics. E.g. “Madrugada” counts down to 6:00 (if that time has gone by, to tomorrow). Each countdown has its own background picture, text above and below, size, colour, font and place of the numbers (click on the preview to place them).",
+          "One click to show it: buttons in Quick tools (the “To a time” row, ⚙ to make and change them), the Screens → Countdown to a time menu, the service list (☰ → Add a countdown) and Stream Deck.",
+          "Options: leading zero (05:00), seconds only in the last minute, and at zero: stay on screen, go away, or go to the next item in the service.",
+          "It shows on the projector, in OBS (Zoom and livestream) and on the stage display. The plain countdown in minutes shows hours when it is over 60 minutes."
+        ]
+      }
+    },
     {
       "version": "1.7.5",
       "date": "2026-12-10",
