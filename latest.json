@@ -1,33 +1,51 @@
 {
-  "version": "1.7.8",
-  "date": "2026-12-11",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.8/Maranata-Presenter-Setup-1.7.8.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.8/Maranata-Presenter-1.7.8.AppImage",
+  "version": "1.7.9",
+  "date": "2026-12-13",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-Setup-1.7.9.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-1.7.9.AppImage",
   "notes": {
     "pt": [
-      "Celular (Maranata Louvor) no iPhone: as janelas de buscar música, letra, detalhes e o menu ☰ não ficam mais escondidas embaixo da barra do relógio. O título e o ✕ para fechar ficam sempre visíveis, a janela acompanha o teclado e a lista vai até o fim da tela.",
-      "Na busca, a caixa de texto fica no alto enquanto você rola os resultados."
+      "Sincronização: computadores principais. Só as mudanças dos computadores principais (no máximo dois) chegam aos outros computadores. Os outros só recebem: o que for mudado neles fica só neles, e as músicas deles não vão mais para a igreja toda. Escolha em ⚙ Configurações → Sincronização → Computadores conectados.",
+      "Um computador que entra numa sincronização recebe a biblioteca compartilhada no lugar da dele. Antes ele pergunta, mostra quantas músicas cada lado tem e salva um backup.",
+      "PowerPoint dos louvores CIA como ele é: figuras, GIFs, vídeo e animações, também no projetor. Ao importar, o PowerPoint é ligado à sua música; o botão 🎞 alterna entre o PowerPoint e a letra.",
+      "Músicas em dois idiomas aparecem nos dois painéis (Trombetas e Festas) por padrão."
     ],
     "en": [
-      "Phone (Maranata Louvor) on iPhone: the song search, lyrics, details and ☰ menu panels no longer hide under the clock bar. The title and the ✕ to close stay visible, the panel follows the keyboard and the list reaches the bottom of the screen.",
-      "In the search, the text box stays at the top while you scroll the results."
+      "Sync: main computers. Only the main computers' changes (two at most) reach the other computers. The others only receive: what is changed on them stays on them, and their songs no longer go to the whole church. Choose them in ⚙ Settings → Sync → Connected computers.",
+      "A computer joining a sync gets the shared library in place of its own. It asks first, shows how many songs each side has, and saves a backup.",
+      "CIA louvor PowerPoints as they look: pictures, GIFs, video and animations, on the projector too. On import the PowerPoint is linked to its song; the 🎞 button switches between the PowerPoint and the lyrics.",
+      "Songs in two languages show in the two panels (Trumpets and Feasts) by default."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.8.exe",
-      "size": 84508135,
-      "sha256": "0f78b61ea92267a5e9a443e34308987c8812d52b672beb3e85d085ce2515cfd9",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.8/Maranata-Presenter-Setup-1.7.8.exe"
+      "name": "Maranata-Presenter-Setup-1.7.9.exe",
+      "size": 84529287,
+      "sha256": "35ab09b7fff63262e8ecf47e6e35e45cd7901f0fd415bc3dd074b5144bb15375",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-Setup-1.7.9.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.8.AppImage",
-      "size": 115122152,
-      "sha256": "5f28eda4db145a9c011bfbb17f9bc4531d8e542c9911c977bc779c53a3c8a0c7",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.8/Maranata-Presenter-1.7.8.AppImage"
+      "name": "Maranata-Presenter-1.7.9.AppImage",
+      "size": 115150824,
+      "sha256": "5145a97c9e03b1e976cd2822bec3449ae63d23ce4cea2d445769b9f8fe04ba8f",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-1.7.9.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.8",
+      "date": "2026-12-11",
+      "notes": {
+        "pt": [
+          "Celular (Maranata Louvor) no iPhone: as janelas de buscar música, letra, detalhes e o menu ☰ não ficam mais escondidas embaixo da barra do relógio. O título e o ✕ para fechar ficam sempre visíveis, a janela acompanha o teclado e a lista vai até o fim da tela.",
+          "Na busca, a caixa de texto fica no alto enquanto você rola os resultados."
+        ],
+        "en": [
+          "Phone (Maranata Louvor) on iPhone: the song search, lyrics, details and ☰ menu panels no longer hide under the clock bar. The title and the ✕ to close stay visible, the panel follows the keyboard and the list reaches the bottom of the screen.",
+          "In the search, the text box stays at the top while you scroll the results."
+        ]
+      }
+    },
     {
       "version": "1.7.7",
       "date": "2026-12-11",
