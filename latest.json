@@ -1,37 +1,49 @@
 {
-  "version": "1.7.10",
+  "version": "1.7.11",
   "date": "2026-12-13",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-Setup-1.7.10.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-1.7.10.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.11/Maranata-Presenter-Setup-1.7.11.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.11/Maranata-Presenter-1.7.11.AppImage",
   "notes": {
     "pt": [
-      "Editor de temas mais fácil: ajustes em seções que abrem e fecham, uma busca (“contorno”, “título”…), caixas para digitar o valor exato e ↺ para voltar cada ajuste ao padrão. Os ajustes mudados ficam marcados.",
-      "A prévia mostra a música selecionada, com ◀ ▶ para ver cada slide. Clique no título, num painel, no texto ou no fundo da prévia para abrir os ajustes daquela parte.",
-      "↶ Desfazer (Ctrl+Z) e “Cancelar mudanças”, que descarta tudo desde que a janela foi aberta. Estilos prontos para começar, e temas podem ser salvos em arquivo e abertos em outro computador.",
-      "Correção: nas miniaturas dos slides, o texto dos dois painéis não fica mais cortado."
+      "Correção: com a sincronização desligada, “Computadores conectados” não oferece mais escolher computadores principais, e o aplicativo nunca grava arquivos de sincronização na própria pasta (aparecia o erro “EPERM … roles.json.tmp”)."
     ],
     "en": [
-      "Easier theme editor: settings in sections that open and close, a search box (“outline”, “title”…), boxes to type an exact value, and ↺ to put each setting back to its default. Changed settings are marked.",
-      "The preview shows the selected song, with ◀ ▶ to see each slide. Click the title, a panel, the text or the background in the preview to open that part's settings.",
-      "↶ Undo (Ctrl+Z) and “Cancel changes”, which throws away everything since the window was opened. Ready-made styles to start from, and themes can be saved as a file and opened on another computer.",
-      "Fix: in the small slide pictures, two-panel text is no longer cut off."
+      "Fix: with sync off, “Connected computers” no longer offers to choose main computers, and the app never writes sync files to its own folder (this showed the error “EPERM … roles.json.tmp”)."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.10.exe",
-      "size": 84533865,
-      "sha256": "48df5d3a05b96fc9ea50f02d3e37fa36ae562f0716af158787e91ef40ecc2419",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-Setup-1.7.10.exe"
+      "name": "Maranata-Presenter-Setup-1.7.11.exe",
+      "size": 84533999,
+      "sha256": "fccf05b55d6dc31fc17d626e084462df41c4e7b909aa779c1c229a6ebe5f2421",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.11/Maranata-Presenter-Setup-1.7.11.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.10.AppImage",
+      "name": "Maranata-Presenter-1.7.11.AppImage",
       "size": 115159016,
-      "sha256": "29c6139f34ebb6e9b5320b8e2b4037ae2f15560e2fc383b5b686c80ebd679079",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-1.7.10.AppImage"
+      "sha256": "c1a93f2c15c6810ca815bbd5af8987bf90977166cc2899c76c7f2d920a16fe5b",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.11/Maranata-Presenter-1.7.11.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.10",
+      "date": "2026-12-13",
+      "notes": {
+        "pt": [
+          "Editor de temas mais fácil: ajustes em seções que abrem e fecham, uma busca (“contorno”, “título”…), caixas para digitar o valor exato e ↺ para voltar cada ajuste ao padrão. Os ajustes mudados ficam marcados.",
+          "A prévia mostra a música selecionada, com ◀ ▶ para ver cada slide. Clique no título, num painel, no texto ou no fundo da prévia para abrir os ajustes daquela parte.",
+          "↶ Desfazer (Ctrl+Z) e “Cancelar mudanças”, que descarta tudo desde que a janela foi aberta. Estilos prontos para começar, e temas podem ser salvos em arquivo e abertos em outro computador.",
+          "Correção: nas miniaturas dos slides, o texto dos dois painéis não fica mais cortado."
+        ],
+        "en": [
+          "Easier theme editor: settings in sections that open and close, a search box (“outline”, “title”…), boxes to type an exact value, and ↺ to put each setting back to its default. Changed settings are marked.",
+          "The preview shows the selected song, with ◀ ▶ to see each slide. Click the title, a panel, the text or the background in the preview to open that part's settings.",
+          "↶ Undo (Ctrl+Z) and “Cancel changes”, which throws away everything since the window was opened. Ready-made styles to start from, and themes can be saved as a file and opened on another computer.",
+          "Fix: in the small slide pictures, two-panel text is no longer cut off."
+        ]
+      }
+    },
     {
       "version": "1.7.9",
       "date": "2026-12-13",
