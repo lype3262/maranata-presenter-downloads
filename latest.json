@@ -1,37 +1,55 @@
 {
-  "version": "1.7.9",
+  "version": "1.7.10",
   "date": "2026-12-13",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-Setup-1.7.9.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-1.7.9.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-Setup-1.7.10.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-1.7.10.AppImage",
   "notes": {
     "pt": [
-      "Sincronização: computadores principais. Só as mudanças dos computadores principais (no máximo dois) chegam aos outros computadores. Os outros só recebem: o que for mudado neles fica só neles, e as músicas deles não vão mais para a igreja toda. Escolha em ⚙ Configurações → Sincronização → Computadores conectados.",
-      "Um computador que entra numa sincronização recebe a biblioteca compartilhada no lugar da dele. Antes ele pergunta, mostra quantas músicas cada lado tem e salva um backup.",
-      "PowerPoint dos louvores CIA como ele é: figuras, GIFs, vídeo e animações, também no projetor. Ao importar, o PowerPoint é ligado à sua música; o botão 🎞 alterna entre o PowerPoint e a letra.",
-      "Músicas em dois idiomas aparecem nos dois painéis (Trombetas e Festas) por padrão."
+      "Editor de temas mais fácil: ajustes em seções que abrem e fecham, uma busca (“contorno”, “título”…), caixas para digitar o valor exato e ↺ para voltar cada ajuste ao padrão. Os ajustes mudados ficam marcados.",
+      "A prévia mostra a música selecionada, com ◀ ▶ para ver cada slide. Clique no título, num painel, no texto ou no fundo da prévia para abrir os ajustes daquela parte.",
+      "↶ Desfazer (Ctrl+Z) e “Cancelar mudanças”, que descarta tudo desde que a janela foi aberta. Estilos prontos para começar, e temas podem ser salvos em arquivo e abertos em outro computador.",
+      "Correção: nas miniaturas dos slides, o texto dos dois painéis não fica mais cortado."
     ],
     "en": [
-      "Sync: main computers. Only the main computers' changes (two at most) reach the other computers. The others only receive: what is changed on them stays on them, and their songs no longer go to the whole church. Choose them in ⚙ Settings → Sync → Connected computers.",
-      "A computer joining a sync gets the shared library in place of its own. It asks first, shows how many songs each side has, and saves a backup.",
-      "CIA louvor PowerPoints as they look: pictures, GIFs, video and animations, on the projector too. On import the PowerPoint is linked to its song; the 🎞 button switches between the PowerPoint and the lyrics.",
-      "Songs in two languages show in the two panels (Trumpets and Feasts) by default."
+      "Easier theme editor: settings in sections that open and close, a search box (“outline”, “title”…), boxes to type an exact value, and ↺ to put each setting back to its default. Changed settings are marked.",
+      "The preview shows the selected song, with ◀ ▶ to see each slide. Click the title, a panel, the text or the background in the preview to open that part's settings.",
+      "↶ Undo (Ctrl+Z) and “Cancel changes”, which throws away everything since the window was opened. Ready-made styles to start from, and themes can be saved as a file and opened on another computer.",
+      "Fix: in the small slide pictures, two-panel text is no longer cut off."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.9.exe",
-      "size": 84529287,
-      "sha256": "35ab09b7fff63262e8ecf47e6e35e45cd7901f0fd415bc3dd074b5144bb15375",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-Setup-1.7.9.exe"
+      "name": "Maranata-Presenter-Setup-1.7.10.exe",
+      "size": 84533865,
+      "sha256": "48df5d3a05b96fc9ea50f02d3e37fa36ae562f0716af158787e91ef40ecc2419",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-Setup-1.7.10.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.9.AppImage",
-      "size": 115150824,
-      "sha256": "5145a97c9e03b1e976cd2822bec3449ae63d23ce4cea2d445769b9f8fe04ba8f",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.9/Maranata-Presenter-1.7.9.AppImage"
+      "name": "Maranata-Presenter-1.7.10.AppImage",
+      "size": 115159016,
+      "sha256": "29c6139f34ebb6e9b5320b8e2b4037ae2f15560e2fc383b5b686c80ebd679079",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.10/Maranata-Presenter-1.7.10.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.9",
+      "date": "2026-12-13",
+      "notes": {
+        "pt": [
+          "Sincronização: computadores principais. Só as mudanças dos computadores principais (no máximo dois) chegam aos outros computadores. Os outros só recebem: o que for mudado neles fica só neles, e as músicas deles não vão mais para a igreja toda. Escolha em ⚙ Configurações → Sincronização → Computadores conectados.",
+          "Um computador que entra numa sincronização recebe a biblioteca compartilhada no lugar da dele. Antes ele pergunta, mostra quantas músicas cada lado tem e salva um backup.",
+          "PowerPoint dos louvores CIA como ele é: figuras, GIFs, vídeo e animações, também no projetor. Ao importar, o PowerPoint é ligado à sua música; o botão 🎞 alterna entre o PowerPoint e a letra.",
+          "Músicas em dois idiomas aparecem nos dois painéis (Trombetas e Festas) por padrão."
+        ],
+        "en": [
+          "Sync: main computers. Only the main computers' changes (two at most) reach the other computers. The others only receive: what is changed on them stays on them, and their songs no longer go to the whole church. Choose them in ⚙ Settings → Sync → Connected computers.",
+          "A computer joining a sync gets the shared library in place of its own. It asks first, shows how many songs each side has, and saves a backup.",
+          "CIA louvor PowerPoints as they look: pictures, GIFs, video and animations, on the projector too. On import the PowerPoint is linked to its song; the 🎞 button switches between the PowerPoint and the lyrics.",
+          "Songs in two languages show in the two panels (Trumpets and Feasts) by default."
+        ]
+      }
+    },
     {
       "version": "1.7.8",
       "date": "2026-12-11",
