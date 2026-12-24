@@ -1,5 +1,24 @@
 [
  {
+  "version": "1.7.13",
+  "beta": false,
+  "date": "2026-12-24",
+  "files": {
+   "linux": {
+    "name": "Maranata-Presenter-1.7.13.AppImage",
+    "size": 115314664,
+    "sha256": "68e0a2a7c7c05220c5265aa376f6ddcfcd607c8e53c391e2da2a7da7b6d6d0d1",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-1.7.13.AppImage"
+   },
+   "windows": {
+    "name": "Maranata-Presenter-Setup-1.7.13.exe",
+    "size": 84691210,
+    "sha256": "814fac790911f6b179b2df16e96ba92c308fa795c683408e379beed4b472d101",
+    "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-Setup-1.7.13.exe"
+   }
+  }
+ },
+ {
   "version": "1.7.12",
   "beta": false,
   "date": "2026-12-24",

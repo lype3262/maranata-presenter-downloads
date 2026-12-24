@@ -1,33 +1,53 @@
 {
-  "version": "1.7.12",
+  "version": "1.7.13",
   "date": "2026-12-24",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.12/Maranata-Presenter-Setup-1.7.12.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.12/Maranata-Presenter-1.7.12.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-Setup-1.7.13.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-1.7.13.AppImage",
   "notes": {
     "pt": [
-      "Novas fontes no estilo Futura: Jost, League Spartan e Josefin Sans, já incluídas no aplicativo, e Century Gothic (vem com o Office; sem ele, aparece a Jost). Para o texto das músicas, a Bíblia e a barra do título; as três primeiras também nas contagens regressivas.",
-      "O painel ✨ Claude (com a sua própria chave da API) agora usa o Claude Opus 5.6, pelo mesmo preço. Com este modelo, a Anthropic guarda os pedidos por 30 dias."
+      "Nova janela de temas: uma prévia grande (Primeiro slide, Demais slides, Bíblia). Clique no título, na letra ou no fundo para ver só os ajustes principais daquela parte; os menos usados ficam em “Mais opções”. Os seus temas continuam iguais.",
+      "Arraste para mudar de lugar: o título e a referência da Bíblia ficam onde você soltar; a letra encaixa à esquerda, no centro ou à direita, e em cima, no meio, embaixo ou no terço inferior. Os estilos prontos agora aparecem em imagens.",
+      "Sincronização: restaurar um backup desliga a sincronização neste computador, para as músicas da pasta compartilhada não voltarem por cima. Ao entrar numa pasta sem computador principal, o aplicativo avisa antes.",
+      "Editor de letras: destacar, colorir ou pôr em negrito não leva mais a letra para o fim da caixa, e Ctrl+Z desfaz a formatação.",
+      "Vídeos, Imagens, Áudio e Arquivos: botão “Abrir pasta” sempre visível, para excluir ou organizar vários arquivos de uma vez no Windows."
     ],
     "en": [
-      "New Futura-style fonts: Jost, League Spartan and Josefin Sans, included in the app, and Century Gothic (comes with Office; without it, Jost is shown). For song text, the Bible and the title bar; the first three also for countdowns.",
-      "The ✨ Claude panel (with your own API key) now uses Claude Opus 5.6, at the same price. With this model, Anthropic keeps requests for 30 days."
+      "New theme window: one large preview (First slide, Other slides, Bible). Click the title, the lyrics or the background to see just that part's main settings; the rarely used ones are under “More options”. Your themes stay the same.",
+      "Drag to move: the title and the Bible reference go where you drop them; the lyrics snap to left, center or right, and top, middle, bottom or lower third. The ready-made styles are now shown as pictures.",
+      "Sync: restoring a backup turns sync off on this computer, so songs from the shared folder don't come back over it. Joining a folder with no main computer now warns you first.",
+      "Lyrics editor: highlighting, coloring or making words bold no longer jumps to the end of the box, and Ctrl+Z undoes the formatting.",
+      "Videos, Images, Audio and Files: an “Open folder” button that is always visible, to delete or organize many files at once in Windows."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.12.exe",
-      "size": 84686015,
-      "sha256": "b73809baa7547cd705cbcd0d6513e79a1cdaf3de47ab1e9f03f000be182872b2",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.12/Maranata-Presenter-Setup-1.7.12.exe"
+      "name": "Maranata-Presenter-Setup-1.7.13.exe",
+      "size": 84691210,
+      "sha256": "814fac790911f6b179b2df16e96ba92c308fa795c683408e379beed4b472d101",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-Setup-1.7.13.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.12.AppImage",
-      "size": 115310568,
-      "sha256": "f8334d9197108794544621ea73aef330370941840e3edd0aaf8aaa8cb55cfc80",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.12/Maranata-Presenter-1.7.12.AppImage"
+      "name": "Maranata-Presenter-1.7.13.AppImage",
+      "size": 115314664,
+      "sha256": "68e0a2a7c7c05220c5265aa376f6ddcfcd607c8e53c391e2da2a7da7b6d6d0d1",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-1.7.13.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.12",
+      "date": "2026-12-24",
+      "notes": {
+        "pt": [
+          "Novas fontes no estilo Futura: Jost, League Spartan e Josefin Sans, já incluídas no aplicativo, e Century Gothic (vem com o Office; sem ele, aparece a Jost). Para o texto das músicas, a Bíblia e a barra do título; as três primeiras também nas contagens regressivas.",
+          "O painel ✨ Claude (com a sua própria chave da API) agora usa o Claude Opus 5.6, pelo mesmo preço. Com este modelo, a Anthropic guarda os pedidos por 30 dias."
+        ],
+        "en": [
+          "New Futura-style fonts: Jost, League Spartan and Josefin Sans, included in the app, and Century Gothic (comes with Office; without it, Jost is shown). For song text, the Bible and the title bar; the first three also for countdowns.",
+          "The ✨ Claude panel (with your own API key) now uses Claude Opus 5.6, at the same price. With this model, Anthropic keeps requests for 30 days."
+        ]
+      }
+    },
     {
       "version": "1.7.11",
       "date": "2026-12-13",
