@@ -1,39 +1,59 @@
 {
-  "version": "1.7.13",
-  "date": "2026-12-24",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-Setup-1.7.13.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-1.7.13.AppImage",
+  "version": "1.7.14",
+  "date": "2026-12-25",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-Setup-1.7.14.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-1.7.14.AppImage",
   "notes": {
     "pt": [
-      "Nova janela de temas: uma prévia grande (Primeiro slide, Demais slides, Bíblia). Clique no título, na letra ou no fundo para ver só os ajustes principais daquela parte; os menos usados ficam em “Mais opções”. Os seus temas continuam iguais.",
-      "Arraste para mudar de lugar: o título e a referência da Bíblia ficam onde você soltar; a letra encaixa à esquerda, no centro ou à direita, e em cima, no meio, embaixo ou no terço inferior. Os estilos prontos agora aparecem em imagens.",
-      "Sincronização: restaurar um backup desliga a sincronização neste computador, para as músicas da pasta compartilhada não voltarem por cima. Ao entrar numa pasta sem computador principal, o aplicativo avisa antes.",
-      "Editor de letras: destacar, colorir ou pôr em negrito não leva mais a letra para o fim da caixa, e Ctrl+Z desfaz a formatação.",
-      "Vídeos, Imagens, Áudio e Arquivos: botão “Abrir pasta” sempre visível, para excluir ou organizar vários arquivos de uma vez no Windows."
+      "Até quatro computadores principais (antes, dois). Só eles mudam a biblioteca da igreja; os outros só recebem. Antes de escolher o terceiro, atualize todos os computadores.",
+      "Nos computadores que só recebem, o que for mudado fica só neles e não é mais desfeito pela sincronização: músicas, cultos, temas e arquivos de mídia. A música mostra “Mudada neste computador”, com um botão para voltar à versão da igreja.",
+      "Proteção contra mudanças em massa: antes de adicionar, mudar ou excluir mais de 30 músicas de uma vez para todos, o computador principal pergunta.",
+      "Correção: músicas restauradas de um backup voltam a chegar aos outros computadores, mesmo se já tinham sido excluídas antes.",
+      "Mensagens mais claras: “Enviando a sua biblioteca: 120 de 456”. Quem tenta entrar antes de o computador principal terminar o primeiro envio é avisado para esperar."
     ],
     "en": [
-      "New theme window: one large preview (First slide, Other slides, Bible). Click the title, the lyrics or the background to see just that part's main settings; the rarely used ones are under “More options”. Your themes stay the same.",
-      "Drag to move: the title and the Bible reference go where you drop them; the lyrics snap to left, center or right, and top, middle, bottom or lower third. The ready-made styles are now shown as pictures.",
-      "Sync: restoring a backup turns sync off on this computer, so songs from the shared folder don't come back over it. Joining a folder with no main computer now warns you first.",
-      "Lyrics editor: highlighting, coloring or making words bold no longer jumps to the end of the box, and Ctrl+Z undoes the formatting.",
-      "Videos, Images, Audio and Files: an “Open folder” button that is always visible, to delete or organize many files at once in Windows."
+      "Up to four main computers (it was two). Only they change the church library; the others only receive. Update every computer before choosing a third one.",
+      "On computers that only receive, what is changed stays on them and sync no longer undoes it: songs, services, themes and media files. The song shows “Changed on this computer”, with a button to go back to the church version.",
+      "Protection against mass changes: before adding, changing or deleting more than 30 songs at once for everyone, the main computer asks.",
+      "Fix: songs restored from a backup reach the other computers again, even if they had been deleted before.",
+      "Clearer messages: “Sending your library: 120 of 456”. A computer that tries to join before the main computer has finished its first upload is told to wait."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.13.exe",
-      "size": 84691210,
-      "sha256": "814fac790911f6b179b2df16e96ba92c308fa795c683408e379beed4b472d101",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-Setup-1.7.13.exe"
+      "name": "Maranata-Presenter-Setup-1.7.14.exe",
+      "size": 84696233,
+      "sha256": "48ce2c3ae3c1abfa9cb6cfc5d34a96237782bdb2bd8ea9d5dfc83b32acc6bbf9",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-Setup-1.7.14.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.13.AppImage",
-      "size": 115314664,
-      "sha256": "68e0a2a7c7c05220c5265aa376f6ddcfcd607c8e53c391e2da2a7da7b6d6d0d1",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.13/Maranata-Presenter-1.7.13.AppImage"
+      "name": "Maranata-Presenter-1.7.14.AppImage",
+      "size": 115322856,
+      "sha256": "77e5a3c924a27f21a86a8574f37d901b1dbbba1145ad08cb92ac3d57a72a1d68",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-1.7.14.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.13",
+      "date": "2026-12-24",
+      "notes": {
+        "pt": [
+          "Nova janela de temas: uma prévia grande (Primeiro slide, Demais slides, Bíblia). Clique no título, na letra ou no fundo para ver só os ajustes principais daquela parte; os menos usados ficam em “Mais opções”. Os seus temas continuam iguais.",
+          "Arraste para mudar de lugar: o título e a referência da Bíblia ficam onde você soltar; a letra encaixa à esquerda, no centro ou à direita, e em cima, no meio, embaixo ou no terço inferior. Os estilos prontos agora aparecem em imagens.",
+          "Sincronização: restaurar um backup desliga a sincronização neste computador, para as músicas da pasta compartilhada não voltarem por cima. Ao entrar numa pasta sem computador principal, o aplicativo avisa antes.",
+          "Editor de letras: destacar, colorir ou pôr em negrito não leva mais a letra para o fim da caixa, e Ctrl+Z desfaz a formatação.",
+          "Vídeos, Imagens, Áudio e Arquivos: botão “Abrir pasta” sempre visível, para excluir ou organizar vários arquivos de uma vez no Windows."
+        ],
+        "en": [
+          "New theme window: one large preview (First slide, Other slides, Bible). Click the title, the lyrics or the background to see just that part's main settings; the rarely used ones are under “More options”. Your themes stay the same.",
+          "Drag to move: the title and the Bible reference go where you drop them; the lyrics snap to left, center or right, and top, middle, bottom or lower third. The ready-made styles are now shown as pictures.",
+          "Sync: restoring a backup turns sync off on this computer, so songs from the shared folder don't come back over it. Joining a folder with no main computer now warns you first.",
+          "Lyrics editor: highlighting, coloring or making words bold no longer jumps to the end of the box, and Ctrl+Z undoes the formatting.",
+          "Videos, Images, Audio and Files: an “Open folder” button that is always visible, to delete or organize many files at once in Windows."
+        ]
+      }
+    },
     {
       "version": "1.7.12",
       "date": "2026-12-24",
