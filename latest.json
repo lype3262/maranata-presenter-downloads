@@ -1,39 +1,57 @@
 {
-  "version": "1.7.14",
-  "date": "2026-12-25",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-Setup-1.7.14.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-1.7.14.AppImage",
+  "version": "1.7.15",
+  "date": "2026-12-26",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-Setup-1.7.15.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-1.7.15.AppImage",
   "notes": {
     "pt": [
-      "Até quatro computadores principais (antes, dois). Só eles mudam a biblioteca da igreja; os outros só recebem. Antes de escolher o terceiro, atualize todos os computadores.",
-      "Nos computadores que só recebem, o que for mudado fica só neles e não é mais desfeito pela sincronização: músicas, cultos, temas e arquivos de mídia. A música mostra “Mudada neste computador”, com um botão para voltar à versão da igreja.",
-      "Proteção contra mudanças em massa: antes de adicionar, mudar ou excluir mais de 30 músicas de uma vez para todos, o computador principal pergunta.",
-      "Correção: músicas restauradas de um backup voltam a chegar aos outros computadores, mesmo se já tinham sido excluídas antes.",
-      "Mensagens mais claras: “Enviando a sua biblioteca: 120 de 456”. Quem tenta entrar antes de o computador principal terminar o primeiro envio é avisado para esperar."
+      "Fundos e Mídia agora são duas abas separadas embaixo: em Fundos ficam as imagens e vídeos para atrás da letra; em Mídia, as músicas, a pasta de vídeos e o que você adicionar lá. Clique com o botão direito para passar um item de uma para a outra.",
+      "Apresentações: o botão 📂 abre a pasta de verdade no Windows. Os arquivos PDF e PowerPoint (.pptx) colocados nela aparecem no aplicativo, e os que você adicionar pelo aplicativo são copiados para ela. As apresentações antigas continuam funcionando, mas não têm o arquivo original na pasta.",
+      "Apresentações: ao excluir no aplicativo uma apresentação que tem arquivo na pasta, o arquivo vai para a Lixeira. Se o arquivo for excluído no Windows, os slides já abertos continuam até você confirmar.",
+      "Sincronização: depois de escolhidos os computadores principais, só eles mostram “Desconectar todos os computadores”."
     ],
     "en": [
-      "Up to four main computers (it was two). Only they change the church library; the others only receive. Update every computer before choosing a third one.",
-      "On computers that only receive, what is changed stays on them and sync no longer undoes it: songs, services, themes and media files. The song shows “Changed on this computer”, with a button to go back to the church version.",
-      "Protection against mass changes: before adding, changing or deleting more than 30 songs at once for everyone, the main computer asks.",
-      "Fix: songs restored from a backup reach the other computers again, even if they had been deleted before.",
-      "Clearer messages: “Sending your library: 120 of 456”. A computer that tries to join before the main computer has finished its first upload is told to wait."
+      "Backgrounds and Media are now two separate tabs at the bottom: Backgrounds has the pictures and videos that go behind the lyrics; Media has music, the videos folder and what you add there. Right-click an item to move it to the other tab.",
+      "Presentations: the 📂 button opens the real folder in Windows. PDF and PowerPoint (.pptx) files put in it show up in the app, and files you add in the app are copied to it. Older presentations keep working, but their original file is not in the folder.",
+      "Presentations: deleting one in the app that has a file in the folder sends the file to the Recycle Bin. If the file is deleted in Windows, slides already opened stay until you confirm.",
+      "Sync: once main computers are chosen, only they show “Disconnect all computers”."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.14.exe",
-      "size": 84696233,
-      "sha256": "48ce2c3ae3c1abfa9cb6cfc5d34a96237782bdb2bd8ea9d5dfc83b32acc6bbf9",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-Setup-1.7.14.exe"
+      "name": "Maranata-Presenter-Setup-1.7.15.exe",
+      "size": 84699144,
+      "sha256": "d4ef1874896b90a8e61a406d531684077635fb6a871896f4281ed0ee73f0dba9",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-Setup-1.7.15.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.14.AppImage",
-      "size": 115322856,
-      "sha256": "77e5a3c924a27f21a86a8574f37d901b1dbbba1145ad08cb92ac3d57a72a1d68",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.14/Maranata-Presenter-1.7.14.AppImage"
+      "name": "Maranata-Presenter-1.7.15.AppImage",
+      "size": 115326952,
+      "sha256": "d068ed8f7cd499c43d3758141a63e6cc255139a5f88132fd98e376da56038eba",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-1.7.15.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.14",
+      "date": "2026-12-25",
+      "notes": {
+        "pt": [
+          "Até quatro computadores principais (antes, dois). Só eles mudam a biblioteca da igreja; os outros só recebem. Antes de escolher o terceiro, atualize todos os computadores.",
+          "Nos computadores que só recebem, o que for mudado fica só neles e não é mais desfeito pela sincronização: músicas, cultos, temas e arquivos de mídia. A música mostra “Mudada neste computador”, com um botão para voltar à versão da igreja.",
+          "Proteção contra mudanças em massa: antes de adicionar, mudar ou excluir mais de 30 músicas de uma vez para todos, o computador principal pergunta.",
+          "Correção: músicas restauradas de um backup voltam a chegar aos outros computadores, mesmo se já tinham sido excluídas antes.",
+          "Mensagens mais claras: “Enviando a sua biblioteca: 120 de 456”. Quem tenta entrar antes de o computador principal terminar o primeiro envio é avisado para esperar."
+        ],
+        "en": [
+          "Up to four main computers (it was two). Only they change the church library; the others only receive. Update every computer before choosing a third one.",
+          "On computers that only receive, what is changed stays on them and sync no longer undoes it: songs, services, themes and media files. The song shows “Changed on this computer”, with a button to go back to the church version.",
+          "Protection against mass changes: before adding, changing or deleting more than 30 songs at once for everyone, the main computer asks.",
+          "Fix: songs restored from a backup reach the other computers again, even if they had been deleted before.",
+          "Clearer messages: “Sending your library: 120 of 456”. A computer that tries to join before the main computer has finished its first upload is told to wait."
+        ]
+      }
+    },
     {
       "version": "1.7.13",
       "date": "2026-12-24",
