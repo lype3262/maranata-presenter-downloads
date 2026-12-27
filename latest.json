@@ -1,37 +1,51 @@
 {
-  "version": "1.7.16",
+  "version": "1.7.17",
   "date": "2026-12-27",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-Setup-1.7.16.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-1.7.16.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-Setup-1.7.17.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-1.7.17.AppImage",
   "notes": {
     "pt": [
-      "Listas de reprodução: monte uma lista com músicas da aba Áudio e ela toca uma depois da outra, sem parar, por exemplo antes do culto. Fica em Player de mídia, na linha “Lista” (⚙ para criar). Também dá para clicar com o botão direito numa música ou pasta da aba Áudio → “Adicionar à lista de reprodução”.",
-      "A lista continua tocando com a contagem ou a letra na tela. Quando a contagem chega a zero, o som diminui aos poucos e a lista para sozinha.",
-      "Contagem regressiva: o tamanho do texto agora é separado do tamanho do relógio. As contagens já salvas continuam iguais.",
-      "Aba Arquivos: o botão ＋ (ou o botão direito → “Adicionar ao culto”) coloca os slides de um PDF ou PowerPoint (.pptx) direto na lista do culto."
+      "Listas de reprodução: a janela agora mostra as pastas da aba Áudio, em vez de uma lista comprida só. Clique numa pasta para abrir ou fechar; o ＋ da pasta adiciona todas as músicas dela.",
+      "Na busca, cada música mostra a pasta em que está."
     ],
     "en": [
-      "Playlists: make a list of songs from the Audio tab and they play one after another, over and over, such as before the service. It is in the Media player, on the “Playlist” row (⚙ to make one). You can also right-click a song or folder in the Audio tab → “Add to playlist”.",
-      "The playlist keeps playing with a countdown or lyrics on screen. When the countdown reaches zero, the sound fades out and the playlist stops by itself.",
-      "Countdown: the text size is now separate from the clock size. Countdowns already saved look the same.",
-      "Files tab: the ＋ button (or right-click → “Add to service”) puts the slides of a PDF or PowerPoint (.pptx) straight into the service list."
+      "Playlists: the window now shows the folders of the Audio tab instead of one long list. Click a folder to open or close it; the ＋ on a folder adds all its songs.",
+      "When searching, each song shows the folder it is in."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.16.exe",
-      "size": 84703208,
-      "sha256": "e5c0d663d5496bc3d2ab7b70d927e88886e035c9c1ba7bf8b3d2e1e4fe179caa",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-Setup-1.7.16.exe"
+      "name": "Maranata-Presenter-Setup-1.7.17.exe",
+      "size": 84703788,
+      "sha256": "19eee8a6e6b55e6c61b8f30bff96a45aca7141e2a65dbb550b8dbf23b7f867be",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-Setup-1.7.17.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.16.AppImage",
+      "name": "Maranata-Presenter-1.7.17.AppImage",
       "size": 115335144,
-      "sha256": "883816f606536497b80c5d6810457b47af3e0ca0cdcbf21e8ada690c3962117f",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-1.7.16.AppImage"
+      "sha256": "00f2b9e408f06c36f9df190e534fcf459a487c7830f0041314a6175b11d633bc",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-1.7.17.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.16",
+      "date": "2026-12-27",
+      "notes": {
+        "pt": [
+          "Listas de reprodução: monte uma lista com músicas da aba Áudio e ela toca uma depois da outra, sem parar, por exemplo antes do culto. Fica em Player de mídia, na linha “Lista” (⚙ para criar). Também dá para clicar com o botão direito numa música ou pasta da aba Áudio → “Adicionar à lista de reprodução”.",
+          "A lista continua tocando com a contagem ou a letra na tela. Quando a contagem chega a zero, o som diminui aos poucos e a lista para sozinha.",
+          "Contagem regressiva: o tamanho do texto agora é separado do tamanho do relógio. As contagens já salvas continuam iguais.",
+          "Aba Arquivos: o botão ＋ (ou o botão direito → “Adicionar ao culto”) coloca os slides de um PDF ou PowerPoint (.pptx) direto na lista do culto."
+        ],
+        "en": [
+          "Playlists: make a list of songs from the Audio tab and they play one after another, over and over, such as before the service. It is in the Media player, on the “Playlist” row (⚙ to make one). You can also right-click a song or folder in the Audio tab → “Add to playlist”.",
+          "The playlist keeps playing with a countdown or lyrics on screen. When the countdown reaches zero, the sound fades out and the playlist stops by itself.",
+          "Countdown: the text size is now separate from the clock size. Countdowns already saved look the same.",
+          "Files tab: the ＋ button (or right-click → “Add to service”) puts the slides of a PDF or PowerPoint (.pptx) straight into the service list."
+        ]
+      }
+    },
     {
       "version": "1.7.15",
       "date": "2026-12-26",
