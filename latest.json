@@ -1,37 +1,55 @@
 {
-  "version": "1.7.15",
-  "date": "2026-12-26",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-Setup-1.7.15.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-1.7.15.AppImage",
+  "version": "1.7.16",
+  "date": "2026-12-27",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-Setup-1.7.16.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-1.7.16.AppImage",
   "notes": {
     "pt": [
-      "Fundos e Mídia agora são duas abas separadas embaixo: em Fundos ficam as imagens e vídeos para atrás da letra; em Mídia, as músicas, a pasta de vídeos e o que você adicionar lá. Clique com o botão direito para passar um item de uma para a outra.",
-      "Apresentações: o botão 📂 abre a pasta de verdade no Windows. Os arquivos PDF e PowerPoint (.pptx) colocados nela aparecem no aplicativo, e os que você adicionar pelo aplicativo são copiados para ela. As apresentações antigas continuam funcionando, mas não têm o arquivo original na pasta.",
-      "Apresentações: ao excluir no aplicativo uma apresentação que tem arquivo na pasta, o arquivo vai para a Lixeira. Se o arquivo for excluído no Windows, os slides já abertos continuam até você confirmar.",
-      "Sincronização: depois de escolhidos os computadores principais, só eles mostram “Desconectar todos os computadores”."
+      "Listas de reprodução: monte uma lista com músicas da aba Áudio e ela toca uma depois da outra, sem parar, por exemplo antes do culto. Fica em Player de mídia, na linha “Lista” (⚙ para criar). Também dá para clicar com o botão direito numa música ou pasta da aba Áudio → “Adicionar à lista de reprodução”.",
+      "A lista continua tocando com a contagem ou a letra na tela. Quando a contagem chega a zero, o som diminui aos poucos e a lista para sozinha.",
+      "Contagem regressiva: o tamanho do texto agora é separado do tamanho do relógio. As contagens já salvas continuam iguais.",
+      "Aba Arquivos: o botão ＋ (ou o botão direito → “Adicionar ao culto”) coloca os slides de um PDF ou PowerPoint (.pptx) direto na lista do culto."
     ],
     "en": [
-      "Backgrounds and Media are now two separate tabs at the bottom: Backgrounds has the pictures and videos that go behind the lyrics; Media has music, the videos folder and what you add there. Right-click an item to move it to the other tab.",
-      "Presentations: the 📂 button opens the real folder in Windows. PDF and PowerPoint (.pptx) files put in it show up in the app, and files you add in the app are copied to it. Older presentations keep working, but their original file is not in the folder.",
-      "Presentations: deleting one in the app that has a file in the folder sends the file to the Recycle Bin. If the file is deleted in Windows, slides already opened stay until you confirm.",
-      "Sync: once main computers are chosen, only they show “Disconnect all computers”."
+      "Playlists: make a list of songs from the Audio tab and they play one after another, over and over, such as before the service. It is in the Media player, on the “Playlist” row (⚙ to make one). You can also right-click a song or folder in the Audio tab → “Add to playlist”.",
+      "The playlist keeps playing with a countdown or lyrics on screen. When the countdown reaches zero, the sound fades out and the playlist stops by itself.",
+      "Countdown: the text size is now separate from the clock size. Countdowns already saved look the same.",
+      "Files tab: the ＋ button (or right-click → “Add to service”) puts the slides of a PDF or PowerPoint (.pptx) straight into the service list."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.15.exe",
-      "size": 84699144,
-      "sha256": "d4ef1874896b90a8e61a406d531684077635fb6a871896f4281ed0ee73f0dba9",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-Setup-1.7.15.exe"
+      "name": "Maranata-Presenter-Setup-1.7.16.exe",
+      "size": 84703208,
+      "sha256": "e5c0d663d5496bc3d2ab7b70d927e88886e035c9c1ba7bf8b3d2e1e4fe179caa",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-Setup-1.7.16.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.15.AppImage",
-      "size": 115326952,
-      "sha256": "d068ed8f7cd499c43d3758141a63e6cc255139a5f88132fd98e376da56038eba",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.15/Maranata-Presenter-1.7.15.AppImage"
+      "name": "Maranata-Presenter-1.7.16.AppImage",
+      "size": 115335144,
+      "sha256": "883816f606536497b80c5d6810457b47af3e0ca0cdcbf21e8ada690c3962117f",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.16/Maranata-Presenter-1.7.16.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.15",
+      "date": "2026-12-26",
+      "notes": {
+        "pt": [
+          "Fundos e Mídia agora são duas abas separadas embaixo: em Fundos ficam as imagens e vídeos para atrás da letra; em Mídia, as músicas, a pasta de vídeos e o que você adicionar lá. Clique com o botão direito para passar um item de uma para a outra.",
+          "Apresentações: o botão 📂 abre a pasta de verdade no Windows. Os arquivos PDF e PowerPoint (.pptx) colocados nela aparecem no aplicativo, e os que você adicionar pelo aplicativo são copiados para ela. As apresentações antigas continuam funcionando, mas não têm o arquivo original na pasta.",
+          "Apresentações: ao excluir no aplicativo uma apresentação que tem arquivo na pasta, o arquivo vai para a Lixeira. Se o arquivo for excluído no Windows, os slides já abertos continuam até você confirmar.",
+          "Sincronização: depois de escolhidos os computadores principais, só eles mostram “Desconectar todos os computadores”."
+        ],
+        "en": [
+          "Backgrounds and Media are now two separate tabs at the bottom: Backgrounds has the pictures and videos that go behind the lyrics; Media has music, the videos folder and what you add there. Right-click an item to move it to the other tab.",
+          "Presentations: the 📂 button opens the real folder in Windows. PDF and PowerPoint (.pptx) files put in it show up in the app, and files you add in the app are copied to it. Older presentations keep working, but their original file is not in the folder.",
+          "Presentations: deleting one in the app that has a file in the folder sends the file to the Recycle Bin. If the file is deleted in Windows, slides already opened stay until you confirm.",
+          "Sync: once main computers are chosen, only they show “Disconnect all computers”."
+        ]
+      }
+    },
     {
       "version": "1.7.14",
       "date": "2026-12-25",
