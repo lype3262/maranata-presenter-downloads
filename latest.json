@@ -1,39 +1,57 @@
 {
-  "version": "1.7.20",
+  "version": "1.7.21",
   "date": "2026-12-29",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-Setup-1.7.20.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-1.7.20.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-Setup-1.7.21.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-1.7.21.AppImage",
   "notes": {
     "pt": [
-      "Clique com o botão direito na lista do culto para adicionar qualquer coisa: louvor, versículo, apresentação, vídeo, áudio, imagem, contagem ou aviso. Clicando num item, o novo entra logo abaixo dele. Também dá para levar um item para o começo ou o fim e mudar os versículos de uma passagem.",
-      "Arraste com o mouse: mude a ordem do culto, ou solte louvores, slides, versículos (pelo número), mídias, contagens e arquivos do Windows direto no lugar certo da lista. Também dá para arrastar apresentações para uma pasta, um fundo para um louvor e mudar a ordem dos timers.",
-      "Mais menus com o botão direito: telas, player, aviso, relógio e contagem, timers, pastas, versículos e caixas de texto (recortar, copiar, colar).",
-      "Correção: arrastar vídeos e arquivos de uma pasta para outra com o mouse não funcionava.",
-      "Celulares do louvor: ao ler o QR code de outro computador, a página pergunta se você quer trocar, em vez de continuar no antigo."
+      "O programa agora se chama Serenata, com novo logotipo e novo ícone.",
+      "Novas cores: vinho e grafite, com destaques em rosa. A Bíblia continua com as mesmas cores.",
+      "Suas músicas, cultos, pastas e sincronização continuam onde estavam.",
+      "Se você usa o OBS capturando a janela do projetor pelo nome, confira a captura depois de atualizar."
     ],
     "en": [
-      "Right-click the service list to add anything: a song, a verse, a presentation, a video, audio, a picture, a countdown or an alert. On an entry, the new one goes right below it. You can also send an entry to the top or the end, and change the verses of a passage.",
-      "Drag with the mouse: change the order of the service, or drop songs, slides, verses (by the number), media, countdowns and Windows files right where you want them in the list. You can also drag presentations into a folder, a background onto a song, and change the order of the timers.",
-      "More right-click menus: screens, player, alert, clock and countdown, timers, folders, verses and text boxes (cut, copy, paste).",
-      "Fix: dragging videos and files from one folder to another with the mouse did not work.",
-      "Worship team phones: when you scan another computer's QR code, the page asks if you want to switch instead of staying on the old one."
+      "The program is now called Serenata, with a new logo and icon.",
+      "New colours: burgundy and charcoal with rose highlights. The Bible section keeps its colours.",
+      "Your songs, services, folders and sync stay where they were.",
+      "If OBS captures the projector window by its name, check that capture after updating."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.20.exe",
-      "size": 84718326,
-      "sha256": "0c9c33d710c44751f464969598535e535c15e5540fb4a1c5583d046564ec6e25",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-Setup-1.7.20.exe"
+      "name": "Maranata-Presenter-Setup-1.7.21.exe",
+      "size": 84625922,
+      "sha256": "e01461e9034c45884e1ea43702e014ab965711c4694f1a912a08d4a425e7bfed",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-Setup-1.7.21.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.20.AppImage",
-      "size": 115355624,
-      "sha256": "1e07f74c71d264ac0b4e269e4942075c5bf53fc6f2f4d1ff9005e5cfa4dadf8d",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-1.7.20.AppImage"
+      "name": "Maranata-Presenter-1.7.21.AppImage",
+      "size": 115224552,
+      "sha256": "a164c7255cd7c2ec55f25e23924ab05ea1f4f98987663b6dc17a238ce04e9d7e",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-1.7.21.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.20",
+      "date": "2026-12-29",
+      "notes": {
+        "pt": [
+          "Clique com o botão direito na lista do culto para adicionar qualquer coisa: louvor, versículo, apresentação, vídeo, áudio, imagem, contagem ou aviso. Clicando num item, o novo entra logo abaixo dele. Também dá para levar um item para o começo ou o fim e mudar os versículos de uma passagem.",
+          "Arraste com o mouse: mude a ordem do culto, ou solte louvores, slides, versículos (pelo número), mídias, contagens e arquivos do Windows direto no lugar certo da lista. Também dá para arrastar apresentações para uma pasta, um fundo para um louvor e mudar a ordem dos timers.",
+          "Mais menus com o botão direito: telas, player, aviso, relógio e contagem, timers, pastas, versículos e caixas de texto (recortar, copiar, colar).",
+          "Correção: arrastar vídeos e arquivos de uma pasta para outra com o mouse não funcionava.",
+          "Celulares do louvor: ao ler o QR code de outro computador, a página pergunta se você quer trocar, em vez de continuar no antigo."
+        ],
+        "en": [
+          "Right-click the service list to add anything: a song, a verse, a presentation, a video, audio, a picture, a countdown or an alert. On an entry, the new one goes right below it. You can also send an entry to the top or the end, and change the verses of a passage.",
+          "Drag with the mouse: change the order of the service, or drop songs, slides, verses (by the number), media, countdowns and Windows files right where you want them in the list. You can also drag presentations into a folder, a background onto a song, and change the order of the timers.",
+          "More right-click menus: screens, player, alert, clock and countdown, timers, folders, verses and text boxes (cut, copy, paste).",
+          "Fix: dragging videos and files from one folder to another with the mouse did not work.",
+          "Worship team phones: when you scan another computer's QR code, the page asks if you want to switch instead of staying on the old one."
+        ]
+      }
+    },
     {
       "version": "1.7.19",
       "date": "2026-12-29",
@@ -369,36 +387,6 @@
           "Folders like Holyrics: Audio, Videos, Images and Files, in C:\\Maranata Presenter, each with its own tab and subfolders.",
           "Copy a folder from Holyrics: brings the files with their subfolders, without touching the originals.",
           "Fixed: if the controls restarted, OBS could lose the picture for a moment."
-        ]
-      }
-    },
-    {
-      "version": "1.6.3",
-      "date": "2026-12-01",
-      "notes": {
-        "pt": [
-          "Nova janela principal: barra de menus, ordem da música acima dos slides e ferramentas em abas embaixo. Vermelho é só o que está na tela; dourado é o próximo. A Bíblia continua com o mesmo visual e a mesma busca.",
-          "Projetor independente: se os controles travarem, a imagem, o vídeo e a contagem continuam. Os controles voltam sozinhos, no mesmo slide.",
-          "Vídeos sem travadas em tela cheia no Windows.",
-          "Letras em dois idiomas (português e inglês) no mesmo slide ou alternadas.",
-          "OBS: letras e Bíblia direto na transmissão, em tela cheia, terço inferior ou fundo transparente.",
-          "Aba Vídeos: uma pasta permanente com subpastas para separar os louvores.",
-          "Voltar: limpou sem querer? F1 traz tudo de volta; F2 o texto, F3 o vídeo, F4 o fundo, F6 o aviso, F9 o relógio.",
-          "Teclas novas: A S D F estrofes, C coro, B ponte, F7 tela preta, F8 logo, Ctrl+E editar. ATENÇÃO: setas para cima e para baixo agora olham o culto sem mudar a tela; para trocar de slide use as setas para os lados, Page Up/Page Down ou espaço.",
-          "Salvamento imediato e seguro, registro de problemas, a tela não apaga durante a projeção, e o projetor volta sozinho se o cabo for reconectado.",
-          "Três aparências: Maranata, escura e clara. Quadrados da Bíblia maiores e duplo clique para projetar."
-        ],
-        "en": [
-          "New main window: a menu bar, the order of the song above the slides, and tools in tabs at the bottom. Red is only what is live; gold is what comes next. The Bible keeps the same look and search.",
-          "Independent projector: if the controls freeze, the picture, the video and the countdown go on. The controls come back by themselves, on the same slide.",
-          "Videos without full-screen stutter on Windows.",
-          "Lyrics in two languages (Portuguese and English) on the same slide or alternating.",
-          "OBS: lyrics and Bible straight into the stream, full screen, lower third or transparent.",
-          "Videos tab: a permanent folder with subfolders for sorting the songs.",
-          "Bring back: cleared something by mistake? F1 brings everything back; F2 the text, F3 the video, F4 the background, F6 the alert, F9 the clock.",
-          "New keys: A S D F verses, C chorus, B bridge, F7 black, F8 logo, Ctrl+E edit. NOTE: up and down now look through the service without changing the screen; to change slides use left/right, Page Up/Page Down or space.",
-          "Immediate, safe saving, a problem log, the display stays awake while projecting, and the projector comes back by itself when its cable is reconnected.",
-          "Three appearances: Maranata, dark and light. Bigger Bible squares, and double-click to project."
         ]
       }
     }
