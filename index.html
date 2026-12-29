@@ -7,119 +7,164 @@
 <meta name="description" content="Show lyrics, Bible verses, slides and video on every screen. For Windows and Linux.">
 <meta name="theme-color" content="#8c1830">
 <meta name="google-site-verification" content="5eslM_uD2X7FDfnxqr5xlK6dVXM4ZIy8gi5oXRXHVXc" />
+<meta property="og:title" content="Serenata">
+<meta property="og:description" content="Show lyrics, Bible verses, slides and video on every screen. For Windows and Linux.">
+<meta property="og:image" content="https://lype3262.github.io/maranata-presenter-downloads/assets/app.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="assets/favicon.ico">
 <style>
 /* One variable font file covers every weight */
 @font-face{font-family:'Nunito Sans';font-weight:200 1000;font-display:swap;src:url(assets/fonts/NunitoSans-400-latin.woff2) format('woff2')}
 @font-face{font-family:'Bebas Neue';font-weight:400;font-display:swap;src:url(assets/fonts/BebasNeue-400-latin.woff2) format('woff2')}
-:root{--burgundy:#8c1830;--deep:#6d1024;--charcoal:#17191f;--line:#3a3f4b;--ivory:#f8f4e8;--muted:#c3beb3;--rose:#ee93a5}
+:root{--burgundy:#8c1830;--deep:#6d1024;--charcoal:#17191f;--raised:#22252d;--line:#3a3f4b;--ivory:#f8f4e8;--muted:#c3beb3;--blush:#fbe6ea;--rose:#ee93a5;
+  --ease-out:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--charcoal);color:var(--ivory);font:17px/1.6 'Nunito Sans','Segoe UI',system-ui,sans-serif;overflow-x:clip}
-a{color:var(--rose)}
+html{scroll-behavior:smooth;scroll-padding-top:92px;scrollbar-color:var(--line) var(--charcoal)}
+body{margin:0;background:var(--charcoal);color:var(--ivory);font:18px/1.6 'Nunito Sans','Segoe UI',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--rose);color:#2a0710}
+a{color:var(--rose);text-underline-offset:4px}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-h1,h2,h3{line-height:1.1;text-wrap:balance}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4vw,52px);font-weight:900;letter-spacing:-.025em}
+p{margin:0;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+[lang="en"] [data-pt],[lang="pt"] [data-en]{display:none!important}
 
-.top{background:var(--burgundy)}
-.top .wrap{display:flex;align-items:center;min-height:76px}
-.top img{height:52px;margin-left:-9px}
-.top nav{margin-left:auto;display:flex;gap:26px;align-items:center}
-.top nav a{color:#fff;text-decoration:none;font-weight:700;font-size:16px}
-.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.top button{font:700 15px/1 'Nunito Sans','Segoe UI',sans-serif;color:#fff;background:var(--deep);border:0;border-radius:6px;padding:11px 14px;cursor:pointer}
+.top{position:sticky;top:0;z-index:5;background:var(--burgundy)}
+.top .wrap{display:flex;align-items:center;min-height:68px}
+.top img{height:48px;width:auto;margin-left:-8px}
+.top nav{margin-left:auto;display:flex;gap:8px;align-items:center}
+.top nav a{color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:10px 12px;border-radius:8px;transition:background-color .15s ease}
+.top button{font:700 16px/1.2 'Nunito Sans','Segoe UI',sans-serif;color:#fff;background:var(--deep);border:0;border-radius:8px;padding:12px 16px;margin-left:8px;cursor:pointer;transition:background-color .15s ease,transform .16s var(--ease-out)}
 
-.hero{margin-top:-1px;background:linear-gradient(var(--burgundy) calc(100% - 190px),var(--charcoal) calc(100% - 190px));padding:36px 0 0}
-.intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 64px;align-items:end}
-h1{font-size:clamp(40px,5.6vw,74px);line-height:1;font-weight:900;letter-spacing:-.035em;margin:0}
-.intro p{margin:0;font-size:19px;line-height:1.5;color:#fbe6ea}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:800;line-height:1.3;text-decoration:none;background:var(--ivory);color:var(--deep)}
-.btn:hover{background:#fff}
-.btn.alt{background:var(--deep);color:#fff}
-.btn.alt:hover{background:#5a0b1c}
-.intro .meta{font-size:15px;margin-top:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:16px 26px;border-radius:10px;font-weight:800;line-height:1.3;text-decoration:none;text-align:center;background:var(--burgundy);color:#fff;transition:background-color .15s ease,transform .16s var(--ease-out)}
+.btn.alt{background:var(--raised);color:var(--ivory)}
+.btn:active,.top button:active,.controls button:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){
+  .top nav a:hover{background:var(--deep)}.top button:hover{background:#570b1b}
+  .btn:hover{background:#a42240}.btn.alt:hover{background:#2f333d}
+  .install .btn:hover{background:#fff}
+  .controls #next:hover{background:#f6abb9}.controls #back:not(:disabled):hover{background:#570b1b}
+}
+
+.hero{text-align:center;padding:72px 0 0}
+h1{font-size:clamp(42px,6.6vw,88px);line-height:1;font-weight:900;letter-spacing:-.035em}
+.hero .sub{max-width:34em;margin:20px auto 0;font-size:20px;line-height:1.5;color:var(--muted)}
+.hero .btns{justify-content:center;margin-top:30px}
+.meta{font-size:16px;color:var(--muted);margin-top:14px;min-height:26px}
 .meta a{color:inherit}
 
-/* The demo: the same moment on the three kinds of screen the app drives.
-   Sizes are in cqw, so 1cqw = 19.2px of the app's real 1920x1080 stage. */
-.demo{margin-top:36px}
-.screens{display:grid;grid-template-columns:minmax(0,2.09fr) minmax(0,1fr);gap:20px}
+/* The program window: real captures, one for each slide. Its Back and Next buttons work. */
+.window{position:relative;max-width:1320px;margin:52px auto 0;padding:0 24px}
+.pane{position:relative;overflow:hidden;border-radius:12px;background:#111319;box-shadow:0 30px 70px -10px rgba(0,0,0,.6)}
+.film{position:relative}
+.film img{width:100%}
+.hot{position:absolute;top:48.4%;height:4.9%;padding:0;border:0;border-radius:5px;background:transparent;cursor:pointer;touch-action:manipulation}
+.hot.b{left:72.8%;width:8.85%}.hot.n{left:81.9%;width:17.5%}
+.hot::after{content:"";position:absolute;inset:-12px -4px}
+.hot:disabled{cursor:default}
+.hot:active{background:rgba(0,0,0,.18)}
+.hot:focus-visible{outline-offset:2px}
+.tip{margin-top:20px;text-align:center;color:var(--muted);font-size:17px}
+.tip b{color:var(--ivory)}
+@media (prefers-reduced-motion:no-preference){
+  .pane{animation:settle .9s var(--ease-out)}
+  @keyframes settle{from{transform:translateY(48px)}}
+  .window:not(.used) .hot.n{animation:ring 2.2s ease-out 1.2s 4}
+  @keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,214,222,.95)}60%,to{box-shadow:0 0 0 11px rgba(255,214,222,0)}}
+}
+
+/* The same moment on the three kinds of screen the app drives. Sizes are in cqw, so 1cqw = 19.2px of the app's 1920x1080 stage. */
+.demo{margin-top:120px;padding:96px 0;background:var(--burgundy)}
+.demo-head{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:end;justify-content:space-between}
+.demo-head h2{max-width:13em}
+.demo-head p{margin-top:14px;max-width:36em;color:var(--blush)}
+.controls{display:flex;gap:12px}
+.controls button{font:800 18px/1 'Nunito Sans','Segoe UI',sans-serif;border:0;border-radius:10px;padding:18px 26px;cursor:pointer;background:var(--deep);color:#fff;touch-action:manipulation;transition:background-color .15s ease,transform .16s var(--ease-out)}
+.controls #next{background:var(--rose);color:#2a0710;min-width:170px}
+.controls button:disabled{opacity:.5;cursor:default;transform:none}
+.screens{display:grid;grid-template-columns:minmax(0,2.09fr) minmax(0,1fr);gap:24px;margin-top:40px}
 .screens figure{margin:0;display:flex;flex-direction:column}
 .projector{grid-row:span 2}
-.screen{position:relative;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:#000;border:6px solid #08090b;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.screen{position:relative;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:#000;border:6px solid #08090b;border-radius:8px;box-shadow:0 18px 40px -8px rgba(0,0,0,.45)}
 .screen>*{position:absolute}
-.screen .txt{white-space:pre-line;text-align:center;font-weight:800;line-height:1.22}
-figcaption{padding:9px 2px 0;font-size:15px;color:var(--muted)}
-figcaption b{color:var(--ivory)}
-.side figcaption{padding-bottom:0}
+.screen .txt{white-space:pre-line;text-align:center;font-weight:800;line-height:1.22;--k:1}
+figcaption{padding:12px 2px 0;font-size:16px;line-height:1.4;color:var(--blush)}
+figcaption b{color:#fff}
 .s-proj{background:radial-gradient(circle at 50% 50%,#263c5c,#12295a 55%,#02235a)}
 .s-proj .band{left:0;right:0;top:2%;padding:.9cqw 3cqw .5cqw;background:linear-gradient(90deg,#6d0008,#980000);color:#fdeac4;font:400 6cqw/1.1 'Bebas Neue','Arial Narrow',sans-serif;letter-spacing:.02em}
-.s-proj .txt{inset:12% 6% 8%;display:grid;place-content:center;font-size:7cqw;text-shadow:0 .3cqw .7cqw rgba(0,0,0,.55)}
+.s-proj .txt{inset:14% 2% 6%;display:grid;place-content:center;font-size:calc(5.8cqw*var(--k));text-shadow:0 .3cqw .7cqw rgba(0,0,0,.55)}
 .s-live svg{inset:0;width:100%;height:100%}
-.s-live .txt{left:0;right:0;bottom:0;padding:3cqw 4cqw;background:rgba(9,14,28,.86);font-size:5.4cqw}
+.s-live .txt{left:0;right:0;bottom:0;padding:3cqw 4cqw;background:rgba(9,14,28,.86);font-size:calc(4.8cqw*var(--k))}
 .s-stage .clock{left:4cqw;top:2.4cqw;font-size:6cqw;line-height:1.2;font-weight:700;font-variant-numeric:tabular-nums}
 .s-stage .name{right:4cqw;top:3.6cqw;font-size:4.2cqw;line-height:1.2;color:#9aa3b5}
-.s-stage .now{inset:18% 3% 38%;display:grid;place-content:center;font-size:7.2cqw;border-bottom:1px solid #444}
-.s-stage .next{inset:64% 3% 3%;display:grid;place-content:center;font-size:5.6cqw;font-weight:700;color:#f5c542}
-.controls{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.controls button{font:800 17px/1 'Nunito Sans','Segoe UI',sans-serif;border:0;border-radius:8px;padding:14px 22px;cursor:pointer;background:var(--deep);color:#fff}
-.controls #next{background:var(--rose);color:#2a0710;min-width:150px}
-.controls button:disabled{opacity:.45;cursor:default}
-.controls p{margin:0 0 0 8px;color:#fbe6ea;font-size:16px}
-@media (prefers-reduced-motion:no-preference){
-  .changed{animation:show .28s ease-out}
-  @keyframes show{from{opacity:0}}
-}
+.s-stage .now{inset:18% 3% 38%;display:grid;place-content:center;font-size:calc(5.4cqw*var(--k));border-bottom:1px solid #444}
+.s-stage .next{inset:64% 3% 3%;display:grid;place-content:center;font-size:calc(5cqw*var(--k));font-weight:700;color:#f5c542}
 
-section{padding:104px 0 0}
-h2{font-size:clamp(30px,3.6vw,46px);font-weight:900;letter-spacing:-.025em;margin:0}
-.lead{max-width:62ch;margin:14px 0 0;color:var(--muted);font-size:18px}
-.shot{display:block;width:100%;height:auto;margin-top:34px;border-radius:6px}
+.part{padding:136px 0 0}
+.lead{max-width:36em;margin-top:18px;color:var(--muted);font-size:19px}
+.shot{border-radius:12px;overflow:hidden;background:#111319;box-shadow:0 24px 60px -10px rgba(0,0,0,.55)}
+.shot img{width:100%}
+.bible{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:center}
+.facts{margin:32px 0 0;padding:0;list-style:none}
+.facts li{padding:14px 0;color:var(--muted);line-height:1.5}
+.facts li+li{border-top:1px solid var(--line)}
+.facts b{color:var(--ivory);font-weight:800}
+.songs-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 72px;align-items:end;margin-bottom:44px}
+.songs-head .lead{margin:0}
+.team{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;align-items:center}
+.phone{justify-self:center;width:min(100%,340px);padding:10px;border-radius:44px;background:#08090b;box-shadow:0 24px 60px -10px rgba(0,0,0,.6)}
+.phone div{border-radius:34px;overflow:hidden;background:#0d1420}
+.phone img{width:100%}
+.alerts .shot{margin-top:44px}
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px;margin:36px 0 0}
+.works div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+.works dt{font-weight:800;font-size:19px;line-height:1.4}
+.works dd{margin:0;color:var(--muted);font-size:17px;line-height:1.5}
 
-.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:40px}
-.phases h3{font-size:23px;font-weight:800;margin:0 0 18px;color:var(--rose)}
-.phases ul{list-style:none;margin:0;padding:0}
-.phases li{margin:0 0 18px;color:var(--muted);font-size:16px;line-height:1.5}
-.phases b{display:block;color:var(--ivory);font-size:18px;font-weight:800}
-
-.install{margin-top:104px;padding:72px 0;background:var(--burgundy)}
-.systems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;margin-top:34px}
-.systems h3{font-size:23px;font-weight:800;margin:0 0 14px}
-.systems ol{margin:0 0 24px;padding-left:22px;color:#fbe6ea}
-.systems li{margin:8px 0;padding-left:4px}
+.install{margin-top:136px;padding:96px 0;background:var(--burgundy)}
+.systems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;margin-top:44px}
+.systems>div{display:flex;flex-direction:column;align-items:flex-start}
+.systems h3{font-size:26px;font-weight:800;margin:0 0 14px}
+.systems ol{margin:0 0 28px;padding-left:24px;color:var(--blush);flex:1}
+.systems li{margin:10px 0;padding-left:4px}
 .systems li::marker{font-weight:800;color:#fff}
-.install .note{margin:36px 0 0;color:#fbe6ea;max-width:62ch}
+.systems b{color:#fff}
+.install .btn{background:var(--ivory);color:var(--deep)}
+.install .note{margin-top:44px;color:var(--blush);max-width:62ch}
 
-footer{padding:32px 0 48px;color:var(--muted);font-size:15px}
+footer{padding:36px 0 52px;color:var(--muted);font-size:16px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
-[lang="en"] [data-pt],[lang="pt"] [data-en]{display:none}
-@media (max-width:860px){
-  .intro,.phases,.systems{grid-template-columns:minmax(0,1fr)}
-  .phases{gap:28px}.systems{gap:40px}
-  section{padding-top:76px}.install{margin-top:76px;padding:56px 0}
+@media (max-width:900px){
+  .bible,.songs-head,.team,.systems,.works{grid-template-columns:minmax(0,1fr)}
+  .bible,.team{gap:40px}.systems{gap:48px}
+  .part{padding-top:96px}.install{margin-top:96px;padding:72px 0}.demo{margin-top:88px;padding:72px 0}
 }
 @media (max-width:640px){
-  .wrap{padding:0 18px}
+  body{font-size:17px}
+  .wrap{padding:0 18px}.window{padding:0 18px;margin-top:40px}
   .top nav a{display:none}
-  .hero{padding-top:26px}
-  .btns .btn{flex:1 1 100%;text-align:center}
-  .demo{margin-top:34px}
-  .screens{gap:16px 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{padding-top:44px}.hero .sub{font-size:18px}
+  .btns .btn{flex:1 1 100%}
+  /* The whole window is unreadable at phone width: show its live column, where the screens and Next are */
+  .pane{aspect-ratio:674/762}
+  .film{width:359%;margin-left:-259%;transform:translateY(-3.8%)}
+  .screens{gap:18px 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .projector{grid-row:auto;grid-column:1/-1}
   .screen{border-width:4px}
-  .side figcaption span span,.side figcaption .more{display:none}
-  .controls{flex-wrap:wrap}.controls #next{flex:1}
-  .controls p{flex-basis:100%;margin:0}
-  /* The screenshot is unreadable at phone width: show it larger and let it scroll */
-  .shotbox{overflow-x:auto;margin:0 -18px;padding:0 18px}.shot{width:820px;max-width:none}
+  .controls{width:100%}.controls #next{flex:1}
+  .works div{grid-template-columns:minmax(0,1fr)}
+  /* Wide pictures: keep them readable and let them scroll */
+  .wide{overflow-x:auto}.wide img{width:720px;max-width:none}
+  .install .btn{width:100%}
 }
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <img src="assets/logo.svg" alt="Serenata" width="156" height="52">
+  <img src="assets/logo.svg" alt="Serenata" width="144" height="48">
   <nav>
     <a href="#features"><span data-en>Features</span><span data-pt>Recursos</span></a>
     <a href="#install"><span data-en>Install</span><span data-pt>Instalar</span></a>
@@ -128,74 +173,97 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </div></header>
 
 <main>
-<div class="hero"><div class="wrap">
-  <div class="intro">
+<div class="hero">
+  <div class="wrap">
     <h1><span data-en>Lyrics and Bible verses on every screen</span><span data-pt>Letras e versículos em todas as telas</span></h1>
+    <p class="sub"><span data-en>Serenata runs the projector, the livestream and the stage screen from one computer. For Windows and Linux.</span><span data-pt>O Serenata controla o projetor, a transmissão e a tela do palco a partir de um só computador. Para Windows e Linux.</span></p>
+    <div class="btns">
+      <a class="btn" data-os="windows" href="https://github.com/lype3262/maranata-presenter-downloads/releases/latest"><span data-en>Download for Windows</span><span data-pt>Baixar para Windows</span></a>
+      <a class="btn alt" data-os="linux" href="https://github.com/lype3262/maranata-presenter-downloads/releases/latest"><span data-en>Download for Linux</span><span data-pt>Baixar para Linux</span></a>
+    </div>
+    <p class="meta"><span id="version"></span> <a href="https://github.com/lype3262/maranata-presenter-downloads/releases"><span data-en>All versions</span><span data-pt>Todas as versões</span></a></p>
+  </div>
+  <div class="window" id="window">
+    <div class="pane"><div class="film"><img data-en data-film="en" src="assets/shots/app-en-0.webp" width="2160" height="1350" loading="lazy" alt="Serenata with the service list, the song slides and the projector, livestream and stage screens"><img data-pt data-film="pt" src="assets/shots/app-pt-0.webp" width="2160" height="1350" loading="lazy" alt="Serenata com a lista do culto, os slides e as telas do projetor, da transmissão e do palco"><button type="button" class="hot b" data-step="-1"></button><button type="button" class="hot n" data-step="1"></button></div></div>
+    <p class="tip"><span data-en><b>Try it:</b> press the pink Next button in the program.</span><span data-pt><b>Experimente:</b> aperte o botão rosa Próximo no programa.</span></p>
+  </div>
+</div>
+
+<div class="demo" id="demo"><div class="wrap">
+  <div class="demo-head">
     <div>
-      <p><span data-en>Serenata runs the projector, the livestream and the stage screen from one computer. For Windows and Linux.</span><span data-pt>O Serenata controla o projetor, a transmissão e a tela do palco a partir de um só computador. Para Windows e Linux.</span></p>
-      <div class="btns">
-        <a class="btn" data-os="windows" href="https://github.com/lype3262/maranata-presenter-downloads/releases/latest"><span data-en>Download for Windows</span><span data-pt>Baixar para Windows</span></a>
-        <a class="btn alt" data-os="linux" href="https://github.com/lype3262/maranata-presenter-downloads/releases/latest"><span data-en>Download for Linux</span><span data-pt>Baixar para Linux</span></a>
-      </div>
-      <p class="meta"><span id="version"></span> <a href="https://github.com/lype3262/maranata-presenter-downloads/releases"><span data-en>All versions</span><span data-pt>Todas as versões</span></a></p>
+      <h2><span data-en>One click changes all three screens</span><span data-pt>Um clique muda as três telas</span></h2>
+      <p><span data-en>Each screen shows what its viewers need, always at the same moment.</span><span data-pt>Cada tela mostra o que quem está vendo precisa, sempre no mesmo momento.</span></p>
+    </div>
+    <div class="controls">
+      <button type="button" id="back" data-step="-1"><span data-en>Back</span><span data-pt>Voltar</span></button>
+      <button type="button" id="next" data-step="1"><span data-en>Next</span><span data-pt>Próximo</span></button>
     </div>
   </div>
-
-  <div class="demo" id="demo">
-    <div class="controls">
-      <button type="button" id="back"><span data-en>Back</span><span data-pt>Voltar</span></button>
-      <button type="button" id="next"><span data-en>Next</span><span data-pt>Próximo</span></button>
-      <p><span data-en>Try it: one click changes all three screens.</span><span data-pt>Experimente: um clique muda as três telas.</span></p>
-    </div>
-    <div class="screens">
-      <figure class="projector">
-        <div class="screen s-proj"><div class="band" id="d-band"></div><div class="txt" id="d-proj" aria-live="polite"></div></div>
-        <figcaption><b><span data-en>Projector</span><span data-pt>Projetor</span></b> <span class="more"><span data-en>for the congregation</span><span data-pt>para a igreja</span></span></figcaption>
-      </figure>
-      <figure class="side">
-        <div class="screen s-live">
-          <svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#6b5546" d="M0 0h160v90H0z"/><path fill="#7d6553" d="M18 0h34v90H18zM108 0h34v90h-34z"/><path fill="#4a392f" d="M0 74h160v16H0z"/><circle cx="80" cy="25" r="8" fill="#c99a7c"/><path fill="#23262f" d="M62 60c0-17 6-24 18-24s18 7 18 24z"/><path fill="#fff" d="m76 36 4 9 4-9z"/><path fill="#8c1830" d="m79 39-1 12 2 3 2-3-1-12z"/><path fill="#2e2019" d="M58 52h44l-5 38H63z"/></svg>
-          <div class="txt" id="d-live"></div>
-        </div>
-        <figcaption><b><span data-en>Livestream</span><span data-pt>Transmissão</span></b> <span class="more"><span data-en>text over the camera</span><span data-pt>texto sobre a câmera</span></span></figcaption>
-      </figure>
-      <figure class="side">
-        <div class="screen s-stage"><div class="clock" id="d-clock"></div><div class="name" id="d-name"></div><div class="txt now" id="d-now"></div><div class="txt next" id="d-next"></div></div>
-        <figcaption><b><span data-en>Stage</span><span data-pt>Palco</span></b> <span class="more"><span data-en>what comes next, in yellow</span><span data-pt>o que vem depois, em amarelo</span></span></figcaption>
-      </figure>
-    </div>
+  <div class="screens">
+    <figure class="projector">
+      <div class="screen s-proj"><div class="band" id="d-band"></div><div class="txt" id="d-proj" aria-live="polite"></div></div>
+      <figcaption><b><span data-en>Projector</span><span data-pt>Projetor</span></b> <span data-en>for the congregation</span><span data-pt>para a igreja</span></figcaption>
+    </figure>
+    <figure>
+      <div class="screen s-live"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#6b5546" d="M0 0h160v90H0z"/><path fill="#7d6553" d="M18 0h34v90H18zM108 0h34v90h-34z"/><path fill="#4a392f" d="M0 74h160v16H0z"/><circle cx="80" cy="25" r="8" fill="#c99a7c"/><path fill="#23262f" d="M62 60c0-17 6-24 18-24s18 7 18 24z"/><path fill="#fff" d="m76 36 4 9 4-9z"/><path fill="#8c1830" d="m79 39-1 12 2 3 2-3-1-12z"/><path fill="#2e2019" d="M58 52h44l-5 38H63z"/></svg><div class="txt" id="d-live"></div></div>
+      <figcaption><b><span data-en>Livestream</span><span data-pt>Transmissão</span></b> <span data-en>text over the camera</span><span data-pt>texto sobre a câmera</span></figcaption>
+    </figure>
+    <figure>
+      <div class="screen s-stage"><div class="clock" id="d-clock"></div><div class="name" id="d-name"></div><div class="txt now" id="d-now"></div><div class="txt next" id="d-next"></div></div>
+      <figcaption><b><span data-en>Stage</span><span data-pt>Palco</span></b> <span data-en>what comes next, in yellow</span><span data-pt>o que vem depois, em amarelo</span></figcaption>
+    </figure>
   </div>
 </div></div>
 
-<div class="wrap">
-  <section>
-    <h2><span data-en>The whole service in one window</span><span data-pt>O culto inteiro numa só janela</span></h2>
-    <p class="lead"><span data-en>The service list is on the left, the slides are in the middle, and what people see is on the right.</span><span data-pt>A lista do culto fica à esquerda, os slides no meio e o que as pessoas estão vendo à direita.</span></p>
-    <div class="shotbox" tabindex="0" role="group" aria-label="Serenata"><img class="shot" src="assets/app.jpg" width="1424" height="861" loading="lazy" alt="Serenata operator screen with the service list, song slides and live preview"></div>
+<div class="wrap" id="features">
+  <section class="part bible">
+    <div>
+      <h2><span data-en>Find a verse fast</span><span data-pt>Ache um versículo rápido</span></h2>
+      <p class="lead"><span data-en>Every book is on one screen. Pick the book, the chapter and the verse, then show it.</span><span data-pt>Todos os livros ficam numa só tela. Escolha o livro, o capítulo e o versículo e mostre.</span></p>
+      <ul class="facts">
+        <li><span data-en><b>Two versions together.</b> Put them side by side on the same slide.</span><span data-pt><b>Duas versões juntas.</b> Lado a lado no mesmo slide.</span></li>
+        <li><span data-en><b>Search by words.</b> Look for a phrase when you don’t know the reference.</span><span data-pt><b>Busca por palavras.</b> Procure uma frase quando não souber a referência.</span></li>
+      </ul>
+    </div>
+    <div class="shot"><img data-en src="assets/shots/bible-en.webp" width="1500" height="1416" loading="lazy" decoding="async" alt="Bible section with all the books, Psalm 23 open and two versions side by side"><img data-pt src="assets/shots/bible-pt.webp" width="1500" height="1416" loading="lazy" decoding="async" alt="Seção da Bíblia com todos os livros, o Salmo 23 aberto e duas versões lado a lado"></div>
   </section>
 
-  <section id="features">
-    <h2><span data-en>From preparing to projecting</span><span data-pt>Do preparo à projeção</span></h2>
-    <div class="phases">
-      <div><h3><span data-en>Before the service</span><span data-pt>Antes do culto</span></h3>
-      <ul>
-        <li><b><span data-en>Bring your songs</span><span data-pt>Traga suas músicas</span></b><span data-en>Import them from Holyrics or find lyrics online.</span><span data-pt>Importe do Holyrics ou busque letras na internet.</span></li>
-        <li><b><span data-en>Build the list together</span><span data-pt>Monte a lista em grupo</span></b><span data-en>The worship team picks the songs from their phones.</span><span data-pt>O grupo de louvor escolhe os louvores pelo celular.</span></li>
-        <li><b><span data-en>Add any file</span><span data-pt>Adicione qualquer arquivo</span></b><span data-en>PowerPoint, PDF, video, audio and pictures.</span><span data-pt>PowerPoint, PDF, vídeo, áudio e imagens.</span></li>
-      </ul></div>
-      <div><h3><span data-en>During the service</span><span data-pt>Durante o culto</span></h3>
-      <ul>
-        <li><b><span data-en>Find a verse fast</span><span data-pt>Ache um versículo rápido</span></b><span data-en>Show two Bible versions on the same slide.</span><span data-pt>Mostre duas versões da Bíblia no mesmo slide.</span></li>
-        <li><b><span data-en>Control it from anywhere</span><span data-pt>Controle de qualquer lugar</span></b><span data-en>Use a phone, a Stream Deck or Bitfocus Companion.</span><span data-pt>Use o celular, um Stream Deck ou o Bitfocus Companion.</span></li>
-        <li><b><span data-en>Fill the quiet moments</span><span data-pt>Preencha os intervalos</span></b><span data-en>Backgrounds, music, playlists and countdowns.</span><span data-pt>Fundos, músicas, listas de reprodução e contagens.</span></li>
-      </ul></div>
-      <div><h3><span data-en>On every computer</span><span data-pt>Em todos os computadores</span></h3>
-      <ul>
-        <li><b><span data-en>Keep one library</span><span data-pt>Tenha uma só biblioteca</span></b><span data-en>Sync songs through Google Drive or a shared folder.</span><span data-pt>Sincronize as músicas pelo Google Drive ou por uma pasta compartilhada.</span></li>
-        <li><b><span data-en>Work in two languages</span><span data-pt>Use em dois idiomas</span></b><span data-en>The app is in Portuguese and English, and so are song slides.</span><span data-pt>O programa e os slides de louvor funcionam em português e inglês.</span></li>
-        <li><b><span data-en>Send it to OBS</span><span data-pt>Envie para o OBS</span></b><span data-en>Put the lyrics on your livestream.</span><span data-pt>Coloque as letras na sua transmissão.</span></li>
-      </ul></div>
+  <section class="part">
+    <div class="songs-head">
+      <h2><span data-en>Bring the songs you already have</span><span data-pt>Traga as músicas que você já tem</span></h2>
+      <p class="lead"><span data-en>Import them from Holyrics or find lyrics online. To write a song, type the words and leave a blank line between slides.</span><span data-pt>Importe do Holyrics ou busque letras na internet. Para escrever uma música, digite a letra e deixe uma linha em branco entre os slides.</span></p>
     </div>
+    <div class="shot wide" tabindex="0" role="group" aria-label="Serenata"><img data-en src="assets/shots/editor-en.webp" width="1800" height="1030" loading="lazy" decoding="async" alt="Song editor with the lyrics of Amazing Grace"><img data-pt src="assets/shots/editor-pt.webp" width="1800" height="1030" loading="lazy" decoding="async" alt="Editor de músicas com a letra de Amazing Grace"></div>
+  </section>
+
+  <section class="part team">
+    <div>
+      <h2><span data-en>The worship team builds the list from their phones</span><span data-pt>O grupo de louvor monta a lista pelo celular</span></h2>
+      <p class="lead"><span data-en>They add songs, change the order and see what is on screen. The list on the computer changes too.</span><span data-pt>Eles adicionam louvores, mudam a ordem e veem o que está na tela. A lista do computador muda junto.</span></p>
+      <ul class="facts">
+        <li><span data-en><b>Control the slides too.</b> A phone, a Stream Deck or Bitfocus Companion can change them.</span><span data-pt><b>Controle os slides também.</b> Pelo celular, por um Stream Deck ou pelo Bitfocus Companion.</span></li>
+      </ul>
+    </div>
+    <div class="phone"><div><img data-en src="assets/shots/team-en.webp" width="780" height="1520" loading="lazy" decoding="async" alt="Song list for the service on a phone"><img data-pt src="assets/shots/team-pt.webp" width="780" height="1520" loading="lazy" decoding="async" alt="Lista de louvores do culto no celular"></div></div>
+  </section>
+
+  <section class="part alerts">
+    <h2><span data-en>Ready for what happens during the service</span><span data-pt>Pronto para o que acontece durante o culto</span></h2>
+    <p class="lead"><span data-en>Call a parent, send a message to the stage or start a countdown without leaving the slides.</span><span data-pt>Chame um responsável, mande uma mensagem ao palco ou inicie uma contagem sem sair dos slides.</span></p>
+    <div class="shot wide" tabindex="0" role="group" aria-label="Serenata"><img data-en src="assets/shots/alerts-en.webp" width="1498" height="385" loading="lazy" decoding="async" alt="Panel with alert, stage message, countdown and clock"><img data-pt src="assets/shots/alerts-pt.webp" width="1498" height="385" loading="lazy" decoding="async" alt="Painel com aviso, mensagem para o palco, contagem e relógio"></div>
+  </section>
+
+  <section class="part">
+    <h2><span data-en>Works with what your church uses</span><span data-pt>Funciona com o que sua igreja usa</span></h2>
+    <dl class="works">
+      <div><dt>PowerPoint, PDF</dt><dd><span data-en>Open presentations and put them in the service list.</span><span data-pt>Abra apresentações e coloque na lista do culto.</span></dd></div>
+      <div><dt><span data-en>Video, audio, pictures</span><span data-pt>Vídeo, áudio, imagens</span></dt><dd><span data-en>Play them in order, with playlists and backgrounds.</span><span data-pt>Mostre em ordem, com listas de reprodução e fundos.</span></dd></div>
+      <div><dt>OBS</dt><dd><span data-en>Put the lyrics on your livestream.</span><span data-pt>Coloque as letras na sua transmissão.</span></dd></div>
+      <div><dt>Google Drive</dt><dd><span data-en>Keep the same songs on several computers. A shared folder works too.</span><span data-pt>Tenha as mesmas músicas em vários computadores. Uma pasta compartilhada também serve.</span></dd></div>
+      <div><dt>Stream Deck</dt><dd><span data-en>Change slides with a button. Bitfocus Companion works too.</span><span data-pt>Mude os slides com um botão. O Bitfocus Companion também funciona.</span></dd></div>
+      <div><dt><span data-en>Two languages</span><span data-pt>Dois idiomas</span></dt><dd><span data-en>The app is in Portuguese and English, and so are song slides.</span><span data-pt>O programa e os slides de louvor funcionam em português e inglês.</span></dd></div>
+    </dl>
   </section>
 </div>
 
@@ -229,40 +297,57 @@ const $ = id => document.getElementById(id);
 const root = document.documentElement, button = $('lang');
 let release = null;
 
-// Demo slides: public-domain hymns and Bible translations only
+// Slides of the demo, the same ones as in the captures of the program: public-domain hymn and Bible translations only.
+// Almeida 1911, the text the app downloads; only the old spelling "aguas" was updated. The last one only shows as "next".
+const LAST = 3;
 const SLIDES = {
-  en: [
-    {name:'Amazing Grace', band:'2 · Amazing Grace', text:'Amazing grace!\nHow sweet the sound'},
-    {name:'Amazing Grace', text:'That saved a wretch\nlike me'},
-    {name:'Psalm 23:1', text:'The Lord is my shepherd;\nI shall not want.'}
-  ],
-  // Almeida 1911, the text the app downloads; only the old spelling "aguas" was updated
-  pt: [
-    {name:'Salmo 23:1', band:'Salmo 23:1', text:'O Senhor é o meu pastor,\nnada me faltará.'},
-    {name:'Salmo 23:2', band:'Salmo 23:2', text:'Deitar-me faz\nem verdes pastos,'},
-    {name:'Salmo 23:2', band:'Salmo 23:2', text:'guia-me mansamente\na águas mui quietas.'}
-  ]
+  en: ['Amazing grace! How sweet the sound\nThat saved a wretch like me', 'I once was lost, but now am found\nWas blind, but now I see', '’Twas grace that taught my heart to fear\nAnd grace my fears relieved', 'How precious did that grace appear\nThe hour I first believed', 'Through many dangers, toils and snares\nI have already come'],
+  pt: ['O Senhor é o meu pastor,\nnada me faltará.', 'Deitar-me faz em verdes pastos,\nguia-me mansamente\na águas mui quietas.', 'Refrigera a minha alma;\nguia-me pelas veredas da justiça,\npor amor do seu nome.', 'Ainda que eu andasse pelo vale\nda sombra da morte, não temeria\nmal algum, porque tu estás comigo;\na tua vara e o teu cajado me consolam.']
 };
+const NAMES = {en:'Amazing Grace', pt:'Salmo 23:1-4'};
+const TEXTS = ['d-proj', 'd-live', 'd-now', 'd-next'], calm = matchMedia('(prefers-reduced-motion:reduce)');
+const FILM = (lang, i) => 'assets/shots/app-' + lang + '-' + i + '.webp', film = {}; // captures already loaded, so Next answers at once
+function load(lang, i){
+  if(i < 0 || i > LAST) return;
+  const src = FILM(lang, i);
+  if(!film[src]){ film[src] = new Image(); film[src].src = src; }
+  return film[src];
+}
 let at = 0;
+function put(id, text){
+  const e = $(id), all = text.split('\n'), lines = all.length, long = Math.max(...all.map(l => l.length)) > 38;
+  e.textContent = text; e.style.setProperty('--k', lines > 3 ? .78 : lines > 2 ? .9 : long ? .86 : 1);
+}
 function draw(animate){
-  const list = SLIDES[root.lang] || SLIDES.en, now = list[at], after = list[at + 1];
-  $('d-band').textContent = now.band || ''; $('d-band').hidden = !now.band;
-  for(const id of ['d-proj', 'd-live', 'd-now']) $(id).textContent = now.text;
-  $('d-next').textContent = after ? after.text : '';
-  $('d-name').textContent = now.name;
-  $('back').disabled = at === 0; $('next').disabled = at === list.length - 1;
-  if(animate) for(const id of ['d-proj', 'd-live', 'd-now', 'd-next']){ const e = $(id); e.classList.remove('changed'); void e.offsetWidth; e.classList.add('changed'); }
+  const lang = SLIDES[root.lang] ? root.lang : 'en', list = SLIDES[lang], name = NAMES[lang];
+  $('d-band').textContent = name; $('d-band').hidden = lang === 'en' && at > 0;   // songs show the title only on the first slide
+  for(const id of TEXTS.slice(0, 3)) put(id, list[at]);
+  put('d-next', list[at + 1] || '');
+  $('d-name').textContent = name;
+  for(const b of document.querySelectorAll('[data-step]')) b.disabled = b.dataset.step < 0 ? at === 0 : at === LAST;
+  const words = lang === 'pt' ? ['Voltar', 'Próximo'] : ['Back', 'Next'];
+  document.querySelectorAll('.hot').forEach((b, i) => b.setAttribute('aria-label', words[i]));
+  const img = document.querySelector('[data-film="' + lang + '"]'), src = FILM(lang, at);
+  if(img.getAttribute('src') !== src){
+    const show = () => { if(FILM(root.lang, at) === src) img.src = src; }, l = load(lang, at);
+    if(l.complete) show(); else l.onload = show;
+  }
+  if(animate){
+    load(lang, at + 1);
+    for(const id of TEXTS) $(id).animate(calm.matches ? [{opacity:0}, {opacity:1}] : [{opacity:0, filter:'blur(4px)'}, {opacity:1, filter:'blur(0)'}], {duration:220, easing:'cubic-bezier(.23,1,.32,1)'});
+  }
 }
 function step(n){
   const to = at + n;
-  if(to < 0 || to >= SLIDES.en.length) return;
-  at = to; draw(true);
-  // A disabled button loses keyboard focus, so hand it to the other one
-  if(document.activeElement === document.body || document.activeElement.disabled) $(n > 0 ? 'back' : 'next').focus({preventScroll:true});
+  if(to < 0 || to > LAST) return;
+  const from = document.activeElement;
+  at = to; draw(true); $('window').classList.add('used');
+  // A disabled button loses keyboard focus, so hand it to the one beside it
+  if(from && from.dataset.step && from.disabled) from.parentElement.querySelector('[data-step="' + -from.dataset.step + '"]').focus({preventScroll:true});
 }
-$('next').onclick = () => step(1);
-$('back').onclick = () => step(-1);
-$('demo').addEventListener('keydown', e => { if(e.key === 'ArrowRight') step(1); else if(e.key === 'ArrowLeft') step(-1); });
+for(const b of document.querySelectorAll('[data-step]')) b.onclick = () => step(+b.dataset.step);
+for(const id of ['demo', 'window']) $(id).addEventListener('keydown', e => { if(e.key === 'ArrowRight') step(1); else if(e.key === 'ArrowLeft') step(-1); });
+$('window').addEventListener('pointerenter', () => load(root.lang, at + 1));
 function tick(){ $('d-clock').textContent = new Date().toLocaleTimeString('pt-BR', {hour:'2-digit', minute:'2-digit'}); }
 tick(); setInterval(tick, 5000);
 
@@ -270,7 +355,10 @@ function show(lang){
   root.lang = lang;
   button.textContent = lang === 'pt' ? 'English' : 'Português';
   try{ localStorage.setItem('serenata_lang', lang); }catch(_){}
-  if(release) $('version').textContent = (lang === 'pt' ? 'Versão ' : 'Version ') + release.version + '.';
+  if(release){
+    const mb = k => release.files[k] && release.files[k].size ? Math.round(release.files[k].size / 1048576) + '\u00a0MB' : '';
+    $('version').textContent = (lang === 'pt' ? 'Versão ' : 'Version ') + release.version + '. ' + [['Windows', mb('windows')], ['Linux', mb('linux')]].filter(x => x[1]).map(x => x.join(' ')).join(', ') + '.';
+  }
   draw(false);
 }
 button.onclick = () => show(root.lang === 'pt' ? 'en' : 'pt');
