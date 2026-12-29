@@ -1,33 +1,55 @@
 {
-  "version": "1.7.17",
-  "date": "2026-12-27",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-Setup-1.7.17.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-1.7.17.AppImage",
+  "version": "1.7.19",
+  "date": "2026-12-29",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-Setup-1.7.19.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-1.7.19.AppImage",
   "notes": {
     "pt": [
-      "Listas de reprodução: a janela agora mostra as pastas da aba Áudio, em vez de uma lista comprida só. Clique numa pasta para abrir ou fechar; o ＋ da pasta adiciona todas as músicas dela.",
-      "Na busca, cada música mostra a pasta em que está."
+      "Avisos que se repetem: monte uma lista de imagens, avisos e apresentações que fica passando sozinha antes do culto, com o tempo de cada um. Fica no menu ☰ do culto → “Adicionar avisos que se repetem…”. Quando a contagem chega a zero, os avisos param sozinhos (dá para desligar).",
+      "Slides que acompanham uma gravação: ligue uma música a um áudio da aba Áudio e marque uma vez quando cada slide entra. Depois, os slides mudam sozinhos enquanto a gravação toca. O botão “Gravação…” fica acima dos slides da música.",
+      "Culto em PDF: salve só a ordem do culto, ou a ordem com as letras, para imprimir ou enviar. Fica no menu ☰ do culto e no menu Culto.",
+      "Lista do culto: o mesmo louvor não entra mais duas vezes, nem pelo computador nem pelos celulares do louvor. O aplicativo avisa que ele já está no culto.",
+      "Correção: na janela de contagens regressivas, o botão “Pronto” não fechava a janela com um número inteiro de minutos, como 5.",
+      "Mais textos em português: o exemplo e a dica na janela da letra, os nomes dos fundos do Louvor e as explicações nas janelas da Bíblia, das saídas e do controle pelo celular."
     ],
     "en": [
-      "Playlists: the window now shows the folders of the Audio tab instead of one long list. Click a folder to open or close it; the ＋ on a folder adds all its songs.",
-      "When searching, each song shows the folder it is in."
+      "Announcements that repeat: make a list of pictures, announcements and presentations that keeps going by itself before the service, with a time for each one. It is in the service's ☰ menu → “Add announcements that repeat…”. When the countdown reaches zero they stop by themselves (this can be turned off).",
+      "Slides that follow a recording: link a song to an audio from the Audio tab and mark once when each slide comes in. After that the slides change by themselves while the recording plays. The “Recording…” button is above the song's slides.",
+      "Service as a PDF: save only the order of the service, or the order with the lyrics, to print or send. It is in the service's ☰ menu and in the Service menu.",
+      "Service list: the same song can no longer be added twice, from the computer or from the worship team's phones. The app says it is already in the service.",
+      "Fix: in the countdowns window, “Done” did not close the window with a whole number of minutes, such as 5.",
+      "In Portuguese, more texts are now translated: the lyrics window's example and hint, the Louvor background names, and the explanations in the Bible, outputs and phone remote windows."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.17.exe",
-      "size": 84703788,
-      "sha256": "19eee8a6e6b55e6c61b8f30bff96a45aca7141e2a65dbb550b8dbf23b7f867be",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-Setup-1.7.17.exe"
+      "name": "Maranata-Presenter-Setup-1.7.19.exe",
+      "size": 84712524,
+      "sha256": "c770733dc369b3a64c346afc2357c33d77e3fea692d0b16a4dfd8cae990a8841",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-Setup-1.7.19.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.17.AppImage",
-      "size": 115335144,
-      "sha256": "00f2b9e408f06c36f9df190e534fcf459a487c7830f0041314a6175b11d633bc",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.17/Maranata-Presenter-1.7.17.AppImage"
+      "name": "Maranata-Presenter-1.7.19.AppImage",
+      "size": 115347432,
+      "sha256": "8660d25c4d176958df40ce8533f2fd3861aaf97455ff4d17c9cba9da4ffa39d0",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-1.7.19.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.17",
+      "date": "2026-12-27",
+      "notes": {
+        "pt": [
+          "Listas de reprodução: a janela agora mostra as pastas da aba Áudio, em vez de uma lista comprida só. Clique numa pasta para abrir ou fechar; o ＋ da pasta adiciona todas as músicas dela.",
+          "Na busca, cada música mostra a pasta em que está."
+        ],
+        "en": [
+          "Playlists: the window now shows the folders of the Audio tab instead of one long list. Click a folder to open or close it; the ＋ on a folder adds all its songs.",
+          "When searching, each song shows the folder it is in."
+        ]
+      }
+    },
     {
       "version": "1.7.16",
       "date": "2026-12-27",
@@ -385,26 +407,6 @@
           "Free Claude through the Claude desktop app (no API key), as well as the API-key option.",
           "💬 Feedback button to send ideas and problems to the developer.",
           "Fix: sideways scrollbars in resized panels."
-        ]
-      }
-    },
-    {
-      "version": "1.4.0",
-      "date": "2026-11-27",
-      "notes": {
-        "pt": [
-          "Mude o tamanho dos painéis: arraste a borda de uma coluna ou a linha entre dois painéis (duplo clique volta ao normal).",
-          "Pasta de vídeos: escolha uma pasta do computador e os vídeos, músicas e imagens dela aparecem em Fundos e Mídia.",
-          "Stream Deck e Bitfocus Companion: endereços prontos para cada botão (próximo, item do culto, versículo, tela preta, alerta, contagem…).",
-          "Claude no programa: peça em palavras para mudar um tema ou editar várias músicas de uma vez, com botão Desfazer.",
-          "Versão para Linux (AppImage)."
-        ],
-        "en": [
-          "Resize panels: drag the edge of a column or the line between two panels (double-click resets).",
-          "Videos folder: pick a folder on the computer and its videos, music and pictures appear under Backgrounds & Media.",
-          "Stream Deck and Bitfocus Companion: ready-made URLs for every button (next, service item, Bible verse, black screen, alert, countdown…).",
-          "Claude in the app: ask in words to change a theme or edit many songs at once, with an Undo button.",
-          "Linux version (AppImage)."
         ]
       }
     }
