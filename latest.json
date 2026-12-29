@@ -1,41 +1,61 @@
 {
-  "version": "1.7.19",
+  "version": "1.7.20",
   "date": "2026-12-29",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-Setup-1.7.19.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-1.7.19.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-Setup-1.7.20.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-1.7.20.AppImage",
   "notes": {
     "pt": [
-      "Avisos que se repetem: monte uma lista de imagens, avisos e apresentações que fica passando sozinha antes do culto, com o tempo de cada um. Fica no menu ☰ do culto → “Adicionar avisos que se repetem…”. Quando a contagem chega a zero, os avisos param sozinhos (dá para desligar).",
-      "Slides que acompanham uma gravação: ligue uma música a um áudio da aba Áudio e marque uma vez quando cada slide entra. Depois, os slides mudam sozinhos enquanto a gravação toca. O botão “Gravação…” fica acima dos slides da música.",
-      "Culto em PDF: salve só a ordem do culto, ou a ordem com as letras, para imprimir ou enviar. Fica no menu ☰ do culto e no menu Culto.",
-      "Lista do culto: o mesmo louvor não entra mais duas vezes, nem pelo computador nem pelos celulares do louvor. O aplicativo avisa que ele já está no culto.",
-      "Correção: na janela de contagens regressivas, o botão “Pronto” não fechava a janela com um número inteiro de minutos, como 5.",
-      "Mais textos em português: o exemplo e a dica na janela da letra, os nomes dos fundos do Louvor e as explicações nas janelas da Bíblia, das saídas e do controle pelo celular."
+      "Clique com o botão direito na lista do culto para adicionar qualquer coisa: louvor, versículo, apresentação, vídeo, áudio, imagem, contagem ou aviso. Clicando num item, o novo entra logo abaixo dele. Também dá para levar um item para o começo ou o fim e mudar os versículos de uma passagem.",
+      "Arraste com o mouse: mude a ordem do culto, ou solte louvores, slides, versículos (pelo número), mídias, contagens e arquivos do Windows direto no lugar certo da lista. Também dá para arrastar apresentações para uma pasta, um fundo para um louvor e mudar a ordem dos timers.",
+      "Mais menus com o botão direito: telas, player, aviso, relógio e contagem, timers, pastas, versículos e caixas de texto (recortar, copiar, colar).",
+      "Correção: arrastar vídeos e arquivos de uma pasta para outra com o mouse não funcionava.",
+      "Celulares do louvor: ao ler o QR code de outro computador, a página pergunta se você quer trocar, em vez de continuar no antigo."
     ],
     "en": [
-      "Announcements that repeat: make a list of pictures, announcements and presentations that keeps going by itself before the service, with a time for each one. It is in the service's ☰ menu → “Add announcements that repeat…”. When the countdown reaches zero they stop by themselves (this can be turned off).",
-      "Slides that follow a recording: link a song to an audio from the Audio tab and mark once when each slide comes in. After that the slides change by themselves while the recording plays. The “Recording…” button is above the song's slides.",
-      "Service as a PDF: save only the order of the service, or the order with the lyrics, to print or send. It is in the service's ☰ menu and in the Service menu.",
-      "Service list: the same song can no longer be added twice, from the computer or from the worship team's phones. The app says it is already in the service.",
-      "Fix: in the countdowns window, “Done” did not close the window with a whole number of minutes, such as 5.",
-      "In Portuguese, more texts are now translated: the lyrics window's example and hint, the Louvor background names, and the explanations in the Bible, outputs and phone remote windows."
+      "Right-click the service list to add anything: a song, a verse, a presentation, a video, audio, a picture, a countdown or an alert. On an entry, the new one goes right below it. You can also send an entry to the top or the end, and change the verses of a passage.",
+      "Drag with the mouse: change the order of the service, or drop songs, slides, verses (by the number), media, countdowns and Windows files right where you want them in the list. You can also drag presentations into a folder, a background onto a song, and change the order of the timers.",
+      "More right-click menus: screens, player, alert, clock and countdown, timers, folders, verses and text boxes (cut, copy, paste).",
+      "Fix: dragging videos and files from one folder to another with the mouse did not work.",
+      "Worship team phones: when you scan another computer's QR code, the page asks if you want to switch instead of staying on the old one."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.19.exe",
-      "size": 84712524,
-      "sha256": "c770733dc369b3a64c346afc2357c33d77e3fea692d0b16a4dfd8cae990a8841",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-Setup-1.7.19.exe"
+      "name": "Maranata-Presenter-Setup-1.7.20.exe",
+      "size": 84718326,
+      "sha256": "0c9c33d710c44751f464969598535e535c15e5540fb4a1c5583d046564ec6e25",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-Setup-1.7.20.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.19.AppImage",
-      "size": 115347432,
-      "sha256": "8660d25c4d176958df40ce8533f2fd3861aaf97455ff4d17c9cba9da4ffa39d0",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.19/Maranata-Presenter-1.7.19.AppImage"
+      "name": "Maranata-Presenter-1.7.20.AppImage",
+      "size": 115355624,
+      "sha256": "1e07f74c71d264ac0b4e269e4942075c5bf53fc6f2f4d1ff9005e5cfa4dadf8d",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.20/Maranata-Presenter-1.7.20.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.19",
+      "date": "2026-12-29",
+      "notes": {
+        "pt": [
+          "Avisos que se repetem: monte uma lista de imagens, avisos e apresentações que fica passando sozinha antes do culto, com o tempo de cada um. Fica no menu ☰ do culto → “Adicionar avisos que se repetem…”. Quando a contagem chega a zero, os avisos param sozinhos (dá para desligar).",
+          "Slides que acompanham uma gravação: ligue uma música a um áudio da aba Áudio e marque uma vez quando cada slide entra. Depois, os slides mudam sozinhos enquanto a gravação toca. O botão “Gravação…” fica acima dos slides da música.",
+          "Culto em PDF: salve só a ordem do culto, ou a ordem com as letras, para imprimir ou enviar. Fica no menu ☰ do culto e no menu Culto.",
+          "Lista do culto: o mesmo louvor não entra mais duas vezes, nem pelo computador nem pelos celulares do louvor. O aplicativo avisa que ele já está no culto.",
+          "Correção: na janela de contagens regressivas, o botão “Pronto” não fechava a janela com um número inteiro de minutos, como 5.",
+          "Mais textos em português: o exemplo e a dica na janela da letra, os nomes dos fundos do Louvor e as explicações nas janelas da Bíblia, das saídas e do controle pelo celular."
+        ],
+        "en": [
+          "Announcements that repeat: make a list of pictures, announcements and presentations that keeps going by itself before the service, with a time for each one. It is in the service's ☰ menu → “Add announcements that repeat…”. When the countdown reaches zero they stop by themselves (this can be turned off).",
+          "Slides that follow a recording: link a song to an audio from the Audio tab and mark once when each slide comes in. After that the slides change by themselves while the recording plays. The “Recording…” button is above the song's slides.",
+          "Service as a PDF: save only the order of the service, or the order with the lyrics, to print or send. It is in the service's ☰ menu and in the Service menu.",
+          "Service list: the same song can no longer be added twice, from the computer or from the worship team's phones. The app says it is already in the service.",
+          "Fix: in the countdowns window, “Done” did not close the window with a whole number of minutes, such as 5.",
+          "In Portuguese, more texts are now translated: the lyrics window's example and hint, the Louvor background names, and the explanations in the Bible, outputs and phone remote windows."
+        ]
+      }
+    },
     {
       "version": "1.7.17",
       "date": "2026-12-27",
@@ -379,34 +399,6 @@
           "New keys: A S D F verses, C chorus, B bridge, F7 black, F8 logo, Ctrl+E edit. NOTE: up and down now look through the service without changing the screen; to change slides use left/right, Page Up/Page Down or space.",
           "Immediate, safe saving, a problem log, the display stays awake while projecting, and the projector comes back by itself when its cable is reconnected.",
           "Three appearances: Maranata, dark and light. Bigger Bible squares, and double-click to project."
-        ]
-      }
-    },
-    {
-      "version": "1.4.1",
-      "date": "2026-11-27",
-      "notes": {
-        "pt": [
-          "Sincronização pelo Google Drive: entre com o Google uma vez em um computador; os outros entram com um código, sem precisar de conta.",
-          "Sincronização mais segura: cada música lembra as próprias mudanças, dois computadores não se sobrescrevem, e mudanças de outro computador esperam enquanto a projeção estiver ligada (☁ na barra de cima mostra o estado).",
-          "Painel de timers (pregação, testemunho, oferta…): amarelo perto do fim, vermelho no tempo extra, no monitor de palco ou grande na tela.",
-          "Modelos de culto: salve um culto como modelo e crie os próximos com um clique em ＋ Novo.",
-          "Backup automático todos os dias (os últimos 30 dias são guardados), com restauração em Configurações.",
-          "Leitura bíblica ao vivo (Ctrl+L): digite a referência e ela vai direto para a tela; lista de versículos da pregação.",
-          "Claude grátis pelo app Claude para computador (sem chave de API), além da opção com chave.",
-          "Botão 💬 Opinião para enviar ideias e problemas ao desenvolvedor.",
-          "Correção: barras de rolagem laterais nos painéis redimensionados."
-        ],
-        "en": [
-          "Google Drive sync: sign in with Google once on one computer; the others join with a code, no account needed.",
-          "Safer sync: every song remembers its own changes, two computers never overwrite each other, and changes from another computer wait while projecting (☁ in the top bar shows the status).",
-          "Timers panel (sermon, testimony, offering…): yellow near the end, red in overtime, on the stage display or big on screen.",
-          "Service templates: save a service as a template and start the next ones with one click from ＋ New.",
-          "Automatic daily backup (the last 30 days are kept), with restore in Settings.",
-          "Live Bible reading (Ctrl+L): type a reference and it goes straight to the screen; a list of the sermon’s verses.",
-          "Free Claude through the Claude desktop app (no API key), as well as the API-key option.",
-          "💬 Feedback button to send ideas and problems to the developer.",
-          "Fix: sideways scrollbars in resized panels."
         ]
       }
     }
