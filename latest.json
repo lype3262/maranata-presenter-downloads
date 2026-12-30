@@ -1,37 +1,49 @@
 {
-  "version": "1.7.21",
-  "date": "2026-12-29",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-Setup-1.7.21.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-1.7.21.AppImage",
+  "version": "1.7.22",
+  "date": "2026-12-30",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-Setup-1.7.22.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-1.7.22.AppImage",
   "notes": {
     "pt": [
-      "O programa agora se chama Serenata, com novo logotipo e novo ícone.",
-      "Novas cores: vinho e grafite, com destaques em rosa. A Bíblia continua com as mesmas cores.",
-      "Suas músicas, cultos, pastas e sincronização continuam onde estavam.",
-      "Se você usa o OBS capturando a janela do projetor pelo nome, confira a captura depois de atualizar."
+      "Janela “Novidades”: depois de cada atualização, mostra uma vez o que é novo, o que melhorou e o que foi corrigido. Para ver de novo: menu Ajuda → “Novidades…”."
     ],
     "en": [
-      "The program is now called Serenata, with a new logo and icon.",
-      "New colours: burgundy and charcoal with rose highlights. The Bible section keeps its colours.",
-      "Your songs, services, folders and sync stay where they were.",
-      "If OBS captures the projector window by its name, check that capture after updating."
+      "“What’s new” window: after each update it shows once what is new, improved and fixed. To see it again: Help menu → “What’s new…”."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.21.exe",
-      "size": 84625922,
-      "sha256": "e01461e9034c45884e1ea43702e014ab965711c4694f1a912a08d4a425e7bfed",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-Setup-1.7.21.exe"
+      "name": "Maranata-Presenter-Setup-1.7.22.exe",
+      "size": 84630155,
+      "sha256": "747cbfd89dfb052c2bee781578afc4c83e21e8faffe42cc21e5fb519574b1a35",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-Setup-1.7.22.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.21.AppImage",
-      "size": 115224552,
-      "sha256": "a164c7255cd7c2ec55f25e23924ab05ea1f4f98987663b6dc17a238ce04e9d7e",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.21/Maranata-Presenter-1.7.21.AppImage"
+      "name": "Maranata-Presenter-1.7.22.AppImage",
+      "size": 115232744,
+      "sha256": "da9abc31d52f2200bccdd882478473d2213b27edffef52130bc426bdcbcdbbfa",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-1.7.22.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.21",
+      "date": "2026-12-29",
+      "notes": {
+        "pt": [
+          "O programa agora se chama Serenata, com novo logotipo e novo ícone.",
+          "Novas cores: vinho e grafite, com destaques em rosa. A Bíblia continua com as mesmas cores.",
+          "Suas músicas, cultos, pastas e sincronização continuam onde estavam.",
+          "Se você usa o OBS capturando a janela do projetor pelo nome, confira a captura depois de atualizar."
+        ],
+        "en": [
+          "The program is now called Serenata, with a new logo and icon.",
+          "New colours: burgundy and charcoal with rose highlights. The Bible section keeps its colours.",
+          "Your songs, services, folders and sync stay where they were.",
+          "If OBS captures the projector window by its name, check that capture after updating."
+        ]
+      }
+    },
     {
       "version": "1.7.20",
       "date": "2026-12-29",
@@ -365,28 +377,6 @@
           "Bible verses added to the service show in the same versions ticked for the screen (for example Portuguese and English together), like the live Bible.",
           "A much shorter code for joining another computer to Google Drive sync. Older codes still work.",
           "Importing a Bible is easier: Almeida Revista e Corrigida (ARC) and NKJV are listed by name so you can import the file your church has. OSIS XML and CSV files work too, and you can drag the file onto the list."
-        ]
-      }
-    },
-    {
-      "version": "1.7.0",
-      "date": "2026-12-03",
-      "notes": {
-        "pt": [
-          "Zoom: ao parar a projeção (Esc) a janela fica aberta, preta, no mesmo lugar e tamanho. O compartilhamento no Zoom continua e a próxima projeção aparece ali mesmo. Em tela cheia ou no projetor ela fecha como antes.",
-          "Culto como no Holyrics: vídeos, áudios e imagens entram na lista do culto (botão ＋ nas abas), junto com contagem regressiva e aviso (☰ do culto). Próximo / Anterior seguem tudo em ordem.",
-          "Atualização mais segura: mostra o progresso, confere o arquivo baixado e espera o programa fechar por completo antes de instalar. Se der errado, a versão atual abre de novo e avisa.",
-          "Pastas como no Holyrics: Áudio, Vídeos, Imagens e Arquivos, em C:\\Maranata Presenter, cada uma com sua aba e subpastas.",
-          "Copiar uma pasta do Holyrics: traz os arquivos com as subpastas, sem mexer nos originais.",
-          "Corrigido: se os controles reiniciassem, o OBS podia perder a imagem por um instante."
-        ],
-        "en": [
-          "Zoom: when you stop projecting (Esc), the window stays open, black, in the same place and size. Zoom sharing goes on and the next projection appears right there. Fullscreen or on a projector it closes as before.",
-          "Service like Holyrics: videos, audio and pictures go in the service list (＋ button in their tabs), along with a countdown and an alert (service ☰). Next / Back go through everything in order.",
-          "Safer updates: shows progress, checks the downloaded file and waits for the program to close completely before installing. If it fails, the current version opens again and says so.",
-          "Folders like Holyrics: Audio, Videos, Images and Files, in C:\\Maranata Presenter, each with its own tab and subfolders.",
-          "Copy a folder from Holyrics: brings the files with their subfolders, without touching the originals.",
-          "Fixed: if the controls restarted, OBS could lose the picture for a moment."
         ]
       }
     }
