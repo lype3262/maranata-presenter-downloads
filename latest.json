@@ -1,31 +1,47 @@
 {
-  "version": "1.7.22",
-  "date": "2026-12-30",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-Setup-1.7.22.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-1.7.22.AppImage",
+  "version": "1.7.23",
+  "date": "2026-12-31",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-Setup-1.7.23.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-1.7.23.AppImage",
   "notes": {
     "pt": [
-      "Janela “Novidades”: depois de cada atualização, mostra uma vez o que é novo, o que melhorou e o que foi corrigido. Para ver de novo: menu Ajuda → “Novidades…”."
+      "Tela de abertura: o logotipo do Serenata aparece animado enquanto o programa carrega.",
+      "Correção: Ao abrir, o programa não mostra mais por um instante a aparência antiga.",
+      "Correção: O aviso de atualização aparece sozinho mais cedo (também ao voltar para a janela) e tem um visual mais limpo."
     ],
     "en": [
-      "“What’s new” window: after each update it shows once what is new, improved and fixed. To see it again: Help menu → “What’s new…”."
+      "Launch screen: the Serenata logo appears, animated, while the program loads.",
+      "Fix: When it opens, the program no longer shows the old look for a moment.",
+      "Fix: The update button appears by itself sooner (also when you come back to the window) and looks cleaner."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.22.exe",
-      "size": 84630155,
-      "sha256": "747cbfd89dfb052c2bee781578afc4c83e21e8faffe42cc21e5fb519574b1a35",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-Setup-1.7.22.exe"
+      "name": "Maranata-Presenter-Setup-1.7.23.exe",
+      "size": 84634240,
+      "sha256": "ec1061cde16ba406a05d6b32bda14a8d73482a1bb03ec9e00878cfbde98e3b49",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-Setup-1.7.23.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.22.AppImage",
-      "size": 115232744,
-      "sha256": "da9abc31d52f2200bccdd882478473d2213b27edffef52130bc426bdcbcdbbfa",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.22/Maranata-Presenter-1.7.22.AppImage"
+      "name": "Maranata-Presenter-1.7.23.AppImage",
+      "size": 115236840,
+      "sha256": "a92a8d54dd13a8080cd57711b154ec1f48ca2064301b4ea0e02a560cc2c544ce",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-1.7.23.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.22",
+      "date": "2026-12-30",
+      "notes": {
+        "pt": [
+          "Janela “Novidades”: depois de cada atualização, mostra uma vez o que é novo, o que melhorou e o que foi corrigido. Para ver de novo: menu Ajuda → “Novidades…”."
+        ],
+        "en": [
+          "“What’s new” window: after each update it shows once what is new, improved and fixed. To see it again: Help menu → “What’s new…”."
+        ]
+      }
+    },
     {
       "version": "1.7.21",
       "date": "2026-12-29",
@@ -359,24 +375,6 @@
           "The library tabs are now Songs · Bible · Media; Presentations, Videos, Images, Audio and Files are in a second row under Media.",
           "The media folders (Audio, Videos, Images and Files, with their subfolders) now sync between computers too, through the church's Google Drive or the shared folder. Each folder can be switched off in ⚙ Settings → Sync.",
           "Files are copied in the background, one at a time, and wait while projecting. Files deleted on one computer go to the Recycle Bin on the others."
-        ]
-      }
-    },
-    {
-      "version": "1.7.1",
-      "date": "2026-12-04",
-      "notes": {
-        "pt": [
-          "Zoom: “Parar projeção” agora fecha a janela de saída. Ao projetar de novo, ela abre no mesmo lugar e tamanho em que estava.",
-          "Versículos adicionados ao culto aparecem nas mesmas versões marcadas para a tela (por exemplo português e inglês juntos), como na Bíblia ao vivo.",
-          "Código bem mais curto para ligar outro computador à sincronização pelo Google Drive. Os códigos antigos continuam funcionando.",
-          "Importar uma Bíblia ficou mais fácil: Almeida Revista e Corrigida (ARC) e NKJV aparecem pelo nome para importar o arquivo que a igreja tem. Aceita também OSIS XML e CSV, e dá para arrastar o arquivo para a lista."
-        ],
-        "en": [
-          "Zoom: “Stop projecting” now closes the output window. When you project again, it opens in the same place and size it was.",
-          "Bible verses added to the service show in the same versions ticked for the screen (for example Portuguese and English together), like the live Bible.",
-          "A much shorter code for joining another computer to Google Drive sync. Older codes still work.",
-          "Importing a Bible is easier: Almeida Revista e Corrigida (ARC) and NKJV are listed by name so you can import the file your church has. OSIS XML and CSV files work too, and you can drag the file onto the list."
         ]
       }
     }
