@@ -1,35 +1,55 @@
 {
-  "version": "1.7.24",
+  "version": "1.7.25",
   "date": "2026-12-31",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-Setup-1.7.24.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-1.7.24.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-Setup-1.7.25.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-1.7.25.AppImage",
   "notes": {
     "pt": [
-      "Seções coloridas no culto: clique num item com o botão direito → “Seção” e crie as suas, com o nome e a cor que quiser (Louvores das CIAs, Textos bíblicos, Avisos…). Clique no título da seção para adicionar, renomear, mudar a cor ou mover tudo junto.",
-      "Idioma de cada louvor: para os que têm português e inglês, escolha PT, EN ou os dois ao adicionar, ou clique na etiqueta ao lado do nome na lista. O louvor vai para a tela no idioma escolhido.",
-      "Celulares do louvor: ao adicionar um louvor com os dois idiomas, o celular pergunta qual é, e a lista mostra a escolha. A letra pode ser vista nos dois idiomas."
+      "Louvores em dois painéis: em Tema → Músicas com tradução, “Altura nos dois painéis” deixa o texto no topo (como antes) ou no meio.",
+      "Um só tamanho de texto para todos os slides de louvor: Tema → Texto das músicas → Tamanho máximo do texto agora vale também para os dois painéis. Neles, slides curtos podem aparecer maiores que antes.",
+      "Português e inglês aparecem sempre do mesmo tamanho; a tradução só fica menor no terço inferior.",
+      "Correção: Nos dois painéis, palavras compridas não são mais cortadas em duas linhas.",
+      "Correção: Os botões PT · EN · PT+EN não cobrem mais o nome da coletânea na barra do louvor, e o botão Editar não some em janelas estreitas."
     ],
     "en": [
-      "Coloured sections in the service: right-click an item → “Section” and make your own, with any name and colour (CIAs songs, Bible texts, Announcements…). Click a section’s heading to add to it, rename it, change its colour or move it all together.",
-      "Language of each song: for songs with Portuguese and English, choose PT, EN or both when you add one, or click the label next to its name in the list. The song goes on screen in the chosen language.",
-      "Worship team phones: when adding a song that has both languages, the phone asks which one, and the list shows the choice. The lyrics can be read in either language."
+      "Songs in two panels: in Theme → Songs with a translation, “Height in the two panels” puts the text at the top (as before) or in the middle.",
+      "One text size for every song slide: Theme → Song text → Max text size now works for the two panels too. Short slides in them may look bigger than before.",
+      "Portuguese and English are always the same size; the translation is smaller only in the lower third.",
+      "Fix: In the two panels, long words are no longer split over two lines.",
+      "Fix: The PT · EN · PT+EN buttons no longer cover the songbook name in the song bar, and the Edit button stays in view on narrow windows."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.24.exe",
-      "size": 84638869,
-      "sha256": "4caf62b36f5176bb7ce8ba42a31ee97598360b84c3bb683c72836f89f12b6a5e",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-Setup-1.7.24.exe"
+      "name": "Maranata-Presenter-Setup-1.7.25.exe",
+      "size": 84639338,
+      "sha256": "58006768def4e460452d93a617a3cfa7bf6511df562fb8f4737c88a65344bd5c",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-Setup-1.7.25.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.24.AppImage",
+      "name": "Maranata-Presenter-1.7.25.AppImage",
       "size": 115249128,
-      "sha256": "13d47f643ff705a4aecf690e81b16efa00f0c8407e8006a189ec711f5741d5aa",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-1.7.24.AppImage"
+      "sha256": "cffb700f16f5625ac21017cd928493ea39119651bccac5866ecffe0f4df3a01b",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-1.7.25.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.24",
+      "date": "2026-12-31",
+      "notes": {
+        "pt": [
+          "Seções coloridas no culto: clique num item com o botão direito → “Seção” e crie as suas, com o nome e a cor que quiser (Louvores das CIAs, Textos bíblicos, Avisos…). Clique no título da seção para adicionar, renomear, mudar a cor ou mover tudo junto.",
+          "Idioma de cada louvor: para os que têm português e inglês, escolha PT, EN ou os dois ao adicionar, ou clique na etiqueta ao lado do nome na lista. O louvor vai para a tela no idioma escolhido.",
+          "Celulares do louvor: ao adicionar um louvor com os dois idiomas, o celular pergunta qual é, e a lista mostra a escolha. A letra pode ser vista nos dois idiomas."
+        ],
+        "en": [
+          "Coloured sections in the service: right-click an item → “Section” and make your own, with any name and colour (CIAs songs, Bible texts, Announcements…). Click a section’s heading to add to it, rename it, change its colour or move it all together.",
+          "Language of each song: for songs with Portuguese and English, choose PT, EN or both when you add one, or click the label next to its name in the list. The song goes on screen in the chosen language.",
+          "Worship team phones: when adding a song that has both languages, the phone asks which one, and the list shows the choice. The lyrics can be read in either language."
+        ]
+      }
+    },
     {
       "version": "1.7.23",
       "date": "2026-12-31",
@@ -353,26 +373,6 @@
           "OBS: when port 7381 is taken, the OBS window now says which program is using it. If it is an old copy of Maranata Presenter that didn't close properly, it is closed by itself and the OBS link comes on. When the port becomes free, the link starts by itself.",
           "OBS: closing Maranata Presenter clears the picture in OBS at once (the last slide used to stay). If the program crashes or the computer goes off, OBS clears it after 6 seconds and comes back by itself when the program opens again.",
           "The program always finishes closing: if something holds it up, it leaves by itself after 10 seconds, so no hidden copy stays behind holding OBS and the phone remote."
-        ]
-      }
-    },
-    {
-      "version": "1.7.3",
-      "date": "2026-12-06",
-      "notes": {
-        "pt": [
-          "Busca de louvores refeita: as palavras podem estar em qualquer ordem, acentos, vírgulas e quebras de linha não atrapalham, a tradução em inglês também é buscada, o título aparece primeiro e um pequeno erro de digitação ainda encontra. #12 acha só o número 12.",
-          "Tema com abas Louvores · Bíblia · Geral: alinhamento à esquerda, centro, direita ou justificado, espaçamento entre linhas, margens laterais, contorno nas letras, tamanho e cor da tradução. Os versículos da Bíblia podem ter o seu próprio estilo.",
-          "Louvores bilíngues: coloque o título em inglês no editor (em Tradução) e, quando as duas línguas estão na tela, o título aparece assim: O Sangue de Jesus [The Blood of Jesus], para os irmãos saberem em que língua vai ser cantado.",
-          "Dicas ao passar o mouse nos botões: o nome, o atalho do teclado e para que serve.",
-          "Nova página ⚙ Configurações → Slides e texto: idioma das letras, alinhamento, título em inglês e as opções da Bíblia (dividir versículos longos, só a referência, leitura alternada). Continuam também onde já estavam."
-        ],
-        "en": [
-          "Song search rebuilt: words in any order, accents, commas and line breaks don't get in the way, the English translation is searched too, title matches come first and a small typo still finds the song. #12 finds number 12 only.",
-          "Theme with Songs · Bible · General tabs: left, centre, right or justified text, line spacing, side margins, outline on the letters, size and colour of the translation. Bible verses can have their own style.",
-          "Bilingual songs: type the English title in the editor (under Translation) and, when both languages are on screen, the title shows as O Sangue de Jesus [The Blood of Jesus], so everyone knows which language it will be sung in.",
-          "Hover tips on the buttons: the name, the keyboard shortcut and what it is for.",
-          "New ⚙ Settings → Slides and text page: lyrics language, alignment, the English title and the Bible options (split long verses, reference only, alternate reading). They also stay where they were."
         ]
       }
     }
