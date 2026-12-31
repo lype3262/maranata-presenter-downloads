@@ -1,35 +1,51 @@
 {
-  "version": "1.7.23",
+  "version": "1.7.24",
   "date": "2026-12-31",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-Setup-1.7.23.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-1.7.23.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-Setup-1.7.24.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-1.7.24.AppImage",
   "notes": {
     "pt": [
-      "Tela de abertura: o logotipo do Serenata aparece animado enquanto o programa carrega.",
-      "Correção: Ao abrir, o programa não mostra mais por um instante a aparência antiga.",
-      "Correção: O aviso de atualização aparece sozinho mais cedo (também ao voltar para a janela) e tem um visual mais limpo."
+      "Seções coloridas no culto: clique num item com o botão direito → “Seção” e crie as suas, com o nome e a cor que quiser (Louvores das CIAs, Textos bíblicos, Avisos…). Clique no título da seção para adicionar, renomear, mudar a cor ou mover tudo junto.",
+      "Idioma de cada louvor: para os que têm português e inglês, escolha PT, EN ou os dois ao adicionar, ou clique na etiqueta ao lado do nome na lista. O louvor vai para a tela no idioma escolhido.",
+      "Celulares do louvor: ao adicionar um louvor com os dois idiomas, o celular pergunta qual é, e a lista mostra a escolha. A letra pode ser vista nos dois idiomas."
     ],
     "en": [
-      "Launch screen: the Serenata logo appears, animated, while the program loads.",
-      "Fix: When it opens, the program no longer shows the old look for a moment.",
-      "Fix: The update button appears by itself sooner (also when you come back to the window) and looks cleaner."
+      "Coloured sections in the service: right-click an item → “Section” and make your own, with any name and colour (CIAs songs, Bible texts, Announcements…). Click a section’s heading to add to it, rename it, change its colour or move it all together.",
+      "Language of each song: for songs with Portuguese and English, choose PT, EN or both when you add one, or click the label next to its name in the list. The song goes on screen in the chosen language.",
+      "Worship team phones: when adding a song that has both languages, the phone asks which one, and the list shows the choice. The lyrics can be read in either language."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.23.exe",
-      "size": 84634240,
-      "sha256": "ec1061cde16ba406a05d6b32bda14a8d73482a1bb03ec9e00878cfbde98e3b49",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-Setup-1.7.23.exe"
+      "name": "Maranata-Presenter-Setup-1.7.24.exe",
+      "size": 84638869,
+      "sha256": "4caf62b36f5176bb7ce8ba42a31ee97598360b84c3bb683c72836f89f12b6a5e",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-Setup-1.7.24.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.23.AppImage",
-      "size": 115236840,
-      "sha256": "a92a8d54dd13a8080cd57711b154ec1f48ca2064301b4ea0e02a560cc2c544ce",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.23/Maranata-Presenter-1.7.23.AppImage"
+      "name": "Maranata-Presenter-1.7.24.AppImage",
+      "size": 115249128,
+      "sha256": "13d47f643ff705a4aecf690e81b16efa00f0c8407e8006a189ec711f5741d5aa",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.24/Maranata-Presenter-1.7.24.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.23",
+      "date": "2026-12-31",
+      "notes": {
+        "pt": [
+          "Tela de abertura: o logotipo do Serenata aparece animado enquanto o programa carrega.",
+          "Correção: Ao abrir, o programa não mostra mais por um instante a aparência antiga.",
+          "Correção: O aviso de atualização aparece sozinho mais cedo (também ao voltar para a janela) e tem um visual mais limpo."
+        ],
+        "en": [
+          "Launch screen: the Serenata logo appears, animated, while the program loads.",
+          "Fix: When it opens, the program no longer shows the old look for a moment.",
+          "Fix: The update button appears by itself sooner (also when you come back to the window) and looks cleaner."
+        ]
+      }
+    },
     {
       "version": "1.7.22",
       "date": "2026-12-30",
@@ -357,24 +373,6 @@
           "Bilingual songs: type the English title in the editor (under Translation) and, when both languages are on screen, the title shows as O Sangue de Jesus [The Blood of Jesus], so everyone knows which language it will be sung in.",
           "Hover tips on the buttons: the name, the keyboard shortcut and what it is for.",
           "New ⚙ Settings → Slides and text page: lyrics language, alignment, the English title and the Bible options (split long verses, reference only, alternate reading). They also stay where they were."
-        ]
-      }
-    },
-    {
-      "version": "1.7.2",
-      "date": "2026-12-06",
-      "notes": {
-        "pt": [
-          "Configurações reorganizadas: uma janela com páginas (Geral, Telas, Controle remoto, Sincronização, Backup, Atualizações e ajuda). Abre também pela engrenagem ⚙ ao lado de “Iniciar projeção” ou com Ctrl+vírgula.",
-          "As abas da biblioteca agora são Músicas · Bíblia · Mídia; Apresentações, Vídeos, Imagens, Áudio e Arquivos ficam numa segunda linha embaixo de Mídia.",
-          "As pastas de mídia (Áudio, Vídeos, Imagens e Arquivos, com as subpastas) agora também sincronizam entre os computadores, pelo Google Drive da igreja ou pela pasta compartilhada. Cada pasta pode ser desligada em ⚙ Configurações → Sincronização.",
-          "Os arquivos são copiados em segundo plano, um de cada vez, e esperam enquanto projeta. Arquivos apagados em um computador vão para a Lixeira nos outros."
-        ],
-        "en": [
-          "Settings reorganised: one window with pages (General, Screens, Remote control, Sync, Backup, Updates and help). It also opens from the ⚙ gear next to “Start projection”, or with Ctrl+comma.",
-          "The library tabs are now Songs · Bible · Media; Presentations, Videos, Images, Audio and Files are in a second row under Media.",
-          "The media folders (Audio, Videos, Images and Files, with their subfolders) now sync between computers too, through the church's Google Drive or the shared folder. Each folder can be switched off in ⚙ Settings → Sync.",
-          "Files are copied in the background, one at a time, and wait while projecting. Files deleted on one computer go to the Recycle Bin on the others."
         ]
       }
     }
