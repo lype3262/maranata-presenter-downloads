@@ -1,30 +1,72 @@
-# Maranata Presenter
+<div align="center">
 
-Lyrics, Bible, presentations and media on the projector, livestream and stage. Made for the services of Igreja Cristã Maranata.
+<img src="assets/icon.png" alt="" width="96">
 
-*Letras, Bíblia, apresentações e mídia no projetor, na transmissão e no palco. Feito para os cultos da Igreja Cristã Maranata.* [Ler em português](#português)
+# Serenata
+
+**Lyrics and Bible verses on every screen.** One computer runs the projector, the livestream and the stage screen.<br>
+Made for the services of Igreja Cristã Maranata. Formerly called Maranata Presenter.
 
 ### [⬇ Download for Windows or Linux](https://lype3262.github.io/maranata-presenter-downloads/)
 
-![The operator screen: the service on the left, the song's slides in the middle, and what is on the projector on the right](assets/shots/app-principal.jpg)
+[![Latest version](https://img.shields.io/github/v/release/lype3262/maranata-presenter-downloads?label=latest%20version&color=8c1830)](https://github.com/lype3262/maranata-presenter-downloads/releases/latest)
+![Windows 10 and 11, Linux](https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Linux-64--bit-17191f)
+
+**English** · [Português](#português)
+
+</div>
+
+![Serenata's main window: the order of the service on the left, the slides of a song in the middle, and the projector, livestream and stage screens on the right](assets/shots/app-en-1.webp)
 
 ## What it does
 
-- **Songs:** title slide, two languages (Portuguese and English), and import from Holyrics.
-- **Bible:** fast search and two versions on one slide.
-- **Service list:** songs, verses, presentations, videos, audio, pictures and countdowns, in order.
-- **Several screens:** projector, stage display and livestream (including OBS).
-- **Media:** backgrounds, videos, music and playlists, PDF and PowerPoint.
-- **Remote control:** from a phone, or from a Stream Deck or Bitfocus Companion.
-- **Worship team:** builds the song list from their phones.
-- **Sync:** the church library on several computers, through Google Drive or a shared folder.
-- **Portuguese and English** interface.
+**Before the service**
+
+- Build the order of the service: songs, verses, presentations, videos, audio, pictures, countdowns and announcements.
+- Sort it into coloured sections, save it as a template, or save it as a PDF to print or send.
+- Bring the songs you already have from Holyrics, or find lyrics online.
+- Let announcements and pictures repeat by themselves while people arrive.
+
+**During the service**
+
+- One click changes the projector, the livestream and the stage screen together. The stage also shows what comes next.
+- Find a verse fast, with every book on one screen, and show two versions side by side.
+- Songs in Portuguese, English or both.
+- Call a parent, send a message to the stage or start a countdown without leaving the slides.
+- Play video, audio and playlists, and open PowerPoint and PDF files.
+
+**With your team and your other equipment**
+
+- The worship team builds the song list from their phones.
+- Control the slides from a phone, a Stream Deck or Bitfocus Companion.
+- Put the lyrics on your livestream with OBS.
+- Keep the same songs on several computers, through Google Drive or a shared folder.
+
+The whole program is in **English and Portuguese**.
+
+<table>
+<tr>
+<td width="70%"><img src="assets/shots/bible-en.webp" alt="The Bible screen: all the books, then chapters, verses and a preview of the slide in two versions"></td>
+<td width="30%"><img src="assets/shots/team-en.webp" alt="The worship team's phone page with the songs of the morning service"></td>
+</tr>
+<tr>
+<td align="center">Find any verse in a few clicks</td>
+<td align="center">The team's list, on a phone</td>
+</tr>
+</table>
 
 ## Install
 
-**Windows 10 or 11 (64-bit):** download the installer and double-click it. If "Windows protected your PC" appears, click **More info → Run anyway**. The app is not digitally signed yet.
+### Windows 10 or 11 (64-bit)
 
-**Linux (64-bit):** download the AppImage, allow it to run as a program, then double-click it. On a terminal:
+1. Download the installer from the [download page](https://lype3262.github.io/maranata-presenter-downloads/).
+2. Double-click it.
+3. If "Windows protected your PC" appears, click **More info → Run anyway**. The app is not digitally signed yet.
+
+### Linux (64-bit)
+
+1. Download the AppImage.
+2. Allow it to run as a program, then double-click it. On a terminal:
 
 ```bash
 chmod +x Maranata-Presenter-*.AppImage
@@ -33,36 +75,74 @@ chmod +x Maranata-Presenter-*.AppImage
 
 If it does not open, install `libfuse2` (Ubuntu 24.04 or newer: `libfuse2t64`).
 
-To update, install the new version over the old one. Your songs and services stay. Make a **Backup** in the app from time to time.
+The installer and files keep the old name, `Maranata-Presenter`.
+
+### Updating
+
+Install the new version over the old one. Your songs and services stay. Make a **Backup** in the app from time to time.
 
 ---
 
 ## Português
 
+**Letras e versículos em todas as telas.** Um só computador controla o projetor, a transmissão e a tela do palco.<br>
+Feito para os cultos da Igreja Cristã Maranata. Antes se chamava Maranata Presenter.
+
 ### [⬇ Baixar para Windows ou Linux](https://lype3262.github.io/maranata-presenter-downloads/)
+
+![A janela principal do Serenata: a ordem do culto à esquerda, os slides de um salmo no meio, e as telas do projetor, da transmissão e do palco à direita](assets/shots/app-pt-1.webp)
 
 ### O que ele faz
 
-- **Louvores:** slide de título, dois idiomas (português e inglês) e importação do Holyrics.
-- **Bíblia:** busca rápida e duas versões no mesmo slide.
-- **Lista do culto:** louvores, versículos, apresentações, vídeos, áudios, imagens e contagens, em ordem.
-- **Várias telas:** projetor, retorno de palco e transmissão (inclusive OBS).
-- **Mídia:** fundos, vídeos, músicas e listas de reprodução, PDF e PowerPoint.
-- **Controle remoto:** pelo celular, ou por Stream Deck ou Bitfocus Companion.
-- **Grupo de louvor:** monta a lista de louvores pelo celular.
-- **Sincronização:** a biblioteca da igreja em vários computadores, pelo Google Drive ou por uma pasta compartilhada.
-- Interface em **português e inglês**.
+**Antes do culto**
+
+- Monte a ordem do culto: louvores, versículos, apresentações, vídeos, áudios, imagens, contagens e avisos.
+- Separe por seções coloridas, salve como modelo, ou salve em PDF para imprimir ou enviar.
+- Traga do Holyrics as músicas que você já tem, ou busque letras na internet.
+- Deixe avisos e imagens se repetindo sozinhos enquanto as pessoas chegam.
+
+**Durante o culto**
+
+- Um clique muda o projetor, a transmissão e o palco juntos. O palco também mostra o que vem depois.
+- Ache um versículo rápido, com todos os livros numa só tela, e mostre duas versões lado a lado.
+- Louvores em português, em inglês ou nos dois.
+- Chame um pai, mande um recado para o palco ou comece uma contagem sem sair dos slides.
+- Toque vídeos, áudios e listas de reprodução, e abra arquivos PowerPoint e PDF.
+
+**Com o grupo e os outros equipamentos**
+
+- O grupo de louvor monta a lista de louvores pelo celular.
+- Controle os slides pelo celular, por um Stream Deck ou pelo Bitfocus Companion.
+- Coloque a letra na transmissão com o OBS.
+- Tenha as mesmas músicas em vários computadores, pelo Google Drive ou por uma pasta compartilhada.
+
+O programa todo está em **português e inglês**.
 
 ### Como instalar
 
-**Windows 10 ou 11 (64 bits):** baixe o instalador e dê dois cliques. Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**. O programa ainda não tem assinatura digital.
+**Windows 10 ou 11 (64 bits)**
 
-**Linux (64 bits):** baixe o AppImage, permita executar como programa e dê dois cliques. Se não abrir, instale o `libfuse2` (Ubuntu 24.04 ou mais novo: `libfuse2t64`).
+1. Baixe o instalador na [página de download](https://lype3262.github.io/maranata-presenter-downloads/).
+2. Dê dois cliques nele.
+3. Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**. O programa ainda não tem assinatura digital.
 
-Para atualizar, instale a versão nova por cima. Suas músicas e cultos continuam lá. Faça um **Backup** no programa de vez em quando.
+**Linux (64 bits)**
+
+1. Baixe o AppImage.
+2. Permita executar como programa e dê dois cliques. No terminal, use os comandos [da parte em inglês](#linux-64-bit).
+
+Se não abrir, instale o `libfuse2` (Ubuntu 24.04 ou mais novo: `libfuse2t64`).
+
+O instalador e os arquivos continuam com o nome antigo, `Maranata-Presenter`.
+
+**Para atualizar**, instale a versão nova por cima. Suas músicas e cultos continuam lá. Faça um **Backup** no programa de vez em quando.
 
 ---
 
-[Privacy policy · Política de privacidade](https://lype3262.github.io/maranata-presenter-downloads/privacy.html)
+<div align="center">
+
+[Privacy policy · Política de privacidade](https://lype3262.github.io/maranata-presenter-downloads/privacy.html) · [All versions · Todas as versões](https://github.com/lype3262/maranata-presenter-downloads/releases)
 
 © 2026 Lype. All rights reserved. Todos os direitos reservados.
+
+</div>
