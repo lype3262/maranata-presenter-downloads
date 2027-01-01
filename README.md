@@ -26,12 +26,15 @@ Made for the services of Igreja Cristã Maranata. Formerly called Maranata Prese
 - Sort it into coloured sections, save it as a template, or save it as a PDF to print or send.
 - Bring the songs you already have from Holyrics, or find lyrics online.
 - Let announcements and pictures repeat by themselves while people arrive.
+- Choose a theme by its picture, and drag the lyrics area to the size and place you want.
+- Check "Ready for the service?" to see what this computer is still missing.
 
 **During the service**
 
 - One click changes the projector, the livestream and the stage screen together. The stage also shows what comes next.
 - Find a verse fast, with every book on one screen, and show two versions side by side.
 - Songs in Portuguese, English or both.
+- Fix a single slide with a right-click, without opening the whole song.
 - Call a parent, send a message to the stage or start a countdown without leaving the slides.
 - Play video, audio and playlists, and open PowerPoint and PDF files.
 
@@ -39,6 +42,7 @@ Made for the services of Igreja Cristã Maranata. Formerly called Maranata Prese
 
 - The worship team builds the song list from their phones.
 - Control the slides from a phone, a Stream Deck or Bitfocus Companion.
+- Use an Android tablet (4.4 or newer) as a second screen, with the [Serenata Remote app](https://github.com/lype3262/maranata-presenter-downloads/releases/latest/download/Serenata-Remote.apk). It controls the slides only if you allow it on the computer.
 - Put the lyrics on your livestream with OBS.
 - Keep the same songs on several computers, through Google Drive or a shared folder.
 
@@ -100,12 +104,15 @@ Feito para os cultos da Igreja Cristã Maranata. Antes se chamava Maranata Prese
 - Separe por seções coloridas, salve como modelo, ou salve em PDF para imprimir ou enviar.
 - Traga do Holyrics as músicas que você já tem, ou busque letras na internet.
 - Deixe avisos e imagens se repetindo sozinhos enquanto as pessoas chegam.
+- Escolha o tema pela imagem, e arraste a área da letra para o tamanho e o lugar que quiser.
+- Abra “Pronto para o culto?” para ver o que ainda falta neste computador.
 
 **Durante o culto**
 
 - Um clique muda o projetor, a transmissão e o palco juntos. O palco também mostra o que vem depois.
 - Ache um versículo rápido, com todos os livros numa só tela, e mostre duas versões lado a lado.
 - Louvores em português, em inglês ou nos dois.
+- Corrija um só slide com o botão direito, sem abrir o louvor todo.
 - Chame um pai, mande um recado para o palco ou comece uma contagem sem sair dos slides.
 - Toque vídeos, áudios e listas de reprodução, e abra arquivos PowerPoint e PDF.
 
@@ -113,6 +120,7 @@ Feito para os cultos da Igreja Cristã Maranata. Antes se chamava Maranata Prese
 
 - O grupo de louvor monta a lista de louvores pelo celular.
 - Controle os slides pelo celular, por um Stream Deck ou pelo Bitfocus Companion.
+- Use um tablet Android (4.4 ou mais novo) como segunda tela, com o [app Serenata Remote](https://github.com/lype3262/maranata-presenter-downloads/releases/latest/download/Serenata-Remote.apk). Ele só controla os slides se você permitir no computador.
 - Coloque a letra na transmissão com o OBS.
 - Tenha as mesmas músicas em vários computadores, pelo Google Drive ou por uma pasta compartilhada.
 
