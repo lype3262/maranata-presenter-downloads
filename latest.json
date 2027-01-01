@@ -1,51 +1,63 @@
 {
-  "version": "1.7.26",
+  "version": "1.7.27",
   "date": "2027-01-01",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-Setup-1.7.26.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-1.7.26.AppImage",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.27/Maranata-Presenter-Setup-1.7.27.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.27/Maranata-Presenter-1.7.27.AppImage",
   "notes": {
     "pt": [
-      "Editar um só slide: clique num slide com o botão direito → “Editar este slide…”. Aparece só o texto dele, nos dois idiomas quando houver, e o resto do louvor fica como está. O item “Editar” desse menu agora se chama “Editar o texto todo…”.",
-      "Galeria de temas: escolha o tema pela imagem. Clique num louvor com o botão direito → “Tema…”, ou no nome do tema na janela de temas.",
-      "Área da letra: na janela de temas, clique na letra e arraste os cantos ou os lados para mudar o tamanho, ou o meio para mudar de lugar. Os temas que você já tem continuam iguais.",
-      "“Pronto para o culto?”: mostra o que o culto selecionado precisa e este computador ainda não tem.",
-      "Tablet como segunda tela: com o app Serenata Remote (Android), o tablet mostra a projeção. Ele só controla os slides se você marcar o tablet na janela “Controle pelo celular / tablet”.",
-      "Planos de fundo e Mídia agora têm pastas de verdade: dá para adicionar, renomear, mover e apagar arquivos pelo Windows ou pelo programa.",
-      "Janela de temas mais simples: clique na parte do slide que quer mudar e só as opções dela aparecem. Nenhuma opção foi retirada: as menos usadas estão em “Mais…”, e criar, copiar ou excluir temas fica no botão ⋯.",
-      "Avisos que se repetem podem usar as imagens dos Planos de fundo.",
-      "Painel lateral da Bíblia mais arrumado, com um botão para limpar as passagens recentes.",
-      "Correção: Arquivos que faltavam em alguns computadores: a mídia agora copia mesmo com o projetor aberto e vazio, pastas trocadas são preenchidas de novo e o que falhou ao baixar é tentado outra vez.",
-      "Correção: Janela de temas: o botão “Pronto” não fazia nada quando uma caixa de posição ou tamanho tinha um valor intermediário."
+      "Tablet como segunda tela bem mais rápido: o slide novo chega quase junto com o projetor, sem piscar e ocupando a tela toda (atualize também o app Serenata Remote no tablet)."
     ],
     "en": [
-      "Edit just one slide: right-click a slide → “Edit this slide…”. Only its text appears, in both languages when there are two, and the rest of the song stays as it is. “Edit” in that menu is now called “Edit the whole text…”.",
-      "Theme gallery: choose a theme by its picture. Right-click a song → “Theme…”, or click the theme’s name in the theme window.",
-      "Lyrics area: in the theme window, click the lyrics and drag the corners or sides to resize them, or the middle to move them. The themes you already have stay the same.",
-      "“Ready for the service?”: shows what the selected service needs and this computer doesn’t have yet.",
-      "A tablet as a second screen: with the Serenata Remote app (Android), the tablet shows the projection. It controls the slides only if you tick it in the “Phone / tablet remote” window.",
-      "Backgrounds and Media are now real folders: add, rename, move and delete files in Windows or in the program.",
-      "Simpler theme window: click the part of the slide you want to change and only its options appear. No option was removed: the less used ones are under “More…”, and creating, copying or deleting themes is in the ⋯ button.",
-      "Repeating announcements can use the pictures from Backgrounds.",
-      "A tidier Bible side panel, with a button to clear the recent passages.",
-      "Fix: Files missing on some computers: media now copies even with an empty projector open, replaced folders are filled again, and failed downloads are tried again.",
-      "Fix: Theme window: “Done” did nothing when a position or size box held an in-between value."
+      "The tablet as a second screen is much faster: a new slide arrives almost together with the projector, without flashing and filling the screen (update the Serenata Remote app on the tablet too)."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.26.exe",
-      "size": 84654672,
-      "sha256": "4f59f3f313e99cd5c98dac3023aeea131ba8270a4f2deb0ede9112eedd4cefd5",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-Setup-1.7.26.exe"
+      "name": "Maranata-Presenter-Setup-1.7.27.exe",
+      "size": 84655662,
+      "sha256": "fca97ffb7f91581c1d271ae45390b9ab62fcbdafcd641cccb71691121391cdf7",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.27/Maranata-Presenter-Setup-1.7.27.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.26.AppImage",
-      "size": 115273704,
-      "sha256": "3a42b4364fce8183f5cbc0c75e99923836542a78836e0a64345711b779c68356",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-1.7.26.AppImage"
+      "name": "Maranata-Presenter-1.7.27.AppImage",
+      "size": 115277800,
+      "sha256": "7163c71630441c9c75cf2f3903ff446f19e57785602bf3519f4d43a33ff60da8",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.27/Maranata-Presenter-1.7.27.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.26",
+      "date": "2027-01-01",
+      "notes": {
+        "pt": [
+          "Editar um só slide: clique num slide com o botão direito → “Editar este slide…”. Aparece só o texto dele, nos dois idiomas quando houver, e o resto do louvor fica como está. O item “Editar” desse menu agora se chama “Editar o texto todo…”.",
+          "Galeria de temas: escolha o tema pela imagem. Clique num louvor com o botão direito → “Tema…”, ou no nome do tema na janela de temas.",
+          "Área da letra: na janela de temas, clique na letra e arraste os cantos ou os lados para mudar o tamanho, ou o meio para mudar de lugar. Os temas que você já tem continuam iguais.",
+          "“Pronto para o culto?”: mostra o que o culto selecionado precisa e este computador ainda não tem.",
+          "Tablet como segunda tela: com o app Serenata Remote (Android), o tablet mostra a projeção. Ele só controla os slides se você marcar o tablet na janela “Controle pelo celular / tablet”.",
+          "Planos de fundo e Mídia agora têm pastas de verdade: dá para adicionar, renomear, mover e apagar arquivos pelo Windows ou pelo programa.",
+          "Janela de temas mais simples: clique na parte do slide que quer mudar e só as opções dela aparecem. Nenhuma opção foi retirada: as menos usadas estão em “Mais…”, e criar, copiar ou excluir temas fica no botão ⋯.",
+          "Avisos que se repetem podem usar as imagens dos Planos de fundo.",
+          "Painel lateral da Bíblia mais arrumado, com um botão para limpar as passagens recentes.",
+          "Correção: Arquivos que faltavam em alguns computadores: a mídia agora copia mesmo com o projetor aberto e vazio, pastas trocadas são preenchidas de novo e o que falhou ao baixar é tentado outra vez.",
+          "Correção: Janela de temas: o botão “Pronto” não fazia nada quando uma caixa de posição ou tamanho tinha um valor intermediário."
+        ],
+        "en": [
+          "Edit just one slide: right-click a slide → “Edit this slide…”. Only its text appears, in both languages when there are two, and the rest of the song stays as it is. “Edit” in that menu is now called “Edit the whole text…”.",
+          "Theme gallery: choose a theme by its picture. Right-click a song → “Theme…”, or click the theme’s name in the theme window.",
+          "Lyrics area: in the theme window, click the lyrics and drag the corners or sides to resize them, or the middle to move them. The themes you already have stay the same.",
+          "“Ready for the service?”: shows what the selected service needs and this computer doesn’t have yet.",
+          "A tablet as a second screen: with the Serenata Remote app (Android), the tablet shows the projection. It controls the slides only if you tick it in the “Phone / tablet remote” window.",
+          "Backgrounds and Media are now real folders: add, rename, move and delete files in Windows or in the program.",
+          "Simpler theme window: click the part of the slide you want to change and only its options appear. No option was removed: the less used ones are under “More…”, and creating, copying or deleting themes is in the ⋯ button.",
+          "Repeating announcements can use the pictures from Backgrounds.",
+          "A tidier Bible side panel, with a button to clear the recent passages.",
+          "Fix: Files missing on some computers: media now copies even with an empty projector open, replaced folders are filled again, and failed downloads are tried again.",
+          "Fix: Theme window: “Done” did nothing when a position or size box held an in-between value."
+        ]
+      }
+    },
     {
       "version": "1.7.25",
       "date": "2026-12-31",
@@ -369,24 +381,6 @@
           "One click to show it: buttons in Quick tools (the “To a time” row, ⚙ to make and change them), the Screens → Countdown to a time menu, the service list (☰ → Add a countdown) and Stream Deck.",
           "Options: leading zero (05:00), seconds only in the last minute, and at zero: stay on screen, go away, or go to the next item in the service.",
           "It shows on the projector, in OBS (Zoom and livestream) and on the stage display. The plain countdown in minutes shows hours when it is over 60 minutes."
-        ]
-      }
-    },
-    {
-      "version": "1.7.5",
-      "date": "2026-12-10",
-      "notes": {
-        "pt": [
-          "Novo: Maranata Louvor. O grupo de louvor monta a ordem do culto pelo celular: buscar louvores, adicionar, mudar a ordem, tirar, anotar o tom e ver a letra. Abra Telas → Grupo de louvor… no computador, leia o QR code com o celular (mesmo Wi-Fi) e digite o código. Dá para adicionar à tela inicial do celular.",
-          "Os celulares do louvor só mudam a lista, nunca a tela: não passam slides e não tiram o louvor que está na tela. No computador dá para desfazer as mudanças, remover celulares, trocar o código e travar a lista.",
-          "Novo botão PT · EN · PT+EN na barra do louvor (ao lado de Tamanho), para louvores com tradução: só português, só inglês ou os dois. É a mesma opção de Idioma das letras das Configurações e do menu Telas.",
-          "O controle pelo celular do operador continua como antes, com um botão para gerar um novo PIN."
-        ],
-        "en": [
-          "New: Maranata Louvor. The worship team builds the service order from their phones: search songs, add, reorder, remove, note the key and read the lyrics. Open Screens → Worship team (Louvor)… on the computer, scan the QR code with the phone (same Wi-Fi) and type the code. It can be added to the phone's home screen.",
-          "Worship team phones only change the list, never the screen: they can't change slides or remove the song on screen. On the computer you can undo their changes, remove phones, change the code and lock the list.",
-          "New PT · EN · PT+EN button in the song bar (next to Slide size), for songs with a translation: Portuguese only, English only or both. It is the same Lyrics language option as in Settings and the Screens menu.",
-          "The operator's phone remote stays as it was, with a button to make a new PIN."
         ]
       }
     }
