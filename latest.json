@@ -1,39 +1,71 @@
 {
-  "version": "1.7.25",
-  "date": "2026-12-31",
-  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-Setup-1.7.25.exe",
-  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-1.7.25.AppImage",
+  "version": "1.7.26",
+  "date": "2027-01-01",
+  "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-Setup-1.7.26.exe",
+  "linuxUrl": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-1.7.26.AppImage",
   "notes": {
     "pt": [
-      "Louvores em dois painéis: em Tema → Músicas com tradução, “Altura nos dois painéis” deixa o texto no topo (como antes) ou no meio.",
-      "Um só tamanho de texto para todos os slides de louvor: Tema → Texto das músicas → Tamanho máximo do texto agora vale também para os dois painéis. Neles, slides curtos podem aparecer maiores que antes.",
-      "Português e inglês aparecem sempre do mesmo tamanho; a tradução só fica menor no terço inferior.",
-      "Correção: Nos dois painéis, palavras compridas não são mais cortadas em duas linhas.",
-      "Correção: Os botões PT · EN · PT+EN não cobrem mais o nome da coletânea na barra do louvor, e o botão Editar não some em janelas estreitas."
+      "Editar um só slide: clique num slide com o botão direito → “Editar este slide…”. Aparece só o texto dele, nos dois idiomas quando houver, e o resto do louvor fica como está. O item “Editar” desse menu agora se chama “Editar o texto todo…”.",
+      "Galeria de temas: escolha o tema pela imagem. Clique num louvor com o botão direito → “Tema…”, ou no nome do tema na janela de temas.",
+      "Área da letra: na janela de temas, clique na letra e arraste os cantos ou os lados para mudar o tamanho, ou o meio para mudar de lugar. Os temas que você já tem continuam iguais.",
+      "“Pronto para o culto?”: mostra o que o culto selecionado precisa e este computador ainda não tem.",
+      "Tablet como segunda tela: com o app Serenata Remote (Android), o tablet mostra a projeção. Ele só controla os slides se você marcar o tablet na janela “Controle pelo celular / tablet”.",
+      "Planos de fundo e Mídia agora têm pastas de verdade: dá para adicionar, renomear, mover e apagar arquivos pelo Windows ou pelo programa.",
+      "Janela de temas mais simples: clique na parte do slide que quer mudar e só as opções dela aparecem. Nenhuma opção foi retirada: as menos usadas estão em “Mais…”, e criar, copiar ou excluir temas fica no botão ⋯.",
+      "Avisos que se repetem podem usar as imagens dos Planos de fundo.",
+      "Painel lateral da Bíblia mais arrumado, com um botão para limpar as passagens recentes.",
+      "Correção: Arquivos que faltavam em alguns computadores: a mídia agora copia mesmo com o projetor aberto e vazio, pastas trocadas são preenchidas de novo e o que falhou ao baixar é tentado outra vez.",
+      "Correção: Janela de temas: o botão “Pronto” não fazia nada quando uma caixa de posição ou tamanho tinha um valor intermediário."
     ],
     "en": [
-      "Songs in two panels: in Theme → Songs with a translation, “Height in the two panels” puts the text at the top (as before) or in the middle.",
-      "One text size for every song slide: Theme → Song text → Max text size now works for the two panels too. Short slides in them may look bigger than before.",
-      "Portuguese and English are always the same size; the translation is smaller only in the lower third.",
-      "Fix: In the two panels, long words are no longer split over two lines.",
-      "Fix: The PT · EN · PT+EN buttons no longer cover the songbook name in the song bar, and the Edit button stays in view on narrow windows."
+      "Edit just one slide: right-click a slide → “Edit this slide…”. Only its text appears, in both languages when there are two, and the rest of the song stays as it is. “Edit” in that menu is now called “Edit the whole text…”.",
+      "Theme gallery: choose a theme by its picture. Right-click a song → “Theme…”, or click the theme’s name in the theme window.",
+      "Lyrics area: in the theme window, click the lyrics and drag the corners or sides to resize them, or the middle to move them. The themes you already have stay the same.",
+      "“Ready for the service?”: shows what the selected service needs and this computer doesn’t have yet.",
+      "A tablet as a second screen: with the Serenata Remote app (Android), the tablet shows the projection. It controls the slides only if you tick it in the “Phone / tablet remote” window.",
+      "Backgrounds and Media are now real folders: add, rename, move and delete files in Windows or in the program.",
+      "Simpler theme window: click the part of the slide you want to change and only its options appear. No option was removed: the less used ones are under “More…”, and creating, copying or deleting themes is in the ⋯ button.",
+      "Repeating announcements can use the pictures from Backgrounds.",
+      "A tidier Bible side panel, with a button to clear the recent passages.",
+      "Fix: Files missing on some computers: media now copies even with an empty projector open, replaced folders are filled again, and failed downloads are tried again.",
+      "Fix: Theme window: “Done” did nothing when a position or size box held an in-between value."
     ]
   },
   "files": {
     "windows": {
-      "name": "Maranata-Presenter-Setup-1.7.25.exe",
-      "size": 84639338,
-      "sha256": "58006768def4e460452d93a617a3cfa7bf6511df562fb8f4737c88a65344bd5c",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-Setup-1.7.25.exe"
+      "name": "Maranata-Presenter-Setup-1.7.26.exe",
+      "size": 84654672,
+      "sha256": "4f59f3f313e99cd5c98dac3023aeea131ba8270a4f2deb0ede9112eedd4cefd5",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-Setup-1.7.26.exe"
     },
     "linux": {
-      "name": "Maranata-Presenter-1.7.25.AppImage",
-      "size": 115249128,
-      "sha256": "cffb700f16f5625ac21017cd928493ea39119651bccac5866ecffe0f4df3a01b",
-      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.25/Maranata-Presenter-1.7.25.AppImage"
+      "name": "Maranata-Presenter-1.7.26.AppImage",
+      "size": 115273704,
+      "sha256": "3a42b4364fce8183f5cbc0c75e99923836542a78836e0a64345711b779c68356",
+      "url": "https://github.com/lype3262/maranata-presenter-downloads/releases/download/v1.7.26/Maranata-Presenter-1.7.26.AppImage"
     }
   },
   "history": [
+    {
+      "version": "1.7.25",
+      "date": "2026-12-31",
+      "notes": {
+        "pt": [
+          "Louvores em dois painéis: em Tema → Músicas com tradução, “Altura nos dois painéis” deixa o texto no topo (como antes) ou no meio.",
+          "Um só tamanho de texto para todos os slides de louvor: Tema → Texto das músicas → Tamanho máximo do texto agora vale também para os dois painéis. Neles, slides curtos podem aparecer maiores que antes.",
+          "Português e inglês aparecem sempre do mesmo tamanho; a tradução só fica menor no terço inferior.",
+          "Correção: Nos dois painéis, palavras compridas não são mais cortadas em duas linhas.",
+          "Correção: Os botões PT · EN · PT+EN não cobrem mais o nome da coletânea na barra do louvor, e o botão Editar não some em janelas estreitas."
+        ],
+        "en": [
+          "Songs in two panels: in Theme → Songs with a translation, “Height in the two panels” puts the text at the top (as before) or in the middle.",
+          "One text size for every song slide: Theme → Song text → Max text size now works for the two panels too. Short slides in them may look bigger than before.",
+          "Portuguese and English are always the same size; the translation is smaller only in the lower third.",
+          "Fix: In the two panels, long words are no longer split over two lines.",
+          "Fix: The PT · EN · PT+EN buttons no longer cover the songbook name in the song bar, and the Edit button stays in view on narrow windows."
+        ]
+      }
+    },
     {
       "version": "1.7.24",
       "date": "2026-12-31",
@@ -355,24 +387,6 @@
           "Worship team phones only change the list, never the screen: they can't change slides or remove the song on screen. On the computer you can undo their changes, remove phones, change the code and lock the list.",
           "New PT · EN · PT+EN button in the song bar (next to Slide size), for songs with a translation: Portuguese only, English only or both. It is the same Lyrics language option as in Settings and the Screens menu.",
           "The operator's phone remote stays as it was, with a button to make a new PIN."
-        ]
-      }
-    },
-    {
-      "version": "1.7.4",
-      "date": "2026-12-06",
-      "notes": {
-        "pt": [
-          "Configurações → Sincronização: a parte do Google Drive ficava em “…” quando as Configurações eram abertas pela engrenagem ⚙ ou por Ctrl+vírgula. Agora aparece sempre (e o estado das pastas de mídia e do backup também se atualiza). Se o Google não responder em 20 segundos, aparece um aviso em vez de “…”.",
-          "OBS: quando a porta 7381 está ocupada, a janela do OBS agora diz qual programa está usando. Se for uma cópia antiga do Maranata Presenter que não fechou direito, ela é fechada sozinha e a ligação com o OBS liga. Quando a porta fica livre, a ligação começa sozinha.",
-          "OBS: ao fechar o Maranata Presenter, o OBS limpa a imagem na hora (antes ficava o último slide). Se o programa travar ou o computador desligar, o OBS limpa depois de 6 segundos e volta sozinho quando o programa abrir de novo.",
-          "O programa sempre termina de fechar: se algo segurar o fechamento, ele sai sozinho depois de 10 segundos, para não ficar uma cópia escondida segurando o OBS e o controle pelo celular."
-        ],
-        "en": [
-          "Settings → Sync: the Google Drive part stayed on “…” when Settings was opened with the ⚙ gear or Ctrl+comma. It now always shows (and the media folders and backup status refresh too). If Google doesn't answer within 20 seconds, a message shows instead of “…”.",
-          "OBS: when port 7381 is taken, the OBS window now says which program is using it. If it is an old copy of Maranata Presenter that didn't close properly, it is closed by itself and the OBS link comes on. When the port becomes free, the link starts by itself.",
-          "OBS: closing Maranata Presenter clears the picture in OBS at once (the last slide used to stay). If the program crashes or the computer goes off, OBS clears it after 6 seconds and comes back by itself when the program opens again.",
-          "The program always finishes closing: if something holds it up, it leaves by itself after 10 seconds, so no hidden copy stays behind holding OBS and the phone remote."
         ]
       }
     }
